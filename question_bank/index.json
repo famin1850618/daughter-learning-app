@@ -1,6 +1,6 @@
 {
-  "version": 325,
-  "updated_at": "2026-11-28",
+  "version": 326,
+  "updated_at": "2026-11-29",
   "batches": [
     {
       "source": "batch_2026_05_07_g6_english_pet_r1",
@@ -2201,9 +2201,22 @@
       "grade": 7,
       "count": 18,
       "batch_hash": "e63432efae7eb227b0f8ddd5c5134d12f5fe44bb"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_qz_baoanshiyan_upper_2024_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_qz_baoanshiyan_upper_2024_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 24,
+      "batch_hash": "484b8ca692dbf9a07562d29cce1c84ee44ea9330"
     }
   ],
   "_changelog": [
+    {
+      "version": 326,
+      "date": "2026-11-29",
+      "note": "v326 (2026-11-29): 新增baoanshiyan_upper_20261129真实DOCX 24行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 325,
       "date": "2026-11-28",
@@ -3326,6 +3339,7 @@
     }
   ],
   "changelog": [
+    "v326 (2026-11-29): 新增baoanshiyan_upper_20261129真实DOCX 24行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v325 (2026-11-28): 修复育才七上期中源摘录段落边界；19行正文/答案/图片不变，零额外新增；原作者修复及Tech V2全源独审通过。",
     "v324 (2026-11-28): 新增shenzhengaoji_upper_20261128真实DOCX 18行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v323 (2026-11-28): 新增hongling_upper_20261128真实DOCX 22行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
