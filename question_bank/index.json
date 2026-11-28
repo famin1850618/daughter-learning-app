@@ -1,5 +1,5 @@
 {
-  "version": 327,
+  "version": 328,
   "updated_at": "2026-11-29",
   "batches": [
     {
@@ -2217,9 +2217,22 @@
       "grade": 7,
       "count": 17,
       "batch_hash": "bf0c0407d637be50b7442165b4928c958d0131dd"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_qz_baoanliankao_upper_2024_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_qz_baoanliankao_upper_2024_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 26,
+      "batch_hash": "c8aa5dac94c5dec1174b6236a8e03c49853851dc"
     }
   ],
   "_changelog": [
+    {
+      "version": 328,
+      "date": "2026-11-29",
+      "note": "v328 (2026-11-29): 新增baoanliankao_upper_20261129真实DOCX 26行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 327,
       "date": "2026-11-29",
@@ -3352,6 +3365,7 @@
     }
   ],
   "changelog": [
+    "v328 (2026-11-29): 新增baoanliankao_upper_20261129真实DOCX 26行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v327 (2026-11-29): 新增nanwai_lower_20261129真实DOCX 17行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v326 (2026-11-29): 新增baoanshiyan_upper_20261129真实DOCX 24行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v325 (2026-11-28): 修复育才七上期中源摘录段落边界；19行正文/答案/图片不变，零额外新增；原作者修复及Tech V2全源独审通过。",
