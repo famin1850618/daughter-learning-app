@@ -1,5 +1,5 @@
 {
-  "version": 331,
+  "version": 332,
   "updated_at": "2026-11-30",
   "batches": [
     {
@@ -2249,9 +2249,22 @@
       "grade": 7,
       "count": 24,
       "batch_hash": "ad217c0b555f241a79e71269e4523a2b342a5331"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_qz_baoanqixiao_upper_2024_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_qz_baoanqixiao_upper_2024_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 21,
+      "batch_hash": "83605c4d93ae5a6852b838024336a39cf0d88ed2"
     }
   ],
   "_changelog": [
+    {
+      "version": 332,
+      "date": "2026-11-30",
+      "note": "v332 (2026-11-30): 新增qixiao_upper_20261130真实DOCX 21行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 331,
       "date": "2026-11-30",
@@ -3404,6 +3417,7 @@
     }
   ],
   "changelog": [
+    "v332 (2026-11-30): 新增qixiao_upper_20261130真实DOCX 21行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v331 (2026-11-30): 新增guanlan2_upper_20261130真实DOCX 24行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v330 (2026-11-29): 新增sanxiao_upper_20261129真实DOCX 37行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v329 (2026-11-29): 新增baoanzhongxue_upper_20261129真实DOCX 24行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
