@@ -1,0 +1,1159 @@
+{
+  "source": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001",
+  "subject": "math",
+  "grade": 7,
+  "textbook": "北师大",
+  "semester": "上",
+  "questions": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "中华武术是中国传统文化之一，是独具民族风貌的武术文化体系．「枪挑一条线，棍扫一大片」，从数学的角度解释为（    ）",
+      "answer": "A",
+      "explanation": "枪挑形成线，体现点动成线；棍扫形成面，体现线动成面。",
+      "round": 1,
+      "_source_question_number": "1",
+      "_source_mother_numbers": [
+        1
+      ],
+      "_source_paragraphs": [
+        3,
+        4,
+        5
+      ],
+      "_raw_excerpt": "1. 中华武术是中国传统文化之一，是独具民族风貌的武术文化体系．“枪挑一条线，棍扫一大片”，从数学的角度解释为（    ）\nA. 点动成线，线动成面\tB. 线动成面，面动成体\nC. 点动成线，面动成体\tD. 点动成面，面动成线",
+      "_native_positioned_excerpt": "1. 中华武术是中国传统文化之一，是独具民族风貌的武术文化体系．“枪挑一条线，棍扫一大片”，从数学的角度解释为（    ）\n\tA. 点动成线，线动成面\tB. 线动成面，面动成体\n\tC. 点动成线，面动成体\tD. 点动成面，面动成线",
+      "_source_answer_excerpt": "1. 中华武术是中国传统文化之一，是独具民族风貌的武术文化体系．“枪挑一条线，棍扫一大片”，从数学的角度解释为（    ）\n\tA. 点动成线，线动成面\tB. 线动成面，面动成体\n\tC. 点动成线，面动成体\tD. 点动成面，面动成线\n【答案】A\n【解析】\n【分析】本题考查点、线、面、体．从运动的观点来看点动成线，线动成面，面动成体，再结合题意即可求解．\n【详解】解：枪挑一条线即为点动成线，棍扫一大片即为线动成面，\n故选：A．",
+      "options": [
+        "A. 点动成线，线动成面",
+        "B. 线动成面，面动成体",
+        "C. 点动成线，面动成体",
+        "D. 点动成面，面动成线"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务1，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r2_candidate_02未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/科学记数法",
+      "content": "港珠澳大桥是世界上最长的跨海大桥，被称为「新世界七大奇迹之一」，其总长度为55000米，则数据55000用科学记数法表示为（）",
+      "answer": "B",
+      "explanation": "$55000=5.5\\times10^4$，系数在1与10之间，指数为4。",
+      "round": 1,
+      "_source_question_number": "2",
+      "_source_mother_numbers": [
+        2
+      ],
+      "_source_paragraphs": [
+        6,
+        7
+      ],
+      "_raw_excerpt": "2. 港珠澳大桥是世界上最长的跨海大桥，被称为“新世界七大奇迹之一”，其总长度为55000米，则数据55000用科学记数法表示为（）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "2. 港珠澳大桥是世界上最长的跨海大桥，被称为“新世界七大奇迹之一”，其总长度为55000米，则数据55000用科学记数法表示为（）\n\t\t\tA. [IMG:image2.wmf]\tB. [IMG:image3.wmf]\tC. [IMG:image4.wmf]\tD. [IMG:image5.wmf]",
+      "_source_answer_excerpt": "2. 港珠澳大桥是世界上最长的跨海大桥，被称为“新世界七大奇迹之一”，其总长度为55000米，则数据55000用科学记数法表示为（）\n\t\t\tA. [IMG:image2.wmf]\tB. [IMG:image3.wmf]\tC. [IMG:image4.wmf]\tD. [IMG:image5.wmf]\n【答案】B\n【解析】\n【分析】此题考查科学记数法的表示方法．科学记数法的表示形式为[IMG:image6.wmf]的形式，其中[IMG:image7.wmf]为整数，表示时关键要确定[IMG:image8.wmf]的值以及[IMG:image9.wmf]的值．\n科学记数法的表示形式为[IMG:image6.wmf]的形式，其中[IMG:image7.wmf]为整数．确定[IMG:image9.wmf]的值时，要看把原数变成[IMG:image8.wmf]时，小数点移动了多少位，[IMG:image9.wmf]的绝对值与小数点移动的位数相同．当原数绝对值[IMG:image10.wmf]时，[IMG:image9.wmf]是正整数；当原数的绝对值[IMG:image11.wmf]时，[IMG:image9.wmf]是负整数．\n【详解】数据55000用科学记数法表示为[IMG:image3.wmf]．\n故选：B．",
+      "options": [
+        "A. $55\\times10^5$",
+        "B. $5.5\\times10^4$",
+        "C. $0.55\\times10^5$",
+        "D. $5.5\\times10^5$"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §1–3：源任务2，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r1_candidate_02未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 3,
+      "local_id": 3,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "用平面去截一个几何体，如果截面是圆形，则原几何体可能是（   ）",
+      "answer": "B",
+      "explanation": "圆柱、圆锥用与底面平行的平面截可得到圆形截面；正方体、棱柱、长方体的截面为多边形。",
+      "round": 1,
+      "_source_question_number": "3",
+      "_source_mother_numbers": [
+        3
+      ],
+      "_source_paragraphs": [
+        8,
+        9
+      ],
+      "_raw_excerpt": "3. 用平面去截一个几何体，如果截面是圆形，则原几何体可能是（   ）\nA. 正方体、球\tB. 圆柱、圆锥\tC. 圆锥、棱柱\tD. 球、长方体",
+      "_native_positioned_excerpt": "3. 用平面去截一个几何体，如果截面是圆形，则原几何体可能是（   ）\n\t\t\tA. 正方体、球\tB. 圆柱、圆锥\tC. 圆锥、棱柱\tD. 球、长方体",
+      "_source_answer_excerpt": "3. 用平面去截一个几何体，如果截面是圆形，则原几何体可能是（   ）\n\t\t\tA. 正方体、球\tB. 圆柱、圆锥\tC. 圆锥、棱柱\tD. 球、长方体\n【答案】B\n【解析】\n【分析】一个平面截一个几何体得到的面叫做几何体的截面．根据正方体、圆柱、圆锥，球、棱柱等的形状特点判断即可．\n【详解】截图图形为圆形的常见几何体有：球、圆柱、圆锥、圆台，\n根据选项只有B符合要求．\n故选：B\n【点睛】本题考查的是几何体的截面，解答本题的关键是认识几何体的截面只是几何体的其中一个方面的体现，同一个几何体可能会有不同的截面，不同的几何体也可能会有相同的截面．",
+      "options": [
+        "A. 正方体、球",
+        "B. 圆柱、圆锥",
+        "C. 圆锥、棱柱",
+        "D. 球、长方体"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务3，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r2_candidate_02未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 4,
+      "local_id": 4,
+      "type": "choice",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/用字母表示数",
+      "content": "下列式子中：①0；②$a$；③$x+y=2$；④$x-5$；⑤$2a$；⑥$a^2+1$；⑦$a\\ne1$；⑧$x\\le3$．属于代数式的有（　　）",
+      "answer": "B",
+      "explanation": "①②④⑤⑥为代数式；③是等式，⑦⑧是不等式，共5个代数式。",
+      "round": 1,
+      "_source_question_number": "4",
+      "_source_mother_numbers": [
+        4
+      ],
+      "_source_paragraphs": [
+        10,
+        11
+      ],
+      "_raw_excerpt": "4. 下列式子中：①0；②；③；④；⑤；⑥；⑦；⑧．属于代数式的有（　　）\nA. 4个\tB. 5个\tC. 6个\tD. 7个",
+      "_native_positioned_excerpt": "4. 下列式子中：①0；②[IMG:image6.wmf]；③[IMG:image7.wmf]；④[IMG:image8.wmf]；⑤[IMG:image9.wmf]；⑥[IMG:image10.wmf]；⑦[IMG:image11.wmf]；⑧[IMG:image12.wmf]．属于代数式的有（　　）\n\t\t\tA. 4个\tB. 5个\tC. 6个\tD. 7个",
+      "_source_answer_excerpt": "4. 下列式子中：①0；②[IMG:image8.wmf]；③[IMG:image12.wmf]；④[IMG:image13.wmf]；⑤[IMG:image14.wmf]；⑥[IMG:image15.wmf]；⑦[IMG:image16.wmf]；⑧[IMG:image17.wmf]．属于代数式的有（　　）\n\t\t\tA. 4个\tB. 5个\tC. 6个\tD. 7个\n【答案】B\n【解析】\n【分析】本题考查的是代数式的判断．代数式是由运算符号（加、减、乘、除、乘方、开方）把数或表示数的字母连接而成的式子．单独的一个数或者一个字母也是代数式．根据代数式的定义逐一判断即可．\n【详解】解：①0是代数式；\n②[IMG:image8.wmf]是代数式；\n③[IMG:image12.wmf]不是代数式；\n④[IMG:image13.wmf]是代数式；\n⑤[IMG:image14.wmf]是代数式；\n⑥[IMG:image15.wmf]是代数式；\n⑦[IMG:image16.wmf]不是代数式；\n⑧[IMG:image17.wmf]不是代数式．\n[IMG:image18.wmf]代数式有5个，\n故选：B．",
+      "options": [
+        "A. 4个",
+        "B. 5个",
+        "C. 6个",
+        "D. 7个"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §1–3：源任务4，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r1_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 5,
+      "local_id": 5,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "如图是由一些大小相同的小正方体搭成的几何体从不同方向看得到的图形，则搭成该几何体的小正方体的个数是（　　）",
+      "answer": "B",
+      "explanation": "由俯视图知底层三块，正视和左视图知中间上面还有一块，共4块。",
+      "round": 2,
+      "_source_question_number": "5",
+      "_source_mother_numbers": [
+        5
+      ],
+      "_source_paragraphs": [
+        12,
+        13,
+        14
+      ],
+      "_raw_excerpt": "5. 如图是由一些大小相同的小正方体搭成的几何体从不同方向看得到的图形，则搭成该几何体的小正方体的个数是（　　）\n\nA. 3\tB. 4\tC. 5\tD. 6",
+      "_native_positioned_excerpt": "5. 如图是由一些大小相同的小正方体搭成的几何体从不同方向看得到的图形，则搭成该几何体的小正方体的个数是（　　）\n[IMG:image13.png]\n\t\t\tA. 3\tB. 4\tC. 5\tD. 6",
+      "_source_answer_excerpt": "5. 如图是由一些大小相同的小正方体搭成的几何体从不同方向看得到的图形，则搭成该几何体的小正方体的个数是（　　）\n[IMG:image19.png]\n\t\t\tA. 3\tB. 4\tC. 5\tD. 6\n【答案】B\n【解析】\n【详解】本题考查了由三视图判断几何体，根据“俯视图打地基，正视图疯狂盖，左视图拆违章”很容易就知道小正方体的个数．\n在俯视图上摆小立方体，确定每个位置上摆小立方体的个数，得出答案．\n【解答】解：在俯视图标出相应位置摆放小立方体的个数，如图所示：\n[IMG:image20.png]\n因此搭成该几何体的小正方体的个数是[IMG:image21.wmf]．\n故选：B．",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 6"
+      ],
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷paragraph map与整页逐图核验image13.png：正左俯三视图，俯视三格、正视中间二层、左视二层",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "image13.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务5，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r2_candidate_02未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 6,
+      "local_id": 6,
+      "type": "choice",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/代数式求值",
+      "content": "已知$a^2-a-4=0$，求$-3a^2+3a+2024$的值为（     ）",
+      "answer": "A",
+      "explanation": "$a^2-a=4$，故原式$=-3(a^2-a)+2024=2012$。",
+      "round": 2,
+      "_source_question_number": "6",
+      "_source_mother_numbers": [
+        6
+      ],
+      "_source_paragraphs": [
+        15,
+        16
+      ],
+      "_raw_excerpt": "6. 已知，求的值为（     ）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "6. 已知[IMG:image14.wmf]，求[IMG:image15.wmf]的值为（     ）\n\t\t\tA. [IMG:image16.wmf]\tB. [IMG:image17.wmf]\tC. [IMG:image18.wmf]\tD. [IMG:image19.wmf]",
+      "_source_answer_excerpt": "6. 已知[IMG:image22.wmf]，求[IMG:image23.wmf]的值为（     ）\n\t\t\tA. [IMG:image24.wmf]\tB. [IMG:image25.wmf]\tC. [IMG:image26.wmf]\tD. [IMG:image27.wmf]\n【答案】A\n【解析】\n【分析】本题主要考查求代数式的值，添括号的应用，熟练掌握整体代入的数学思想是解决问题的关键；先求出[IMG:image28.wmf]的值，把[IMG:image23.wmf]化为：[IMG:image29.wmf]，然后整体代入即可求值．\n【详解】解：[IMG:image30.wmf]\n[IMG:image31.wmf]\n∴[IMG:image23.wmf]\n[IMG:image32.wmf]\n[IMG:image33.wmf]\n[IMG:image34.wmf]\n故选：A．",
+      "options": [
+        "A. $2012$",
+        "B. $2013$",
+        "C. $2014$",
+        "D. $2015$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务6，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r3_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 7,
+      "local_id": 7,
+      "type": "choice",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/合并同类项",
+      "content": "已知单项式$3a^{m+1}b$与$-a^3b^{n-1}$可以合并同类项，则$m+n$分别为（     ）",
+      "answer": "C",
+      "explanation": "同类项的字母指数分别相等，$m+1=3,n-1=1$，所以$m=n=2,m+n=4$。",
+      "round": 2,
+      "_source_question_number": "7",
+      "_source_mother_numbers": [
+        7
+      ],
+      "_source_paragraphs": [
+        17,
+        18
+      ],
+      "_raw_excerpt": "7. 已知单项式与可以合并同类项，则分别（     ）\nA. 2\tB. 3\tC. 4\tD. 5",
+      "_native_positioned_excerpt": "7. 已知单项式[IMG:image20.wmf]与[IMG:image21.wmf]可以合并同类项，则[IMG:image22.wmf]分别[IMG:image23.wmf]（     ）\n\t\t\tA. 2\tB. 3\tC. 4\tD. 5",
+      "_source_answer_excerpt": "7. 已知单项式[IMG:image35.wmf]与[IMG:image36.wmf]可以合并同类项，则[IMG:image37.wmf]分别为（     ）\n\t\t\tA. 2\tB. 3\tC. 4\tD. 5\n【答案】C\n【解析】\n【分析】本题考查了合并同类项及同类项的定义，如果两个单项式，他们所含的字母相同，并且相同字母的指数也分别相同，那么就称这两个单项式为同类项．根据同类项的定义得出[IMG:image38.wmf]，[IMG:image39.wmf]，计算求出m，n即可．\n【详解】解：∵单项式[IMG:image35.wmf]与[IMG:image36.wmf]可以合并同类项，\n∴[IMG:image38.wmf]，[IMG:image39.wmf]，\n∴[IMG:image40.wmf]，[IMG:image41.wmf]，\n∴[IMG:image42.wmf]，\n故选：C．",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务7，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r3_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 8,
+      "local_id": 8,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "下列描述不正确的是（    ）",
+      "answer": "B",
+      "explanation": "有理数分正数、0和负数，B漏掉0；A的系数$-\\frac13$、次数3，C和D均正确。",
+      "round": 1,
+      "_source_question_number": "8",
+      "_source_mother_numbers": [
+        8
+      ],
+      "_source_paragraphs": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "_raw_excerpt": "8. 下列描述不正确的是（    ）\nA. 单项式的系数是，次数是3次\nB. 一个有理数不是正数就是负数\nC. 用一个平面去截一个圆柱，截面形状可能是一个长方形\nD. 五棱柱有7个面，15条棱",
+      "_native_positioned_excerpt": "8. 下列描述不正确的是（    ）\nA. 单项式[IMG:image24.wmf]的系数是[IMG:image25.wmf]，次数是3次\nB. 一个有理数不是正数就是负数\nC. 用一个平面去截一个圆柱，截面[IMG:image26.wmf]形状可能是一个长方形\nD. 五棱柱有7个面，15条棱",
+      "_source_answer_excerpt": "8. 下列描述不正确的是（    ）\nA. 单项式[IMG:image43.wmf]的系数是[IMG:image44.wmf]，次数是3次\nB. 一个有理数不是正数就是负数\nC. 用一个平面去截一个圆柱，截面的形状可能是一个长方形\nD. 五棱柱有7个面，15条棱\n【答案】B\n【解析】\n【分析】根据单项式的系数，次数的定义，有理数的定义，用一个平面去截一个几何体等知识，一一判断即可．\n【详解】解：A、单项式[IMG:image43.wmf]的系数是[IMG:image44.wmf]，次数是3次，正确，本选项不符合题意；\nB、一个有理数不是正数就是负数或0，原说法错误，本选项符合题意；\nC、用一个平面去截一个圆柱，截面的形状可能是一个长方形，正确，本选项不符合题意；\nD、五棱柱有7个面，15条棱，正确，本选项不符合题意．\n故选：B．\n【点睛】本题考查单项式的系数，次数的定义，有理数的定义，用一个平面去截一个几何体等知识，解题的关键是熟练掌握基本知识．",
+      "options": [
+        "A. 单项式$-\\frac{a^2b}{3}$的系数是$-\\frac13$，次数是3次",
+        "B. 一个有理数不是正数就是负数",
+        "C. 用一个平面去截一个圆柱，截面的形状可能是一个长方形",
+        "D. 五棱柱有7个面，15条棱"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §1–3：源任务8，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 9,
+      "local_id": 9,
+      "type": "choice",
+      "chapter": "一元一次方程",
+      "knowledge_point": "一元一次方程/解一元一次方程",
+      "content": "按如图所示的程序进行计算，若输入$x$的值是3，则输出$y$的值为1．若输出$y$的值为3，则输入$x$的值是（     ）",
+      "answer": "A",
+      "explanation": "输入3得到$(3-b)/2=1$，故$b=1$。输出3时，$x\\ge-1$分支得$(x-1)/2=3$，$x=7$符合；$x<-1$分支得$-3x+2=3$，$x=-1/3$不符合分支条件，舍去。",
+      "round": 3,
+      "_source_question_number": "9",
+      "_source_mother_numbers": [
+        9
+      ],
+      "_source_paragraphs": [
+        24,
+        25,
+        26
+      ],
+      "_raw_excerpt": "9. 按如图所示的程序进行计算，若输入的值是3，则输出的值为1．若输出的值为3，则输入的值是（     ）\n\nA. \tB. \tC. 7或\tD. 或",
+      "_native_positioned_excerpt": "9. 按如图所示的程序进行计算，若输入[IMG:image27.wmf]的值是3，则输出[IMG:image28.wmf]的值为1．若输出[IMG:image28.wmf]的值为3，则输入[IMG:image27.wmf]的值是（     ）\n[IMG:image29.png]\n\t\t\tA. [IMG:image30.wmf]\tB. [IMG:image25.wmf]\tC. 7或[IMG:image25.wmf]\tD. [IMG:image31.wmf]或[IMG:image32.wmf]",
+      "_source_answer_excerpt": "9. 按如图所示的程序进行计算，若输入[IMG:image45.wmf]的值是3，则输出[IMG:image46.wmf]的值为1．若输出[IMG:image46.wmf]的值为3，则输入[IMG:image45.wmf]的值是（     ）\n[IMG:image47.png]\n\t\t\tA. [IMG:image48.wmf]\tB. [IMG:image44.wmf]\tC. 7或[IMG:image44.wmf]\tD. [IMG:image49.wmf]或[IMG:image50.wmf]\n【答案】A\n【解析】\n【分析】本题考查了程序框图的含义，一元一次方程的应用，正确理解程序是解题的关键．根据输入x的值是3，则输出y的值为1，得到[IMG:image51.wmf]，求得b，具体化后，分别令式子值为3，求得x的值，符合范围的就是所求．\n【详解】解：∵输入x的值是3，则输出y的值为1，\n∴[IMG:image51.wmf]，\n解得[IMG:image52.wmf]，\n∴当[IMG:image53.wmf]时，[IMG:image54.wmf]；当[IMG:image55.wmf]时，[IMG:image56.wmf]；\n当[IMG:image57.wmf]时，解得[IMG:image58.wmf]，符合题意；\n当[IMG:image59.wmf]时，解得[IMG:image60.wmf]，不符合题意；\n故选：A．",
+      "options": [
+        "A. $7$",
+        "B. $-\\frac13$",
+        "C. 7或$-\\frac13$",
+        "D. $-7$或$\\frac13$"
+      ],
+      "image_data": "data:image/png;base64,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6/fv3x8/fkT/7oIEQPcDyQcAnZGyisqeffsQQhUVFXdu3541fbr6jBku9+5V/zuttY2cnZ1zcnI+ffokJCREpVJjYmJYp+Tl5bW0tBBCeXl5HI2dd5qdiVlfXy8hIbFhwwbex9PUnDlz9uzZ0/S4pKQksWGQuLh407Pv3r2rra3t27fvlClTuB4iAPwAyQcAndTBQ4dYMygxDIuKijLZsmXokCH79uz5mpTUxkbIZDKZTJ40adL48eMRQpmZmQ1PvX37dvPmzePGjeN48PySmZmZnp5++fJl1reOUFBQ8OrVKxsbGz09vYbTLEpKSrZt26apqRkcHMyNeISEhMjk5p9u51PWzgAACnRJREFUE5nT1KlTm57y8fFBCC1cuJBMJru4uCxatEhdXX337t35+fncCBIA3oM5HwB0UlJSUmfOnduwbl3Dg2WlpVedna9duaKmprZ12zb95ctFRUX/2BSJRFJRUYmOjm742AUhhGFYTEzMiRMnGl0fGBh49+7djoW9YsWKlStXduxeNlGp1B07dtjZ2W3atKnRKVNT06SkpB8/fuA4npeXFxMTIygomJubO2/evLS0NITQlStXtLW1eRnq9+/fKRSKoaFho1P19fVv375FCGlray9evNjPz49EImEYFh4e/urVq+jo6D59+vAsTgC4BEY+AOi8DP/+W11dvelxHMfDwsI2rls3bPBgSwuLtLS0P84I6devH0KosLCw4cHr16/PmzePKLvSkKioqHxHNfscgdswDIuOjtbW1vb39798+bKXl1ejb4i3t3dmZqaPj4+goGB8fHxoaGh9ff3ff/+9bdu2mzdvzp07d91/kzxu+/DhQ0lJydq1a4cNG9boVHR0dFFREZlMvnfv3qRJk378+FFcXEwU3/vx48e1a9d4GScAXAIjH6A5OI4QiouLM9u/n9+h9HQSkpKtnP3169cFB4eLFy7MmTt3/IQJrVwpLy+PECouLmYdyc3NvXPnTsPKVyzEdjkdDbk1ubm5HasASyKRFBUVm136UVhYaGNj8/r1a2LySk5OzooVK+7evdt0/ENXV3fBggVv3rzx8fGJiIgwMDDYu3cvQsjExIR1TVFRETHZs1nZ2dkCAgIvX75s9ixRyeOPrwXDMEdHR3l5+dOnTzedtkI8cyGRSBYWFosXLyYOOjo6enl55eTkREVFsa48efy4eAtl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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷paragraph map与整页逐图核验image29.png：程序框图x≥−1走(x−b)/2，否则走−3x+2b",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "image29.png"
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务9，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r2_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 10,
+      "local_id": 10,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "下列结论：①一个数和它的倒数相等，则这个数是$\\pm1$和0；②若$0<m<1$，则$m<m^2$；③若$a+b<0$，且$ab>0$，则$|a+2b|=-a-2b$；④若$m$是有理数，则$|m|+m$是非负数；⑤若$c<0<a<b$，则$(a+b)(b-c)(c-a)>0$；其中正确的有（     ）",
+      "answer": "B",
+      "explanation": "①0无倒数，错误；②$0<m<1$时$m^2<m$，错误；③两数和负、积正，故$a,b$均负，绝对值化简成立；④$m\\ge0$时为$2m$，否则为0，成立；⑤前两因式正、末因式负，积负，错误。所以③④正确。",
+      "round": 3,
+      "_source_question_number": "10",
+      "_source_mother_numbers": [
+        10
+      ],
+      "_source_paragraphs": [
+        27,
+        28
+      ],
+      "_raw_excerpt": "10. 下列结论：①一个数和它的倒数相等，则这个数是和0；②若，则；③若，且，则；④若是有理数，则是非负数；⑤若，则；其中正确的有（     ）\nA. 1个\tB. 2个\tC. 3个\tD. 4个",
+      "_native_positioned_excerpt": "10. 下列结论：①一个数和它的倒数相等，则这个数是[IMG:image33.wmf]和0；②若[IMG:image34.wmf]，则[IMG:image35.wmf]；③若[IMG:image36.wmf]，且[IMG:image37.wmf]，则[IMG:image38.wmf]；④若[IMG:image39.wmf]是有理数，则[IMG:image40.wmf]是非负数；⑤若[IMG:image41.wmf]，则[IMG:image42.wmf]；其中正确的有（     ）\n\t\t\tA. 1个\tB. 2个\tC. 3个\tD. 4个",
+      "_source_answer_excerpt": "10. 下列结论：①一个数和它的倒数相等，则这个数是[IMG:image61.wmf]和0；②若[IMG:image62.wmf]，则[IMG:image63.wmf]；③若[IMG:image64.wmf]，且[IMG:image65.wmf]，则[IMG:image66.wmf]；④若[IMG:image67.wmf]是有理数，则[IMG:image68.wmf]是非负数；⑤若[IMG:image69.wmf]，则[IMG:image70.wmf]；其中正确的有（     ）\n\t\t\tA. 1个\tB. 2个\tC. 3个\tD. 4个\n【答案】B\n【解析】\n【分析】此题考查了有理数的知识，正确掌握倒数的意义，绝对值的化简，绝对值的性质，有理数乘法法则是解题的关键．根据倒数的意义，绝对值的化简，绝对值的性质，有理数乘法法则分别计算并判断即可．\n【详解】解：∵0没有倒数，\n∴①错误；\n∵[IMG:image62.wmf]，\n∴[IMG:image71.wmf]，\n∴②错误；\n∵[IMG:image64.wmf]，且[IMG:image65.wmf]，\n∴[IMG:image72.wmf]，\n∴[IMG:image73.wmf]，\n∴[IMG:image66.wmf]，\n∴③正确；\n当[IMG:image74.wmf]时，[IMG:image75.wmf]，\n当[IMG:image76.wmf]时，[IMG:image77.wmf]，\n∴[IMG:image68.wmf]是非负数，\n∴④正确；\n∵[IMG:image69.wmf]， \n∴[IMG:image78.wmf]，[IMG:image79.wmf]，[IMG:image80.wmf]，\n∴[IMG:image81.wmf]\n∴⑤错误．\n综上分析可知，正确的有2个．\n故选：B．\n二．填空题（共5小题，每小题3分）",
+      "options": [
+        "A. 1个",
+        "B. 2个",
+        "C. 3个",
+        "D. 4个"
+      ],
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务10，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 11,
+      "local_id": 11,
+      "type": "fill",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "如图，是一个正方体纸盒的展开图，按虚线折成正方体后，相对面上的两个数互为相反数，则$a=$____．",
+      "answer": "-1",
+      "explanation": "展开图中a与1相对，相对数互为相反数，所以a=-1。",
+      "round": 2,
+      "_source_question_number": "11",
+      "_source_mother_numbers": [
+        11
+      ],
+      "_source_paragraphs": [
+        30,
+        31
+      ],
+      "_raw_excerpt": "11. 如图，是一个正方体纸盒的展开图，按虚线折成正方体后，相对面上的两个数互为相反数，则________．\n",
+      "_native_positioned_excerpt": "11. 如图，是一个正方体纸盒的展开图，按虚线折成正方体后，相对面上的两个数互为相反数，则[IMG:image43.wmf]________．\n[IMG:image44.png]",
+      "_source_answer_excerpt": "11. 如图，是一个正方体纸盒的展开图，按虚线折成正方体后，相对面上的两个数互为相反数，则[IMG:image82.wmf]________．\n[IMG:image83.png]\n【答案】[IMG:image84.wmf]\n【解析】\n【分析】本题考查了正方体相对两个面上的文字，相反数的含义，灵活运用正方体的相对面关系是解题的关键．根据a的对面分别是[IMG:image85.wmf]，而相对面上的两个数互为相反数，可得出a的值．\n【详解】解：由图可知，a的对面分别是[IMG:image85.wmf]，\n∵相对面上的两个数互为相反数，\n∴[IMG:image86.wmf]．\n故答案为：[IMG:image84.wmf]．",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷paragraph map与整页逐图核验image44.png：立方体展开图a,2,1,c横排；−4在1上，b在a下",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "image44.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §1–3：源任务11，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r3_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 12,
+      "local_id": 12,
+      "type": "fill",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/单项式与多项式",
+      "content": "已知多项式$xy^3+x^2y-2xy^2+(m+3)xy$是关于$x$、$y$的四次三项式，则$m=$____．",
+      "answer": "-3",
+      "explanation": "四次项$xy^3$已经存在，要为三项式需$m+3=0$，所以$m=-3$。",
+      "round": 2,
+      "_source_question_number": "12",
+      "_source_mother_numbers": [
+        12
+      ],
+      "_source_paragraphs": [
+        32
+      ],
+      "_raw_excerpt": "12. 已知多项式是关于、四次三项式，则________．",
+      "_native_positioned_excerpt": "12. 已知多项式[IMG:image45.wmf]是关于[IMG:image27.wmf]、[IMG:image28.wmf][IMG:image26.wmf]四次三项式，则[IMG:image46.wmf]________．",
+      "_source_answer_excerpt": "12. 已知多项式[IMG:image87.wmf]是关于[IMG:image45.wmf]、[IMG:image46.wmf]的四次三项式，则[IMG:image88.wmf]________．\n【答案】[IMG:image89.wmf]\n【解析】\n【分析】此题考查了多项式的概念，解题的关键是熟练掌握多项式的概念．本题考查了多项式的概念，几个单项式的和叫做多项式．多项式中的每个单项式都叫做多项式的项，其中不含字母的项叫做常数项，各单项式的字母因数是每一项的系数，多项式的每一项都包括前面的符号，多项式中次数最高的项的次数叫做多项式的次数．根据定义作答即可．\n【详解】解：∵多项式[IMG:image87.wmf]是关于[IMG:image45.wmf]、[IMG:image46.wmf][IMG:image90.wmf]四次三项式，\n∴[IMG:image91.wmf]，\n解得：[IMG:image92.wmf]．\n故答案为：[IMG:image89.wmf]．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务12，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r2_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 13,
+      "local_id": 13,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "已知$a,b,c$的位置如图：则化简$|-a|-|c-b|+|a-c|=$____．",
+      "answer": "$-2a+b$",
+      "explanation": "由数轴得$a<0<b<c$，原式$=-a-(c-b)-(a-c)=-2a+b$。",
+      "round": 3,
+      "_source_question_number": "13",
+      "_source_mother_numbers": [
+        13
+      ],
+      "_source_paragraphs": [
+        33,
+        34
+      ],
+      "_raw_excerpt": "13. 已知的位置如图：则化简___________．\n",
+      "_native_positioned_excerpt": "13. 已知[IMG:image47.wmf]的位置如图：则化简[IMG:image48.wmf]___________．\n[IMG:image49.png]",
+      "_source_answer_excerpt": "13. 已知[IMG:image93.wmf]的位置如图：则化简[IMG:image94.wmf]___________．\n[IMG:image95.png]\n【答案】[IMG:image96.wmf]\n【解析】\n【分析】根据题中数轴可得[IMG:image97.wmf]，据此可推出[IMG:image98.wmf]，再根据绝对值的性质去掉待求式的绝对值符号，合并同类项即可．\n【详解】解：根据数轴可得[IMG:image97.wmf]，\n∴[IMG:image98.wmf]，\n∴原式[IMG:image99.wmf].\n故答案为：[IMG:image96.wmf]\n【点睛】本题考查的是利用数轴比较有理数的大小以及加减运算，正确理解绝对值的意义和有理数的运算法则是本题的解题关键．",
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAAAyCAYAAACgYEWAAAAEcUlEQVR4nO3csU8qSxgF8MPLK7TT/0AT1hhjY2eWQq0UaKxMrNRmiZVamlBSmFi4lNAY29t4m7draSNaWhBN3C3sbC3t9s3Mgg/F8SnXZYE5v8gFuXFnhx2OM98QM5EAiC9k8N890P1chM9l/uf/iWjYZOKAICLq9lfaJ0BEg4sBQURaDAgi0mJAEJEWA4KItBgQRKTFgCAiLQYEEWkNREA8Pj4a2fYgMe11MK2/vUo9IC4vL7Gzs5Na+9PT06m1PSjSvgZpkP2V/abPpR4QRDS4GBBEpMWAIBpiz8/PiR7/70SPTkSJkgGxu7uLiYkJLC0tYW1tTT3+KZxBEA2xqakpnJ6eYmxsDJubm5icnMTCwgIODg5wcXGBl5eXPzo+A4JoyMlwODk5wfn5uZo93N7ewnVd5PN5jI+PY2VlBUdHR7i5ufn+waMvWl5eln9Ypueb6MQf/TxvvA3bLa0x/1m7IkCi7e3t6P7+/kvve/5FKaIRIT/8JZcZH80UxC94rK6uqvvFxcUvH9PcImXoo7RVQL0hHtsOvLMa8tm0T4qoN7LeIMOhvasxOzurCpbtUJDLkF4YWoMQ4WAVgHIgl1gIykDBKolnTROimssgk5E3E/s/Gg4PD9UnQ9fX11XB8unpCWIJoeoSMiR6DQflqzWIJASeGzl2vDayXfFY3QfJt+vaEWw36mzJc8R5OF7ibQ8i9XoY1vfOsSdmkFEfhl0irq+vv1xP6EVqAaEGJezWhQniN+jr90nyPgyi+HycyKy3ifTx6zHKPKc19ry4z/Lam9T/70hnieGXYO0DbnCFPbXuz8Kas8X9PGaSrgOED2jKlt41lJ2ZF/828RAm3P6gUa+HjY2iGQWYsJpDoT4PLxJjTxWdfBzvN7rGA8VSKFKK9X+hLmb4QSscYsFdQ4T6Bqz+n5DRwn9+oSFe9zMj3h9xGNjuGfKvz+VR40aeVv9nEP5v1OGg3JkO4sL9rst8KMKIcTpAVDDPzwDVEnKZuGCZq47oNEqNPXNmSz+h7wHhqySYezNTCKsVceG6p/2UtFYwNx8QFGu4kjs6ro3G/hZGMSPCB7W4fLeMDeH7I9jZH5JODaJxh0BdE3FxqlUEkOt/B+tWFYlfq+yMaq35rtjw8eAZce36w9ne62dAssUN8UwDd0G6p5aEuM5UR6WdfqEvJk7HgGXSRf+mvpdFg46tTcdTW43tHQ3H608lWe2YcJvzw+1eeX3svuwmpSNwHdG/9vh713fqYuhHrX2UMgXAC1ATvzpDuasiv41qHcWr0eeXMqjMBbjqqAfJKr/1awPB1R7rQWTqJynzqAUuULFUUc6qyKwwKxza9Yc3dZ+wiq39Bpwyw4Fihs4gSIZBzrpDuTVrCv0qjiv7aG68nVGQ2QydQRCyRZTlJKq1tWlV7jBXZjjQW5xBEJEWZxBEpMWAICItBgQRaTEgiEiLAUFEWgwIItJiQBCRFgOCiLQYEESkxYAgIi0GBBFpMSCISIsBQURaDAgi0mJAEJHWvwC8XHufLhh8AAAAAElFTkSuQmCC",
+      "_image_verified": true,
+      "_image_verified_note": "原卷paragraph map与整页逐图核验image49.png：数轴a<0<b<c",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "image49.png"
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务13，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r2_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 14,
+      "local_id": 14,
+      "type": "calculation",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/代数式求值",
+      "content": "若$a$，$b$互为倒数，$a$，$c$互为相反数，且$d$的绝对值为2，则代数式$d^2-d\\cdot(\\frac{a+ab+c}{2})^3$的值为____．",
+      "answer": "$\\frac{15}{4}$或$\\frac{17}{4}$",
+      "explanation": "$ab=1,a+c=0,d=\\pm2$。原式$=4-d/8$；$d=2$得$15/4$，$d=-2$得$17/4$，两个值均须给出。",
+      "round": 2,
+      "_source_question_number": "14",
+      "_source_mother_numbers": [
+        14
+      ],
+      "_source_paragraphs": [
+        35
+      ],
+      "_raw_excerpt": "14. 若，互为倒数，，互为相反数，且的绝对值为2，则代数式的值为________．",
+      "_native_positioned_excerpt": "14. 若[IMG:image6.wmf]，[IMG:image50.wmf]互为倒数，[IMG:image6.wmf]，[IMG:image51.wmf]互为相反数，且[IMG:image52.wmf]的绝对值为2，则代数式[IMG:image53.wmf]的值为________．",
+      "_source_answer_excerpt": "14. 若[IMG:image8.wmf]，[IMG:image100.wmf]互为倒数，[IMG:image8.wmf]，[IMG:image101.wmf]互为相反数，且[IMG:image102.wmf]的绝对值为2，则代数式[IMG:image103.wmf]的值为________．\n【答案】[IMG:image104.wmf]或[IMG:image105.wmf]\n【解析】\n【分析】由题意知，[IMG:image106.wmf]，[IMG:image107.wmf]，[IMG:image108.wmf]，则[IMG:image109.wmf]，[IMG:image110.wmf]，分[IMG:image111.wmf]，[IMG:image112.wmf]，两种情况计算求解即可．\n【详解】解：由题意知，[IMG:image106.wmf]，[IMG:image107.wmf]，[IMG:image108.wmf]，\n∴[IMG:image109.wmf]，[IMG:image110.wmf]，\n当[IMG:image111.wmf]时，[IMG:image113.wmf]；\n当[IMG:image112.wmf]时，[IMG:image114.wmf]；\n综上所述，代数式[IMG:image90.wmf]值为[IMG:image104.wmf]或[IMG:image105.wmf]．\n故答案为：[IMG:image104.wmf]或[IMG:image105.wmf]\n【点睛】本题考查了倒数，相反数，绝对值，代数式求值．熟练掌握倒数，相反数，绝对值是解题的关键．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务14，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r3_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 15,
+      "local_id": 15,
+      "type": "fill",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/用字母表示数",
+      "content": "观察下面三行数：\n\n| | 第1个数 | 第2个数 | 第3个数 | 第4个数 | … |\n|---|---|---|---|---|---|\n| 第①行 | -3 | 9 | -27 | 81 | … |\n| 第②行 | 9 | -27 | 81 | -243 | … |\n| 第③行 | -2 | 10 | -26 | 82 | … |\n\n设x，y，z分别为第①、②、③行的第$2024$个数，则$x+\\frac23y+z$的值为____．",
+      "answer": "1",
+      "explanation": "相同列第二行是第一行的$-3$倍，第三行是第一行加1，故$y=-3x,z=x+1$，$x+\\frac23y+z=x-2x+x+1=1$。",
+      "round": 3,
+      "_source_question_number": "15",
+      "_source_mother_numbers": [
+        15
+      ],
+      "_source_paragraphs": [
+        36,
+        37
+      ],
+      "_raw_excerpt": "15. 观察下面三行数：\n设x，y，z分别为第①、②、③行的第个数，则的值为________．",
+      "_native_positioned_excerpt": "15. 观察下面三行数：\n设x，y，z分别为第①、②、③行的第[IMG:image58.wmf]个数，则[IMG:image59.wmf]的值为________．",
+      "_source_answer_excerpt": "15. 观察下面三行数：\n设x，y，z分别为第①、②、③行的第[IMG:image119.wmf]个数，则[IMG:image120.wmf]的值为________．\n【答案】1\n【解析】\n【分析】本题主要考查了数字规律探索题，总结规律，然后已知字母的值，求代数式的值．观察第一行可以得到[IMG:image121.wmf]，然后根据第②行数是第①行相应的数乘[IMG:image122.wmf]得到的，第③行数是第①行相应的数加[IMG:image85.wmf]得到[IMG:image123.wmf]，[IMG:image124.wmf]，代入计算即可．\n【详解】解：∵第①行数是：[IMG:image125.wmf]，[IMG:image126.wmf]，[IMG:image127.wmf]，[IMG:image128.wmf]，…，[IMG:image129.wmf]，第②行数是第①行相应的数乘[IMG:image122.wmf]得到的，第③行数是第①行相应的数加[IMG:image85.wmf]得到，\n∴[IMG:image121.wmf]，[IMG:image123.wmf]，[IMG:image124.wmf]，\n∴[IMG:image130.wmf]，\n故答案为：[IMG:image85.wmf]．\n三．解答题（共7小题，共55分）",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "G7 rubric §1–3：源任务15，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r1_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 16,
+      "local_id": 16,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n1. $(-12)-(-\\frac65)+(-8)-\\frac7{10}$；",
+      "answer": "$-\\frac{39}{2}$",
+      "explanation": "$-20+6/5-7/10=-39/2$。",
+      "round": 2,
+      "_source_question_number": "16(1)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "_raw_excerpt": "16. 计算\n（1）；\n（2）\n（3）；\n（4）",
+      "_native_positioned_excerpt": "16. 计算\n（1）[IMG:image60.wmf]；\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]；\n（4）[IMG:image63.wmf]",
+      "_source_answer_excerpt": "16. 计算\n（1）[IMG:image131.wmf]；\n（2）[IMG:image132.wmf]\n（3）[IMG:image133.wmf]；\n（4）[IMG:image134.wmf]\n【答案】（1）[IMG:image135.wmf]    \n（2）[IMG:image136.wmf]    \n（3）14    （4）[IMG:image137.wmf]\n【解析】\n【分析】本题主要考查了有理数加减混合运算，乘除混合运算，乘法分配律，含乘方的有理数混合运算，熟练掌握有理数混合运算法则，准确计算是解题的关键；\n（1）根据有理数加减混合运算法则计算即可；\n（2）根据乘除混合运算求解即可；\n（3）根据乘法分配律和有理数的乘方运算求解即可；\n（4）先算乘方，再算乘除，再算加减即可．\n【小问1详解】\n解：原式[IMG:image138.wmf]\n[IMG:image139.wmf]\n[IMG:image140.wmf]\n[IMG:image141.wmf]；\n【小问2详解】\n解：原式[IMG:image142.wmf]\n[IMG:image143.wmf]；\n【小问3详解】\n解：原式[IMG:image144.wmf]\n[IMG:image145.wmf]\n[IMG:image146.wmf]\n[IMG:image147.wmf]；\n【小问4详解】\n解：原式＝[IMG:image148.wmf]\n[IMG:image149.wmf]\n[IMG:image150.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q16",
+      "group_order": 1,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务16(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 17,
+      "local_id": 17,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n2. $(-3)\\times\\frac56\\times(-\\frac95)\\div(-\\frac12)$",
+      "answer": "-9",
+      "explanation": "$(-3)\\times(5/6)\\times(-9/5)\\times(-2)=-9$。",
+      "round": 2,
+      "_source_question_number": "16(2)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "_raw_excerpt": "16. 计算\n（1）；\n（2）\n（3）；\n（4）",
+      "_native_positioned_excerpt": "16. 计算\n（1）[IMG:image60.wmf]；\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]；\n（4）[IMG:image63.wmf]",
+      "_source_answer_excerpt": "16. 计算\n（1）[IMG:image131.wmf]；\n（2）[IMG:image132.wmf]\n（3）[IMG:image133.wmf]；\n（4）[IMG:image134.wmf]\n【答案】（1）[IMG:image135.wmf]    \n（2）[IMG:image136.wmf]    \n（3）14    （4）[IMG:image137.wmf]\n【解析】\n【分析】本题主要考查了有理数加减混合运算，乘除混合运算，乘法分配律，含乘方的有理数混合运算，熟练掌握有理数混合运算法则，准确计算是解题的关键；\n（1）根据有理数加减混合运算法则计算即可；\n（2）根据乘除混合运算求解即可；\n（3）根据乘法分配律和有理数的乘方运算求解即可；\n（4）先算乘方，再算乘除，再算加减即可．\n【小问1详解】\n解：原式[IMG:image138.wmf]\n[IMG:image139.wmf]\n[IMG:image140.wmf]\n[IMG:image141.wmf]；\n【小问2详解】\n解：原式[IMG:image142.wmf]\n[IMG:image143.wmf]；\n【小问3详解】\n解：原式[IMG:image144.wmf]\n[IMG:image145.wmf]\n[IMG:image146.wmf]\n[IMG:image147.wmf]；\n【小问4详解】\n解：原式＝[IMG:image148.wmf]\n[IMG:image149.wmf]\n[IMG:image150.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q16",
+      "group_order": 2,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务16(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 18,
+      "local_id": 18,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n3. $(-1)^{2024}\\times5-24\\times(\\frac1{12}-\\frac56+\\frac38)$；",
+      "answer": "14",
+      "explanation": "$5-(2-20+9)=14$。",
+      "round": 2,
+      "_source_question_number": "16(3)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "_raw_excerpt": "16. 计算\n（1）；\n（2）\n（3）；\n（4）",
+      "_native_positioned_excerpt": "16. 计算\n（1）[IMG:image60.wmf]；\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]；\n（4）[IMG:image63.wmf]",
+      "_source_answer_excerpt": "16. 计算\n（1）[IMG:image131.wmf]；\n（2）[IMG:image132.wmf]\n（3）[IMG:image133.wmf]；\n（4）[IMG:image134.wmf]\n【答案】（1）[IMG:image135.wmf]    \n（2）[IMG:image136.wmf]    \n（3）14    （4）[IMG:image137.wmf]\n【解析】\n【分析】本题主要考查了有理数加减混合运算，乘除混合运算，乘法分配律，含乘方的有理数混合运算，熟练掌握有理数混合运算法则，准确计算是解题的关键；\n（1）根据有理数加减混合运算法则计算即可；\n（2）根据乘除混合运算求解即可；\n（3）根据乘法分配律和有理数的乘方运算求解即可；\n（4）先算乘方，再算乘除，再算加减即可．\n【小问1详解】\n解：原式[IMG:image138.wmf]\n[IMG:image139.wmf]\n[IMG:image140.wmf]\n[IMG:image141.wmf]；\n【小问2详解】\n解：原式[IMG:image142.wmf]\n[IMG:image143.wmf]；\n【小问3详解】\n解：原式[IMG:image144.wmf]\n[IMG:image145.wmf]\n[IMG:image146.wmf]\n[IMG:image147.wmf]；\n【小问4详解】\n解：原式＝[IMG:image148.wmf]\n[IMG:image149.wmf]\n[IMG:image150.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q16",
+      "group_order": 3,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务16(3)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 19,
+      "local_id": 19,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n4. $(-3)^3-60\\div2^2\\times\\frac15+|-2|$",
+      "answer": "-28",
+      "explanation": "$-27-60\\div4\\times(1/5)+2=-27-3+2=-28$。",
+      "round": 2,
+      "_source_question_number": "16(4)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "_raw_excerpt": "16. 计算\n（1）；\n（2）\n（3）；\n（4）",
+      "_native_positioned_excerpt": "16. 计算\n（1）[IMG:image60.wmf]；\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]；\n（4）[IMG:image63.wmf]",
+      "_source_answer_excerpt": "16. 计算\n（1）[IMG:image131.wmf]；\n（2）[IMG:image132.wmf]\n（3）[IMG:image133.wmf]；\n（4）[IMG:image134.wmf]\n【答案】（1）[IMG:image135.wmf]    \n（2）[IMG:image136.wmf]    \n（3）14    （4）[IMG:image137.wmf]\n【解析】\n【分析】本题主要考查了有理数加减混合运算，乘除混合运算，乘法分配律，含乘方的有理数混合运算，熟练掌握有理数混合运算法则，准确计算是解题的关键；\n（1）根据有理数加减混合运算法则计算即可；\n（2）根据乘除混合运算求解即可；\n（3）根据乘法分配律和有理数的乘方运算求解即可；\n（4）先算乘方，再算乘除，再算加减即可．\n【小问1详解】\n解：原式[IMG:image138.wmf]\n[IMG:image139.wmf]\n[IMG:image140.wmf]\n[IMG:image141.wmf]；\n【小问2详解】\n解：原式[IMG:image142.wmf]\n[IMG:image143.wmf]；\n【小问3详解】\n解：原式[IMG:image144.wmf]\n[IMG:image145.wmf]\n[IMG:image146.wmf]\n[IMG:image147.wmf]；\n【小问4详解】\n解：原式＝[IMG:image148.wmf]\n[IMG:image149.wmf]\n[IMG:image150.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q16",
+      "group_order": 4,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务16(4)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 20,
+      "local_id": 20,
+      "type": "calculation",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/整式加减",
+      "content": "化简：\n1. $7a+3a^2+2a-a^2+3$；",
+      "answer": "$2a^2+9a+3$",
+      "explanation": "合并同类项，$(3-1)a^2+(7+2)a+3=2a^2+9a+3$。",
+      "round": 2,
+      "_source_question_number": "17(1)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        44,
+        45,
+        46
+      ],
+      "_raw_excerpt": "17. 化简\n（1）；\n（2）",
+      "_native_positioned_excerpt": "17. 化简\n（1）[IMG:image64.wmf]；\n（2）[IMG:image65.wmf]",
+      "_source_answer_excerpt": "17. 化简\n（1）[IMG:image151.wmf]；\n（2）[IMG:image152.wmf]\n【答案】（1）[IMG:image153.wmf]    \n（2）[IMG:image154.wmf]\n【解析】\n【分析】本题考查的是整式的加减运算，掌握去括号，合并同类项的法则是解本题的关键；\n（1）把同类项的系数相加减，字母与字母的指数不变，即可得到答案；\n（2）先去括号，再合并同类项即可．\n【小问1详解】\n解：[IMG:image151.wmf]\n＝[IMG:image155.wmf]\n＝[IMG:image153.wmf]；\n【小问2详解】\n解：[IMG:image152.wmf]\n[IMG:image156.wmf]\n＝[IMG:image154.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q17",
+      "group_order": 1,
+      "_common_prefix_raw": "化简：",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务17(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r3_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 21,
+      "local_id": 21,
+      "type": "calculation",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/整式加减",
+      "content": "化简：\n2. $-5(x-2y+1)-(1-3x+4y)$",
+      "answer": "$-2x+6y-6$",
+      "explanation": "去括号得$-5x+10y-5-1+3x-4y=-2x+6y-6$。",
+      "round": 2,
+      "_source_question_number": "17(2)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        44,
+        45,
+        46
+      ],
+      "_raw_excerpt": "17. 化简\n（1）；\n（2）",
+      "_native_positioned_excerpt": "17. 化简\n（1）[IMG:image64.wmf]；\n（2）[IMG:image65.wmf]",
+      "_source_answer_excerpt": "17. 化简\n（1）[IMG:image151.wmf]；\n（2）[IMG:image152.wmf]\n【答案】（1）[IMG:image153.wmf]    \n（2）[IMG:image154.wmf]\n【解析】\n【分析】本题考查的是整式的加减运算，掌握去括号，合并同类项的法则是解本题的关键；\n（1）把同类项的系数相加减，字母与字母的指数不变，即可得到答案；\n（2）先去括号，再合并同类项即可．\n【小问1详解】\n解：[IMG:image151.wmf]\n＝[IMG:image155.wmf]\n＝[IMG:image153.wmf]；\n【小问2详解】\n解：[IMG:image152.wmf]\n[IMG:image156.wmf]\n＝[IMG:image154.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q17",
+      "group_order": 2,
+      "_common_prefix_raw": "化简：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务17(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r1_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 22,
+      "local_id": 22,
+      "type": "subjective",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/整式加减",
+      "content": "先合并同类项，再求值：$(x^2y^2+3xy)-7x^2y^2-5(\\frac12xy+x^2y^2)$，其中$x=-1$，$y=2$．",
+      "answer": "$-11x^2y^2+\\frac12xy$；$-45$",
+      "explanation": "家长审核要点：须先合并同类项，再代入。原式$=(1-7-5)x^2y^2+(3-5/2)xy=-11x^2y^2+\\frac12xy$；代入$x=-1,y=2$得$-44-1=-45$。",
+      "round": 2,
+      "_source_question_number": "18",
+      "_source_mother_numbers": [
+        18
+      ],
+      "_source_paragraphs": [
+        47
+      ],
+      "_raw_excerpt": "18 先合并同类项，再求值：，其中，．",
+      "_native_positioned_excerpt": "18[IMG:image66.wmf] 先合并同类项，再求值：[IMG:image67.wmf]，其中[IMG:image68.wmf]，[IMG:image69.wmf]．",
+      "_source_answer_excerpt": "18. 先合并同类项，再求值：[IMG:image157.wmf]，其中[IMG:image158.wmf]，[IMG:image159.wmf]．\n【答案】[IMG:image160.wmf]，[IMG:image161.wmf]\n【解析】\n【分析】本题考查了整式的化简求值，熟练掌握整式的加减运算法则是解题的关键；根据去括号，合并同类项，先化简整式，再代入求值即可．\n【详解】解：原式[IMG:image162.wmf]\n[IMG:image163.wmf]，\n当[IMG:image164.wmf]时，\n原式[IMG:image165.wmf]\n[IMG:image166.wmf]\n[IMG:image167.wmf]．",
+      "_parent_review_criteria": "家长审核要点：须先合并同类项，再代入。原式$=(1-7-5)x^2y^2+(3-5/2)xy=-11x^2y^2+\\frac12xy$；代入$x=-1,y=2$得$-44-1=-45$。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "G7 rubric §1–3：源任务18，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r1_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 23,
+      "local_id": 23,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "「勤俭节约」是中华民族的传统美德，为了在深外校园开展「勤俭节约从我做起」的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为「$+$」，每天不足50包的记为「$-$」，统计表格如下：\n\n| 周一 | 周二 | 周三 | 周四 | 周五 |\n|---|---|---|---|---|\n| +4 | -1 | -3 | +2 | +1 |\n\n1. 本周周____（填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是____包．",
+      "answer": "三,47",
+      "explanation": "最小记录为周三的-3，数量为50-3=47包。",
+      "round": 2,
+      "_source_question_number": "19(1)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "_raw_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“”，每天不足50包的记为“”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．",
+      "_native_positioned_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“[IMG:image70.wmf]”，每天不足50包的记为“[IMG:image71.wmf]”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．",
+      "_source_answer_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“[IMG:image168.wmf]”，每天不足50包的记为“[IMG:image169.wmf]”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．\n【答案】（1）三，47    \n（2）本周周一至周五七年级同学使用擦手纸的总金额为759元\n【解析】\n【分析】此题考查了正负数的应用，有理数运算的应用，读懂题意，正确列式计算是解题的关键．\n（1）比较表格中的数据即可得到结论；\n（2）先求出表格中数据之和，求出总数，用总数乘以单价即可得到购买口罩的总金额．\n【小问1详解】\n解：由题意可得：本周周三七年级同学使用擦手纸的总包数最少， \n数量为：[IMG:image173.wmf]（只）．\n【小问2详解】\n解：[IMG:image174.wmf]\n[IMG:image175.wmf]\n[IMG:image176.wmf]\n[IMG:image177.wmf]（元）．\n答：本周周一至周五七年级同学使用擦手纸的总金额为759元．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q19",
+      "group_order": 1,
+      "_common_prefix_raw": "「勤俭节约」是中华民族的传统美德，为了在深外校园开展「勤俭节约从我做起」的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为「$+$」，每天不足50包的记为「$-$」，统计表格如下：\n\n| 周一 | 周二 | 周三 | 周四 | 周五 |\n|---|---|---|---|---|\n| +4 | -1 | -3 | +2 | +1 |\n",
+      "answer_blanks": [
+        "三",
+        "47"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务19(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r1_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 24,
+      "local_id": 24,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "「勤俭节约」是中华民族的传统美德，为了在深外校园开展「勤俭节约从我做起」的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为「$+$」，每天不足50包的记为「$-$」，统计表格如下：\n\n| 周一 | 周二 | 周三 | 周四 | 周五 |\n|---|---|---|---|---|\n| +4 | -1 | -3 | +2 | +1 |\n\n2. 若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．",
+      "answer": "759元",
+      "explanation": "总数$50\\times5+(4-1-3+2+1)=253$包，总金额$253\\times3=759$元。",
+      "round": 2,
+      "_source_question_number": "19(2)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "_raw_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“”，每天不足50包的记为“”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．",
+      "_native_positioned_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“[IMG:image70.wmf]”，每天不足50包的记为“[IMG:image71.wmf]”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．",
+      "_source_answer_excerpt": "19. “勤俭节约”是中华民族的传统美德，为了在深外校园开展“勤俭节约从我做起”的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为“[IMG:image168.wmf]”，每天不足50包的记为“[IMG:image169.wmf]”，统计表格如下：\n\n（1）本周周      （填一、二、三、四或五）七年级同学使用擦手纸的总包数最少，数量是      包．\n（2）若一包擦手纸是3元，求本周周一至周五七年级同学使用擦手纸的总金额．\n【答案】（1）三，47    \n（2）本周周一至周五七年级同学使用擦手纸的总金额为759元\n【解析】\n【分析】此题考查了正负数的应用，有理数运算的应用，读懂题意，正确列式计算是解题的关键．\n（1）比较表格中的数据即可得到结论；\n（2）先求出表格中数据之和，求出总数，用总数乘以单价即可得到购买口罩的总金额．\n【小问1详解】\n解：由题意可得：本周周三七年级同学使用擦手纸的总包数最少， \n数量为：[IMG:image173.wmf]（只）．\n【小问2详解】\n解：[IMG:image174.wmf]\n[IMG:image175.wmf]\n[IMG:image176.wmf]\n[IMG:image177.wmf]（元）．\n答：本周周一至周五七年级同学使用擦手纸的总金额为759元．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q19",
+      "group_order": 2,
+      "_common_prefix_raw": "「勤俭节约」是中华民族的传统美德，为了在深外校园开展「勤俭节约从我做起」的宣传活动，喜欢统计的派派从学校了解到，七年级上周五天平均每天约使用擦手纸50包，于是派派统计了本周七年级每天的擦手纸的使用情况，制作了如下的一个统计表，以50包为标准，其中每天超过50包的记为「$+$」，每天不足50包的记为「$-$」，统计表格如下：\n\n| 周一 | 周二 | 周三 | 周四 | 周五 |\n|---|---|---|---|---|\n| +4 | -1 | -3 | +2 | +1 |\n",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务19(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r2_candidate_03未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 25,
+      "local_id": 25,
+      "type": "calculation",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/整式加减",
+      "content": "老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n1. 设所捂的整式为A，求整式A；",
+      "answer": "$3x^2+2xy+10y-1$",
+      "explanation": "由等式得$A=5xy+10y-1+3(x^2-xy)=3x^2+2xy+10y-1$。",
+      "round": 3,
+      "_source_question_number": "20(1)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "_raw_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n \n（1）设所捂的整式为A，求整式A；\n（2）在（1）条件下，设，若的值与的取值无关，求的值．",
+      "_native_positioned_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n[IMG:image77.png] [IMG:image78.wmf][IMG:image79.wmf]\n（1）设所捂的整式为A，求整式A；\n（2）在（1）[IMG:image26.wmf]条件下，设[IMG:image80.wmf]，若[IMG:image81.wmf]的值与[IMG:image28.wmf]的取值无关，求[IMG:image27.wmf]的值．",
+      "_source_answer_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n[IMG:image178.png] [IMG:image179.wmf][IMG:image180.wmf]\n（1）设所捂的整式为A，求整式A；\n（2）在（1）的条件下，设[IMG:image181.wmf]，若[IMG:image182.wmf]的值与[IMG:image46.wmf]的取值无关，求[IMG:image45.wmf]的值．\n【答案】（1）所捂的整式A为[IMG:image183.wmf]    \n（2）[IMG:image184.wmf]\n【解析】\n【分析】本题考查了整式的加减，整式加减中的无关型问题，熟练掌握整式的加减运算法则是解题的关键；\n（1）通过移项再相加减求解即可；\n（2）先求出[IMG:image182.wmf]，结果整理为[IMG:image185.wmf]，根据与y无关，则[IMG:image186.wmf]为0求解即可．\n【小问1详解】\n解：根据题意得：[IMG:image187.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]，\n∴整式A为[IMG:image183.wmf]；\n[IMG:image190.wmf]小问2详解】\n解：[IMG:image191.wmf]\n[IMG:image180.wmf]\n[IMG:image180.wmf]\n[IMG:image192.wmf]，\n∵[IMG:image193.wmf]的值与y的取值无关，\n∴[IMG:image194.wmf]，\n[IMG:image195.wmf]，\n[IMG:image18.wmf][IMG:image45.wmf]的值为[IMG:image196.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q20",
+      "group_order": 1,
+      "_common_prefix_raw": "老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原生同一段三个图77/78/79仅裁空白边、按原顺序无缩放拼接，完整保留手掌、减号及等式，未重画",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "q20_native_expression.png",
+        "components": [
+          "image77.png",
+          "image78.png",
+          "image79.png"
+        ],
+        "native_paragraph": 53
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务20(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r3_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 26,
+      "local_id": 26,
+      "type": "calculation",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/整式加减",
+      "content": "老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n2. 在（1）的条件下，设$B=x^2-xy$，若$A-3B$的值与$y$的取值无关，求$x$的值．",
+      "answer": "-2",
+      "explanation": "$A-3B=5xy+10y-1=(5x+10)y-1$，与$y$无关则$5x+10=0$，所以$x=-2$。",
+      "round": 3,
+      "_source_question_number": "20(2)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "_raw_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n \n（1）设所捂的整式为A，求整式A；\n（2）在（1）条件下，设，若的值与的取值无关，求的值．",
+      "_native_positioned_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n[IMG:image77.png] [IMG:image78.wmf][IMG:image79.wmf]\n（1）设所捂的整式为A，求整式A；\n（2）在（1）[IMG:image26.wmf]条件下，设[IMG:image80.wmf]，若[IMG:image81.wmf]的值与[IMG:image28.wmf]的取值无关，求[IMG:image27.wmf]的值．",
+      "_source_answer_excerpt": "20. 老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：\n[IMG:image178.png] [IMG:image179.wmf][IMG:image180.wmf]\n（1）设所捂的整式为A，求整式A；\n（2）在（1）的条件下，设[IMG:image181.wmf]，若[IMG:image182.wmf]的值与[IMG:image46.wmf]的取值无关，求[IMG:image45.wmf]的值．\n【答案】（1）所捂的整式A为[IMG:image183.wmf]    \n（2）[IMG:image184.wmf]\n【解析】\n【分析】本题考查了整式的加减，整式加减中的无关型问题，熟练掌握整式的加减运算法则是解题的关键；\n（1）通过移项再相加减求解即可；\n（2）先求出[IMG:image182.wmf]，结果整理为[IMG:image185.wmf]，根据与y无关，则[IMG:image186.wmf]为0求解即可．\n【小问1详解】\n解：根据题意得：[IMG:image187.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]，\n∴整式A为[IMG:image183.wmf]；\n[IMG:image190.wmf]小问2详解】\n解：[IMG:image191.wmf]\n[IMG:image180.wmf]\n[IMG:image180.wmf]\n[IMG:image192.wmf]，\n∵[IMG:image193.wmf]的值与y的取值无关，\n∴[IMG:image194.wmf]，\n[IMG:image195.wmf]，\n[IMG:image18.wmf][IMG:image45.wmf]的值为[IMG:image196.wmf]．",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q20",
+      "group_order": 2,
+      "_common_prefix_raw": "老师在黑板上写了一个正确的演算过程，随后用手掌捂住了方框内的整式，形式如下：",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原生同一段三个图77/78/79仅裁空白边、按原顺序无缩放拼接，完整保留手掌、减号及等式，未重画",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+        "name": "q20_native_expression.png",
+        "components": [
+          "image77.png",
+          "image78.png",
+          "image79.png"
+        ],
+        "native_paragraph": 53
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务20(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r2_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 27,
+      "local_id": 27,
+      "type": "fill",
+      "chapter": "一元一次方程",
+      "knowledge_point": "整式/单项式与多项式",
+      "content": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．\n1. $a=$____，$b=$____；",
+      "answer": "4,16",
+      "explanation": "$2x^3y$的次数是4，常数项为16，所以$a=4,b=16$。",
+      "round": 3,
+      "_source_question_number": "22(1)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "_raw_excerpt": "22. 已知多项式的次数为，常数项为，，分别对应着数轴上的A、两点．\n（1）      ，      ；\n（2）若点从点A出发，以每秒3个单位长度单位的速度向轴正半轴运动，求运动时间为多少时，点到点A的距离是点到点的距离的2倍；\n（3）数轴上还有一点所表示的数为30，点从点A出发，同时从点出发，以每秒3个单位长度的速度向点运动，当到达点后，立即以同样的速度返回A点，以每秒1个单位长度的速度向数轴正方向运动，当重新运动到A时，，同时停止运动．当，两点之间的距离为6个单位长度时，此时点运动的时间为      秒．（直接写答案）",
+      "_native_positioned_excerpt": "22. 已知多项式[IMG:image102.wmf]的次数为[IMG:image6.wmf]，常数项为[IMG:image50.wmf]，[IMG:image6.wmf]，[IMG:image50.wmf]分别对应着数轴上的A、[IMG:image103.wmf]两点．\n（1）[IMG:image43.wmf]      ，[IMG:image104.wmf]      ；\n（2）若点[IMG:image105.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image27.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image105.wmf]到点A的距离是点[IMG:image105.wmf]到点[IMG:image103.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image106.wmf]所表示的数为30，点[IMG:image105.wmf]从点A出发，同时[IMG:image107.wmf]从点[IMG:image103.wmf]出发，[IMG:image105.wmf]以每秒3个单位长度的速度向[IMG:image106.wmf]点运动，当[IMG:image105.wmf]到达[IMG:image106.wmf]点后，立即以同样的速度返回A点，[IMG:image107.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image105.wmf]重新运动到A时，[IMG:image105.wmf]，[IMG:image107.wmf]同时停止运动．当[IMG:image105.wmf]，[IMG:image107.wmf]两点之间的距离为6个单位长度时，此时[IMG:image107.wmf]点运动的时间为      秒．（直接写答案）",
+      "_source_answer_excerpt": "22. 已知多项式[IMG:image229.wmf]的次数为[IMG:image8.wmf]，常数项为[IMG:image100.wmf]，[IMG:image8.wmf]，[IMG:image100.wmf]分别对应着数轴上的A、[IMG:image230.wmf]两点．\n（1）[IMG:image82.wmf]      ，[IMG:image231.wmf]      ；\n（2）若点[IMG:image232.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image45.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image232.wmf]到点A的距离是点[IMG:image232.wmf]到点[IMG:image230.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image233.wmf]所表示的数为30，点[IMG:image232.wmf]从点A出发，同时[IMG:image234.wmf]从点[IMG:image230.wmf]出发，[IMG:image232.wmf]以每秒3个单位长度的速度向[IMG:image233.wmf]点运动，当[IMG:image232.wmf]到达[IMG:image233.wmf]点后，立即以同样的速度返回A点，[IMG:image234.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image232.wmf]重新运动到A时，[IMG:image232.wmf]，[IMG:image234.wmf]同时停止运动．当[IMG:image232.wmf]，[IMG:image234.wmf]两点之间的距离为6个单位长度时，此时[IMG:image234.wmf]点运动的时间为      秒．（直接写答案）\n【答案】（1）4，16    \n（2）运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍    \n（3）点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6\n【解析】\n【分析】本题考查一元一次方程的应用，数轴上的动点问题，解题的关键是分类讨论，分别找等量列方程．\n（1）根据多项式的次数，常数项的概念求解即可；\n（2）设运动t秒，根据点P到点A的距离是点P到点B的距离的2倍列方程求解即可；\n（3）分两种情况讨论，点P到达C之前和点P到达C之后，再分别列方程求解即可．\n【小问1详解】\n解：∵多项式[IMG:image229.wmf][IMG:image90.wmf]次数为a，常数项为b，\n∴[IMG:image237.wmf]，\n故答案为：4，16；\n【小问2详解】\n解：设运动t秒，点P到点A的距离是点P到点B的距离的2倍，则点P表示的数为：[IMG:image238.wmf]，\n根据题意得：[IMG:image239.wmf]，\n解得[IMG:image240.wmf]或[IMG:image241.wmf]，\n答：运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍；\n【小问3详解】\n解：当点P到达C时，时间为[IMG:image242.wmf]秒，\n设运动x秒，P，Q两点之间的距离为6个单位长度，\n①点P到达C之前，P，Q两点表示的数分别为：[IMG:image243.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image246.wmf]，解得[IMG:image247.wmf]或[IMG:image248.wmf]（舍去），\n②点P到达C之后，P，Q两点表示[IMG:image90.wmf]数分别为：[IMG:image249.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image250.wmf]，解得[IMG:image251.wmf]或[IMG:image252.wmf]（舍去），\n综上所述，点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6个单位长度．\n[IMG:image253.png]",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q22",
+      "group_order": 1,
+      "_common_prefix_raw": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．",
+      "answer_blanks": [
+        "4",
+        "16"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §1–3：源任务22(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R1。最近候选g7_math_r2_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 28,
+      "local_id": 28,
+      "type": "calculation",
+      "chapter": "一元一次方程",
+      "knowledge_point": "一元一次方程/应用题-行程",
+      "content": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．\n2. 若点$P$从点A出发，以每秒3个单位长度单位的速度向$x$轴正半轴运动，求运动时间为多少时，点$P$到点A的距离是点$P$到点$B$的距离的2倍；",
+      "answer": "$\\frac83$秒或8秒",
+      "explanation": "设时间$t$，$P=4+3t$，故$3t=2|4+3t-16|$，分类得$t=8/3$或8，均符合非负时间。",
+      "round": 3,
+      "_source_question_number": "22(2)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "_raw_excerpt": "22. 已知多项式的次数为，常数项为，，分别对应着数轴上的A、两点．\n（1）      ，      ；\n（2）若点从点A出发，以每秒3个单位长度单位的速度向轴正半轴运动，求运动时间为多少时，点到点A的距离是点到点的距离的2倍；\n（3）数轴上还有一点所表示的数为30，点从点A出发，同时从点出发，以每秒3个单位长度的速度向点运动，当到达点后，立即以同样的速度返回A点，以每秒1个单位长度的速度向数轴正方向运动，当重新运动到A时，，同时停止运动．当，两点之间的距离为6个单位长度时，此时点运动的时间为      秒．（直接写答案）",
+      "_native_positioned_excerpt": "22. 已知多项式[IMG:image102.wmf]的次数为[IMG:image6.wmf]，常数项为[IMG:image50.wmf]，[IMG:image6.wmf]，[IMG:image50.wmf]分别对应着数轴上的A、[IMG:image103.wmf]两点．\n（1）[IMG:image43.wmf]      ，[IMG:image104.wmf]      ；\n（2）若点[IMG:image105.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image27.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image105.wmf]到点A的距离是点[IMG:image105.wmf]到点[IMG:image103.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image106.wmf]所表示的数为30，点[IMG:image105.wmf]从点A出发，同时[IMG:image107.wmf]从点[IMG:image103.wmf]出发，[IMG:image105.wmf]以每秒3个单位长度的速度向[IMG:image106.wmf]点运动，当[IMG:image105.wmf]到达[IMG:image106.wmf]点后，立即以同样的速度返回A点，[IMG:image107.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image105.wmf]重新运动到A时，[IMG:image105.wmf]，[IMG:image107.wmf]同时停止运动．当[IMG:image105.wmf]，[IMG:image107.wmf]两点之间的距离为6个单位长度时，此时[IMG:image107.wmf]点运动的时间为      秒．（直接写答案）",
+      "_source_answer_excerpt": "22. 已知多项式[IMG:image229.wmf]的次数为[IMG:image8.wmf]，常数项为[IMG:image100.wmf]，[IMG:image8.wmf]，[IMG:image100.wmf]分别对应着数轴上的A、[IMG:image230.wmf]两点．\n（1）[IMG:image82.wmf]      ，[IMG:image231.wmf]      ；\n（2）若点[IMG:image232.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image45.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image232.wmf]到点A的距离是点[IMG:image232.wmf]到点[IMG:image230.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image233.wmf]所表示的数为30，点[IMG:image232.wmf]从点A出发，同时[IMG:image234.wmf]从点[IMG:image230.wmf]出发，[IMG:image232.wmf]以每秒3个单位长度的速度向[IMG:image233.wmf]点运动，当[IMG:image232.wmf]到达[IMG:image233.wmf]点后，立即以同样的速度返回A点，[IMG:image234.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image232.wmf]重新运动到A时，[IMG:image232.wmf]，[IMG:image234.wmf]同时停止运动．当[IMG:image232.wmf]，[IMG:image234.wmf]两点之间的距离为6个单位长度时，此时[IMG:image234.wmf]点运动的时间为      秒．（直接写答案）\n【答案】（1）4，16    \n（2）运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍    \n（3）点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6\n【解析】\n【分析】本题考查一元一次方程的应用，数轴上的动点问题，解题的关键是分类讨论，分别找等量列方程．\n（1）根据多项式的次数，常数项的概念求解即可；\n（2）设运动t秒，根据点P到点A的距离是点P到点B的距离的2倍列方程求解即可；\n（3）分两种情况讨论，点P到达C之前和点P到达C之后，再分别列方程求解即可．\n【小问1详解】\n解：∵多项式[IMG:image229.wmf][IMG:image90.wmf]次数为a，常数项为b，\n∴[IMG:image237.wmf]，\n故答案为：4，16；\n【小问2详解】\n解：设运动t秒，点P到点A的距离是点P到点B的距离的2倍，则点P表示的数为：[IMG:image238.wmf]，\n根据题意得：[IMG:image239.wmf]，\n解得[IMG:image240.wmf]或[IMG:image241.wmf]，\n答：运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍；\n【小问3详解】\n解：当点P到达C时，时间为[IMG:image242.wmf]秒，\n设运动x秒，P，Q两点之间的距离为6个单位长度，\n①点P到达C之前，P，Q两点表示的数分别为：[IMG:image243.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image246.wmf]，解得[IMG:image247.wmf]或[IMG:image248.wmf]（舍去），\n②点P到达C之后，P，Q两点表示[IMG:image90.wmf]数分别为：[IMG:image249.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image250.wmf]，解得[IMG:image251.wmf]或[IMG:image252.wmf]（舍去），\n综上所述，点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6个单位长度．\n[IMG:image253.png]",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q22",
+      "group_order": 2,
+      "_common_prefix_raw": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "G7 rubric §1–3：源任务22(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r2_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    },
+    {
+      "index": 29,
+      "local_id": 29,
+      "type": "calculation",
+      "chapter": "一元一次方程",
+      "knowledge_point": "一元一次方程/应用题-行程",
+      "content": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．\n3. 数轴上还有一点$C$所表示的数为30，点$P$从点A出发，同时$Q$从点$B$出发，$P$以每秒3个单位长度的速度向$C$点运动，当$P$到达$C$点后，立即以同样的速度返回A点，$Q$以每秒1个单位长度的速度向数轴正方向运动，当$P$重新运动到A时，$P$，$Q$同时停止运动．当$P$，$Q$两点之间的距离为6个单位长度时，此时$Q$点运动的时间为____秒．（直接写答案）",
+      "answer": "3或$\\frac{23}{2}$",
+      "explanation": "到C前$0\\le t\\le26/3$，$P=4+3t,Q=16+t$，$|2t-12|=6$得$t=3,9$，9超区间舍去；返回时$P=56-3t$，$|40-4t|=6$得$t=17/2,23/2$，前者小于26/3舍去，故3或23/2。",
+      "round": 3,
+      "_source_question_number": "22(3)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "_raw_excerpt": "22. 已知多项式的次数为，常数项为，，分别对应着数轴上的A、两点．\n（1）      ，      ；\n（2）若点从点A出发，以每秒3个单位长度单位的速度向轴正半轴运动，求运动时间为多少时，点到点A的距离是点到点的距离的2倍；\n（3）数轴上还有一点所表示的数为30，点从点A出发，同时从点出发，以每秒3个单位长度的速度向点运动，当到达点后，立即以同样的速度返回A点，以每秒1个单位长度的速度向数轴正方向运动，当重新运动到A时，，同时停止运动．当，两点之间的距离为6个单位长度时，此时点运动的时间为      秒．（直接写答案）",
+      "_native_positioned_excerpt": "22. 已知多项式[IMG:image102.wmf]的次数为[IMG:image6.wmf]，常数项为[IMG:image50.wmf]，[IMG:image6.wmf]，[IMG:image50.wmf]分别对应着数轴上的A、[IMG:image103.wmf]两点．\n（1）[IMG:image43.wmf]      ，[IMG:image104.wmf]      ；\n（2）若点[IMG:image105.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image27.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image105.wmf]到点A的距离是点[IMG:image105.wmf]到点[IMG:image103.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image106.wmf]所表示的数为30，点[IMG:image105.wmf]从点A出发，同时[IMG:image107.wmf]从点[IMG:image103.wmf]出发，[IMG:image105.wmf]以每秒3个单位长度的速度向[IMG:image106.wmf]点运动，当[IMG:image105.wmf]到达[IMG:image106.wmf]点后，立即以同样的速度返回A点，[IMG:image107.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image105.wmf]重新运动到A时，[IMG:image105.wmf]，[IMG:image107.wmf]同时停止运动．当[IMG:image105.wmf]，[IMG:image107.wmf]两点之间的距离为6个单位长度时，此时[IMG:image107.wmf]点运动的时间为      秒．（直接写答案）",
+      "_source_answer_excerpt": "22. 已知多项式[IMG:image229.wmf]的次数为[IMG:image8.wmf]，常数项为[IMG:image100.wmf]，[IMG:image8.wmf]，[IMG:image100.wmf]分别对应着数轴上的A、[IMG:image230.wmf]两点．\n（1）[IMG:image82.wmf]      ，[IMG:image231.wmf]      ；\n（2）若点[IMG:image232.wmf]从点A出发，以每秒3个单位长度单位的速度向[IMG:image45.wmf]轴正半轴运动，求运动时间为多少时，点[IMG:image232.wmf]到点A的距离是点[IMG:image232.wmf]到点[IMG:image230.wmf]的距离的2倍；\n（3）数轴上还有一点[IMG:image233.wmf]所表示的数为30，点[IMG:image232.wmf]从点A出发，同时[IMG:image234.wmf]从点[IMG:image230.wmf]出发，[IMG:image232.wmf]以每秒3个单位长度的速度向[IMG:image233.wmf]点运动，当[IMG:image232.wmf]到达[IMG:image233.wmf]点后，立即以同样的速度返回A点，[IMG:image234.wmf]以每秒1个单位长度的速度向数轴正方向运动，当[IMG:image232.wmf]重新运动到A时，[IMG:image232.wmf]，[IMG:image234.wmf]同时停止运动．当[IMG:image232.wmf]，[IMG:image234.wmf]两点之间的距离为6个单位长度时，此时[IMG:image234.wmf]点运动的时间为      秒．（直接写答案）\n【答案】（1）4，16    \n（2）运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍    \n（3）点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6\n【解析】\n【分析】本题考查一元一次方程的应用，数轴上的动点问题，解题的关键是分类讨论，分别找等量列方程．\n（1）根据多项式的次数，常数项的概念求解即可；\n（2）设运动t秒，根据点P到点A的距离是点P到点B的距离的2倍列方程求解即可；\n（3）分两种情况讨论，点P到达C之前和点P到达C之后，再分别列方程求解即可．\n【小问1详解】\n解：∵多项式[IMG:image229.wmf][IMG:image90.wmf]次数为a，常数项为b，\n∴[IMG:image237.wmf]，\n故答案为：4，16；\n【小问2详解】\n解：设运动t秒，点P到点A的距离是点P到点B的距离的2倍，则点P表示的数为：[IMG:image238.wmf]，\n根据题意得：[IMG:image239.wmf]，\n解得[IMG:image240.wmf]或[IMG:image241.wmf]，\n答：运动[IMG:image235.wmf]秒或8秒，点P到点A的距离是点P到点B的距离的2倍；\n【小问3详解】\n解：当点P到达C时，时间为[IMG:image242.wmf]秒，\n设运动x秒，P，Q两点之间的距离为6个单位长度，\n①点P到达C之前，P，Q两点表示的数分别为：[IMG:image243.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image246.wmf]，解得[IMG:image247.wmf]或[IMG:image248.wmf]（舍去），\n②点P到达C之后，P，Q两点表示[IMG:image90.wmf]数分别为：[IMG:image249.wmf]，[IMG:image244.wmf]，\n[IMG:image245.wmf]P，Q两点之间的距离为6个单位长度，\n[IMG:image250.wmf]，解得[IMG:image251.wmf]或[IMG:image252.wmf]（舍去），\n综上所述，点P和点Q运动3秒或[IMG:image236.wmf]秒时，P，Q两点之间的6个单位长度．\n[IMG:image253.png]",
+      "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q22",
+      "group_order": 3,
+      "_common_prefix_raw": "已知多项式$2x^3y-xy+16$的次数为$a$，常数项为$b$，$a$，$b$分别对应着数轴上的A、$B$两点．",
+      "_round_before_group_unify": 4,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "G7 rubric §1–3：源任务22(3)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R4。最近候选g7_math_r2_candidate_01未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+    }
+  ],
+  "knowledge_points_added": [],
+  "_exam_identity": "g7_math_upper_f1ff89467aa7cf26",
+  "_skipped_for_future": [
+    {
+      "mother": 21,
+      "qnum": "21",
+      "reason": "original_circled_exponent_rendering_unverified",
+      "atomic_tasks": [
+        "21(1)",
+        "21(2)",
+        "21(3)",
+        "21(4)"
+      ],
+      "raw_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如等，类比有理数的乘法，\n我们把写作，读作“2的圈3次方”， 写作，读作“的圈4次方”，\n一般地，把写作，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：      ，      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→乘方幂的形式．\n（2）归纳：请把有理数的圈次方写成幂的形式为：      ；\n（3）比较：      ；（填“”“”或“”）\n（4）计算：．",
+      "held_questions": [
+        {
+          "index": 27,
+          "local_id": 27,
+          "type": "fill",
+          "chapter": "有理数及其运算",
+          "knowledge_point": "有理数/有理数乘除",
+          "content": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．\n1. 直接写出计算结果：$3^{②}=$____，$(-\\frac13)^{③}=$____；",
+          "answer": "1,-3",
+          "explanation": "$3\\div3=1$；$(-1/3)\\div(-1/3)\\div(-1/3)=-3$。",
+          "round": 2,
+          "_source_question_number": "21(1)",
+          "_source_mother_numbers": [
+            21
+          ],
+          "_source_paragraphs": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "_raw_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如等，类比有理数的乘法，\n我们把写作，读作“2的圈3次方”， 写作，读作“的圈4次方”，\n一般地，把写作，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：      ，      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→乘方幂的形式．\n（2）归纳：请把有理数的圈次方写成幂的形式为：      ；\n（3）比较：      ；（填“”“”或“”）\n（4）计算：．",
+          "_native_positioned_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image82.wmf]等，类比有理数的乘法，\n我们把[IMG:image83.wmf]写作[IMG:image84.wmf]，读作“2的圈3次方”， [IMG:image85.wmf]写作[IMG:image86.wmf]，读作“[IMG:image74.wmf]的圈4次方”，\n一般地，把[IMG:image87.wmf][IMG:image88.wmf]写作[IMG:image89.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image90.wmf]      ，[IMG:image91.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image92.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image93.wmf]的圈[IMG:image94.wmf]次方写成幂的形式为：[IMG:image95.wmf]      ；\n（3）比较：[IMG:image96.wmf]      [IMG:image97.wmf]；（填“[IMG:image98.wmf]”“[IMG:image99.wmf]”或“[IMG:image100.wmf]”）\n（4）计算：[IMG:image101.wmf]．",
+          "_source_answer_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image197.wmf]等，类比有理数的乘法，\n我们把[IMG:image198.wmf]写作[IMG:image199.wmf]，读作“2的圈3次方”， [IMG:image200.wmf]写作[IMG:image201.wmf]，读作“[IMG:image89.wmf]的圈4次方”，\n一般地，把[IMG:image202.wmf][IMG:image203.wmf]写作[IMG:image204.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image205.wmf]      ，[IMG:image206.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image207.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image210.wmf]      ；\n（3）比较：[IMG:image211.wmf]      [IMG:image212.wmf]；（填“[IMG:image213.wmf]”“[IMG:image214.wmf]”或“[IMG:image215.wmf]”）\n（4）计算：[IMG:image216.wmf]．\n【答案】（1）1，[IMG:image89.wmf]；（2）[IMG:image217.wmf]；（3）[IMG:image214.wmf]；（4）[IMG:image196.wmf]\n【解析】\n【分析】本题属于新定义题型，考查有理数乘除运算法则及对有理数乘方运算的理解，理解新定义内容，掌握有理数乘除法和有理数乘方的运算法则是解题关键．\n（1）根据新定义计算即可；\n（2）根据新定义的计算结果归纳总结即可；\n（3）根据（2）的结论直接计算求解即可；\n（4）根据（2）的结论直接计算求解即可．\n【详解】（1）解：[IMG:image218.wmf]，[IMG:image219.wmf]，\n故答案为：1，[IMG:image89.wmf]；\n（2）解：有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image220.wmf]，\n故答案为：[IMG:image221.wmf]；\n（3）解：[IMG:image222.wmf]，[IMG:image223.wmf]，\n[IMG:image224.wmf]，\n[IMG:image225.wmf]，\n故答案为：[IMG:image214.wmf]；\n（4）解：[IMG:image226.wmf]\n[IMG:image227.wmf]\n[IMG:image228.wmf]．",
+          "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q21",
+          "group_order": 1,
+          "_common_prefix_raw": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．",
+          "answer_blanks": [
+            "1",
+            "-3"
+          ],
+          "_round_before_group_unify": 2,
+          "_round_status": "provisional_user_authorized",
+          "_round_bootstrap_suggestion": 2,
+          "_round_reasoning": "G7 rubric §1–3：源任务21(1)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R2。最近候选g7_math_r4_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+        },
+        {
+          "index": 28,
+          "local_id": 28,
+          "type": "calculation",
+          "chapter": "有理数及其运算",
+          "knowledge_point": "有理数/有理数乘方",
+          "content": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．\n2. 归纳：请把有理数$a(a\\ne0)$的圈$n(n\\ge3)$次方写成幂的形式为：$a^{\\text{ⓝ}}=$____；",
+          "answer": "$(\\frac1a)^{n-2}$",
+          "explanation": "$n$个$a$连除，前两个相除得1，余下$n-2$次除以$a$等于乘以$1/a$，所以为$(1/a)^{n-2}$，$a\\ne0,n\\ge3$。",
+          "round": 3,
+          "_source_question_number": "21(2)",
+          "_source_mother_numbers": [
+            21
+          ],
+          "_source_paragraphs": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "_raw_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如等，类比有理数的乘法，\n我们把写作，读作“2的圈3次方”， 写作，读作“的圈4次方”，\n一般地，把写作，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：      ，      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→乘方幂的形式．\n（2）归纳：请把有理数的圈次方写成幂的形式为：      ；\n（3）比较：      ；（填“”“”或“”）\n（4）计算：．",
+          "_native_positioned_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image82.wmf]等，类比有理数的乘法，\n我们把[IMG:image83.wmf]写作[IMG:image84.wmf]，读作“2的圈3次方”， [IMG:image85.wmf]写作[IMG:image86.wmf]，读作“[IMG:image74.wmf]的圈4次方”，\n一般地，把[IMG:image87.wmf][IMG:image88.wmf]写作[IMG:image89.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image90.wmf]      ，[IMG:image91.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image92.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image93.wmf]的圈[IMG:image94.wmf]次方写成幂的形式为：[IMG:image95.wmf]      ；\n（3）比较：[IMG:image96.wmf]      [IMG:image97.wmf]；（填“[IMG:image98.wmf]”“[IMG:image99.wmf]”或“[IMG:image100.wmf]”）\n（4）计算：[IMG:image101.wmf]．",
+          "_source_answer_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image197.wmf]等，类比有理数的乘法，\n我们把[IMG:image198.wmf]写作[IMG:image199.wmf]，读作“2的圈3次方”， [IMG:image200.wmf]写作[IMG:image201.wmf]，读作“[IMG:image89.wmf]的圈4次方”，\n一般地，把[IMG:image202.wmf][IMG:image203.wmf]写作[IMG:image204.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image205.wmf]      ，[IMG:image206.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image207.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image210.wmf]      ；\n（3）比较：[IMG:image211.wmf]      [IMG:image212.wmf]；（填“[IMG:image213.wmf]”“[IMG:image214.wmf]”或“[IMG:image215.wmf]”）\n（4）计算：[IMG:image216.wmf]．\n【答案】（1）1，[IMG:image89.wmf]；（2）[IMG:image217.wmf]；（3）[IMG:image214.wmf]；（4）[IMG:image196.wmf]\n【解析】\n【分析】本题属于新定义题型，考查有理数乘除运算法则及对有理数乘方运算的理解，理解新定义内容，掌握有理数乘除法和有理数乘方的运算法则是解题关键．\n（1）根据新定义计算即可；\n（2）根据新定义的计算结果归纳总结即可；\n（3）根据（2）的结论直接计算求解即可；\n（4）根据（2）的结论直接计算求解即可．\n【详解】（1）解：[IMG:image218.wmf]，[IMG:image219.wmf]，\n故答案为：1，[IMG:image89.wmf]；\n（2）解：有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image220.wmf]，\n故答案为：[IMG:image221.wmf]；\n（3）解：[IMG:image222.wmf]，[IMG:image223.wmf]，\n[IMG:image224.wmf]，\n[IMG:image225.wmf]，\n故答案为：[IMG:image214.wmf]；\n（4）解：[IMG:image226.wmf]\n[IMG:image227.wmf]\n[IMG:image228.wmf]．",
+          "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q21",
+          "group_order": 2,
+          "_common_prefix_raw": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．",
+          "_round_before_group_unify": 3,
+          "_round_status": "provisional_user_authorized",
+          "_round_bootstrap_suggestion": 3,
+          "_round_reasoning": "G7 rubric §1–3：源任务21(2)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r4_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+        },
+        {
+          "index": 29,
+          "local_id": 29,
+          "type": "fill",
+          "chapter": "有理数及其运算",
+          "knowledge_point": "有理数/有理数乘方",
+          "content": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．\n3. 比较：$(-2)^{⑦}$____$(-4)^{⑤}$；（填「$>$」「$<$」或「$=$」）",
+          "answer": "<",
+          "explanation": "$(-2)$的圈7次方为$(-1/2)^5=-1/32$，$(-4)$的圈5次方为$(-1/4)^3=-1/64$，前者小于后者。",
+          "round": 3,
+          "_source_question_number": "21(3)",
+          "_source_mother_numbers": [
+            21
+          ],
+          "_source_paragraphs": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "_raw_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如等，类比有理数的乘法，\n我们把写作，读作“2的圈3次方”， 写作，读作“的圈4次方”，\n一般地，把写作，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：      ，      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→乘方幂的形式．\n（2）归纳：请把有理数的圈次方写成幂的形式为：      ；\n（3）比较：      ；（填“”“”或“”）\n（4）计算：．",
+          "_native_positioned_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image82.wmf]等，类比有理数的乘法，\n我们把[IMG:image83.wmf]写作[IMG:image84.wmf]，读作“2的圈3次方”， [IMG:image85.wmf]写作[IMG:image86.wmf]，读作“[IMG:image74.wmf]的圈4次方”，\n一般地，把[IMG:image87.wmf][IMG:image88.wmf]写作[IMG:image89.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image90.wmf]      ，[IMG:image91.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image92.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image93.wmf]的圈[IMG:image94.wmf]次方写成幂的形式为：[IMG:image95.wmf]      ；\n（3）比较：[IMG:image96.wmf]      [IMG:image97.wmf]；（填“[IMG:image98.wmf]”“[IMG:image99.wmf]”或“[IMG:image100.wmf]”）\n（4）计算：[IMG:image101.wmf]．",
+          "_source_answer_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image197.wmf]等，类比有理数的乘法，\n我们把[IMG:image198.wmf]写作[IMG:image199.wmf]，读作“2的圈3次方”， [IMG:image200.wmf]写作[IMG:image201.wmf]，读作“[IMG:image89.wmf]的圈4次方”，\n一般地，把[IMG:image202.wmf][IMG:image203.wmf]写作[IMG:image204.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image205.wmf]      ，[IMG:image206.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image207.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image210.wmf]      ；\n（3）比较：[IMG:image211.wmf]      [IMG:image212.wmf]；（填“[IMG:image213.wmf]”“[IMG:image214.wmf]”或“[IMG:image215.wmf]”）\n（4）计算：[IMG:image216.wmf]．\n【答案】（1）1，[IMG:image89.wmf]；（2）[IMG:image217.wmf]；（3）[IMG:image214.wmf]；（4）[IMG:image196.wmf]\n【解析】\n【分析】本题属于新定义题型，考查有理数乘除运算法则及对有理数乘方运算的理解，理解新定义内容，掌握有理数乘除法和有理数乘方的运算法则是解题关键．\n（1）根据新定义计算即可；\n（2）根据新定义的计算结果归纳总结即可；\n（3）根据（2）的结论直接计算求解即可；\n（4）根据（2）的结论直接计算求解即可．\n【详解】（1）解：[IMG:image218.wmf]，[IMG:image219.wmf]，\n故答案为：1，[IMG:image89.wmf]；\n（2）解：有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image220.wmf]，\n故答案为：[IMG:image221.wmf]；\n（3）解：[IMG:image222.wmf]，[IMG:image223.wmf]，\n[IMG:image224.wmf]，\n[IMG:image225.wmf]，\n故答案为：[IMG:image214.wmf]；\n（4）解：[IMG:image226.wmf]\n[IMG:image227.wmf]\n[IMG:image228.wmf]．",
+          "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q21",
+          "group_order": 3,
+          "_common_prefix_raw": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．",
+          "_round_before_group_unify": 3,
+          "_round_status": "provisional_user_authorized",
+          "_round_bootstrap_suggestion": 3,
+          "_round_reasoning": "G7 rubric §1–3：源任务21(3)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r4_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+        },
+        {
+          "index": 30,
+          "local_id": 30,
+          "type": "calculation",
+          "chapter": "有理数及其运算",
+          "knowledge_point": "有理数/有理数乘方",
+          "content": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．\n4. 计算：$(-1)^{2025}+14\\div2\\times(-7)^{⑤}+(-48)\\div(\\frac17)^{④}$．",
+          "answer": "-2",
+          "explanation": "原式$=-1+7\\times(-1/7)^3-48\\div7^2=-1-1/49-48/49=-2$。",
+          "round": 3,
+          "_source_question_number": "21(4)",
+          "_source_mother_numbers": [
+            21
+          ],
+          "_source_paragraphs": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "_raw_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如等，类比有理数的乘法，\n我们把写作，读作“2的圈3次方”， 写作，读作“的圈4次方”，\n一般地，把写作，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：      ，      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→乘方幂的形式．\n（2）归纳：请把有理数的圈次方写成幂的形式为：      ；\n（3）比较：      ；（填“”“”或“”）\n（4）计算：．",
+          "_native_positioned_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image82.wmf]等，类比有理数的乘法，\n我们把[IMG:image83.wmf]写作[IMG:image84.wmf]，读作“2的圈3次方”， [IMG:image85.wmf]写作[IMG:image86.wmf]，读作“[IMG:image74.wmf]的圈4次方”，\n一般地，把[IMG:image87.wmf][IMG:image88.wmf]写作[IMG:image89.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image90.wmf]      ，[IMG:image91.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image92.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image93.wmf]的圈[IMG:image94.wmf]次方写成幂的形式为：[IMG:image95.wmf]      ；\n（3）比较：[IMG:image96.wmf]      [IMG:image97.wmf]；（填“[IMG:image98.wmf]”“[IMG:image99.wmf]”或“[IMG:image100.wmf]”）\n（4）计算：[IMG:image101.wmf]．",
+          "_source_answer_excerpt": "21. 【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如[IMG:image197.wmf]等，类比有理数的乘法，\n我们把[IMG:image198.wmf]写作[IMG:image199.wmf]，读作“2的圈3次方”， [IMG:image200.wmf]写作[IMG:image201.wmf]，读作“[IMG:image89.wmf]的圈4次方”，\n一般地，把[IMG:image202.wmf][IMG:image203.wmf]写作[IMG:image204.wmf]，读作“a的圈n次方”．\n【初步探究】\n（1）直接写出计算结果：[IMG:image205.wmf]      ，[IMG:image206.wmf]      ；\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→[IMG:image207.wmf]乘方幂的形式．\n（2）归纳：请把有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image210.wmf]      ；\n（3）比较：[IMG:image211.wmf]      [IMG:image212.wmf]；（填“[IMG:image213.wmf]”“[IMG:image214.wmf]”或“[IMG:image215.wmf]”）\n（4）计算：[IMG:image216.wmf]．\n【答案】（1）1，[IMG:image89.wmf]；（2）[IMG:image217.wmf]；（3）[IMG:image214.wmf]；（4）[IMG:image196.wmf]\n【解析】\n【分析】本题属于新定义题型，考查有理数乘除运算法则及对有理数乘方运算的理解，理解新定义内容，掌握有理数乘除法和有理数乘方的运算法则是解题关键．\n（1）根据新定义计算即可；\n（2）根据新定义的计算结果归纳总结即可；\n（3）根据（2）的结论直接计算求解即可；\n（4）根据（2）的结论直接计算求解即可．\n【详解】（1）解：[IMG:image218.wmf]，[IMG:image219.wmf]，\n故答案为：1，[IMG:image89.wmf]；\n（2）解：有理数[IMG:image208.wmf]的圈[IMG:image209.wmf]次方写成幂的形式为：[IMG:image220.wmf]，\n故答案为：[IMG:image221.wmf]；\n（3）解：[IMG:image222.wmf]，[IMG:image223.wmf]，\n[IMG:image224.wmf]，\n[IMG:image225.wmf]，\n故答案为：[IMG:image214.wmf]；\n（4）解：[IMG:image226.wmf]\n[IMG:image227.wmf]\n[IMG:image228.wmf]．",
+          "group_id": "realpaper_g7_math_beishida_qz_shenwai_upper_2024_001_q21",
+          "group_order": 4,
+          "_common_prefix_raw": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如$2\\div2\\div2,(-3)\\div(-3)\\div(-3)\\div(-3)$等，类比有理数的乘法，\n我们把$2\\div2\\div2$写作$2^{③}$，读作「2的圈3次方」， $(-3)\\div(-3)\\div(-3)\\div(-3)$写作$(-3)^{④}$，读作「$-3$的圈4次方」，\n一般地，把$\\underbrace{a\\div a\\div a\\div\\cdots\\div a}_{n\\text{个}a}(a\\ne0)$写作$a^{\\text{ⓝ}}$，读作「a的圈n次方」．\n【初步探究】\n【深入思考】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？\n除方→$2^{④}=2\\div2\\div2\\div2=2\\times\\frac12\\times\\frac12\\times\\frac12=(\\frac12)^2\\rightarrow$乘方幂的形式．",
+          "_round_before_group_unify": 3,
+          "_round_status": "provisional_user_authorized",
+          "_round_bootstrap_suggestion": 3,
+          "_round_reasoning": "G7 rubric §1–3：源任务21(4)，定义/一步R1、显式多步R2、非显式多表征R3、完整运动分段R4；暂定R3。最近候选g7_math_r4_candidate_04未确认，仅参照；2026-08-11授权内部判级，非已校准锚点。"
+        }
+      ],
+      "status": "held",
+      "resolved": false,
+      "detail": "Unmodified flutter_math_fork0.7.4 parses but headless normal KaTeX screenshot shows missing circled glyphs. Test-only font injection cannot prove current App system fallback. Tech requires all four original tasks held, never substitute ordinary powers or invented symbols."
+    }
+  ],
+  "_quality_meta": {
+    "mother_questions_total": 22,
+    "author": "/root/scan_slot_20261130/shenwai_upper_author",
+    "status": "author_checks_in_progress"
+  },
+  "_source_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+  "_source_docx_sha1": "74325413637fce08",
+  "_source_docx_sha1_full": "74325413637fce08d94f019c8984dad1e7d7d143",
+  "_original_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（原卷版）.docx",
+  "_original_docx_sha1": "74325413637fce08",
+  "_original_docx_sha1_full": "74325413637fce08d94f019c8984dad1e7d7d143",
+  "_answer_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷/精品解析：广东省深圳市深圳外国语学校2024-2025学年上学期七年级期中考试数学试卷（解析版）.docx",
+  "_answer_docx_sha1": "19192ac6f840fd75",
+  "_answer_docx_sha1_full": "19192ac6f840fd757f4e73f468eb2d4ef4d1346c",
+  "_duplicate_atomic_tasks": [],
+  "_random_sample_verified": [
+    {
+      "qid": 9,
+      "result": "match"
+    },
+    {
+      "qid": 25,
+      "result": "match"
+    },
+    {
+      "qid": 5,
+      "result": "match"
+    }
+  ],
+  "_round_routing_status": "g7_stage0_provisional_user_authorized"
+}
