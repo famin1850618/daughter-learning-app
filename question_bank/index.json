@@ -1,5 +1,5 @@
 {
-  "version": 336,
+  "version": 337,
   "updated_at": "2026-12-01",
   "batches": [
     {
@@ -2289,9 +2289,22 @@
       "grade": 7,
       "count": 26,
       "batch_hash": "234da5b8372ae53c6a819422a3b57c441ca57dc5"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_qz_ershi_lower_2025_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_qz_ershi_lower_2025_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 15,
+      "batch_hash": "19654d8873d6073b44aa5703699f7ab79be97804"
     }
   ],
   "_changelog": [
+    {
+      "version": 337,
+      "date": "2026-12-01",
+      "note": "v337 (2026-12-01): 新增ershi_lower_20261201真实DOCX 15行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 336,
       "date": "2026-12-01",
@@ -3469,6 +3482,7 @@
     }
   ],
   "changelog": [
+    "v337 (2026-12-01): 新增ershi_lower_20261201真实DOCX 15行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v336 (2026-12-01): 新增futian_upper_20261201真实DOCX 26行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v335 (2026-11-30): 新增huafu_upper_20261130真实DOCX 30行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v334 (2026-11-30): 新增shenwai_upper_20261130真实DOCX 29行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
