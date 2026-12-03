@@ -1,0 +1,1195 @@
+{
+  "source": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001",
+  "subject": "math",
+  "grade": 7,
+  "textbook": "北师大",
+  "semester": "上",
+  "questions": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "用一个平面去截正方体，所得到的截面不可以是（    ）",
+      "answer": "D",
+      "explanation": "正方体共6个面，平面截面最多六条边，不能得到正八边形。",
+      "round": 2,
+      "_source_question_number": "1",
+      "_source_mother_numbers": [
+        1
+      ],
+      "_source_paragraphs": [
+        2,
+        3
+      ],
+      "_raw_excerpt": "1. 用一个平面去截正方体，所得到截面不可以是（    ）\nA. 三角形\tB. 正方形\tC. 五边形\tD. 正八边形",
+      "_native_positioned_excerpt": "1. 用一个平面去截正方体，所得到[IMG:image2.wmf]截面不可以是（    ）\n\t\t\tA. 三角形\tB. 正方形\tC. 五边形\tD. 正八边形",
+      "_source_answer_excerpt": "1. 用一个平面去截正方体，所得到的截面不可以是（    ）\n\t\t\tA. 三角形\tB. 正方形\tC. 五边形\tD. 正八边形\n【答案】D\n【解析】\n【分析】根据截面经过几个面得到的截面就是几边形判断即可．\n【详解】解：正方体最多有6个面，截面最多也经过6个面，得到的多边形的边数最多是六边形，\n所以不可能是八边形，\n故选：D．\n【点睛】解决本题的关键是理解截面经过几个面得到的截面就是几边形．",
+      "options": [
+        "A. 三角形",
+        "B. 正方形",
+        "C. 五边形",
+        "D. 正八边形"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "如果把向东前进10米记作＋10米，那么－3米表示（    ）",
+      "answer": "C",
+      "explanation": "东为正，西为负，所以负3米表示向西前进3米。",
+      "round": 1,
+      "_source_question_number": "2",
+      "_source_mother_numbers": [
+        2
+      ],
+      "_source_paragraphs": [
+        4,
+        5
+      ],
+      "_raw_excerpt": "2. 如果把向东前进10米记作＋10米，那么－3米表示（    ）\nA. 向南前进3米\tB. 向南前进－3米\tC. 向西前进3米\tD. 向西前进－3米",
+      "_native_positioned_excerpt": "2. 如果把向东前进10米记作＋10米，那么－3米表示（    ）\n\t\t\tA. 向南前进3米\tB. 向南前进－3米\tC. 向西前进3米\tD. 向西前进－3米",
+      "_source_answer_excerpt": "2. 如果把向东前进10米记作＋10米，那么－3米表示（    ）\n\t\t\tA. 向南前进3米\tB. 向南前进－3米\tC. 向西前进3米\tD. 向西前进－3米\n【答案】C\n【解析】\n【分析】首先审清题意，明确“正”和“负”所表示的意义，再根据题意作答．\n【详解】解：由题意知：向东走为“+”，则向西走为“[IMG:image2.wmf]”．\n所以[IMG:image2.wmf]3米表示向西走3米．\n故选：C．\n【点睛】解题关键是理解“正”和“负”的相对性，明确什么是一对具有相反意义的量．在一对具有相反意义的量中，先规定其中一个为正，则另一个就用负表示．",
+      "options": [
+        "A. 向南前进3米",
+        "B. 向南前进－3米",
+        "C. 向西前进3米",
+        "D. 向西前进－3米"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 3,
+      "local_id": 3,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "下面每个图形都是由6个全等的正方形组成的，其中不是正方体的展开图的是（ ）",
+      "answer": "C",
+      "explanation": "C中五个正方形排成直线，折叠时重合，不能围成正方体；A、B、D可以。",
+      "round": 2,
+      "_source_question_number": "3",
+      "_source_mother_numbers": [
+        3
+      ],
+      "_source_paragraphs": [
+        6,
+        7
+      ],
+      "_raw_excerpt": "3. 下面每个图形都是由6个全等的正方形组成的，其中不是正方体的展开图的是（ ）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "3. 下面每个图形都是由6个全等的正方形组成的，其中不是正方体的展开图的是（ ）\n\t\t\tA. [IMG:image3.png]\tB. [IMG:image4.png]\tC. [IMG:image5.png]\tD. [IMG:image6.png]",
+      "_source_answer_excerpt": "3. 下面每个图形都是由6个全等的正方形组成的，其中不是正方体的展开图的是（ ）\n\t\t\tA. [IMG:image3.png]\tB. [IMG:image4.png]\tC. [IMG:image5.png]\tD. [IMG:image6.png]\n【答案】C\n【解析】\n【详解】试题分析：由平面图形的折叠及正方体的展开图解题．\n解：由四棱柱四个侧面和上下两个底面的特征可知，A、B、D可以拼成一个正方体，而C，正方体的侧面不可能有5个正方形，故不是正方体的展开图．\n故选C．\n点评：本题考查了几何体展开图．解题时勿忘记四棱柱的特征及正方体展开图的各种情形．",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD4AAABGCAYAAACUsCfoAAABsUlEQVR4nO2a4W6DIBSFoTFb5v74KPr+L+WfdXFp4rxrYEpRaHpJ1HO+1IgELh4vXJFixwljpp+x5v9szGPeaNLYdJGdYO/C8bi4RNd1xlqrctR1rWZLDrk3bbzHpQEt52vaKmFPuKSLnBMKR4PC0aBwNCgcDQpHg8LRoHA0vPCmadQXD7RstW2rLrzY0tOeFzYEdnU0KBwNCkeDwtGgcDQoHA0KR6MqZdh932vZ0qaIcFmE6Ptezd4wDGoPUZCFjSILEXvfESH2Fh7/uX779Fv9odbQHlkENyf27KIFRvUYYdePDQWXF/aSrWGTO6RcuSrYOLhWX/Ln9+nS0TbGgOHrmn29lq7uMTNZLnadsrdWX87umF/H6ojsp7p67OlJ3twDJbhlbCeNxaet3pR8j292l4TxPeM9/qrXSno9HOMa+AnMWpByrHk9Vk8mCNO48te5wS1sw5V7/6wXE5itIOvywgA3L/v319Q45k2Jtrp7yBFmblnB7RnRRyH7PX42YD9SOGXVRHMRohSH2RigiTim2NKTNtr+gR3jFI4GhaNB4WhQOBoUjgaFowErHHZHxC/EvKqaFDOvfwAAAABJRU5ErkJggg==",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGUAAAAkCAYAAACQePQGAAABkElEQVR4nO2a8W6DIBDGueqWzL94FH3/53JLliVO2sEYE6HrtX5k3y9ttIDXI593B7WyrBizvoyY76Mxv9sWU0bKQ0gRuYhCkDgd7UAt0zQZEVF5D8OgZkvb3nmerUSKc1jLVU1b2vacrWYi5T9BUQChKIBQFEAoCiAUBRCKAghFAYSiAEJRAKEogFAUQCgKIBQFEIqCyPLFOI7ugYDaG9le13WqvomImi1r7RIeciE/+NG2p+2bNn384f31LZw/Dy8Pd4Zc+FFTvBAU5FhY6AHp9zrTdLaV3nxbGl29kWxfbZqMx9Vc79pjP/15a5G/GylpOkuPfsKpYO78Y11M5Pp8e9oXE4/LtcfXx8fUv9x3oHJV+tq661zbvSddc6dv1cPWIsSzm74cpRTQ6sSRCZHS3/g/4HtGS2vp51bC5vFJTmae5+ydn4uWXDH39rb6SoV6y3a84dtbcPi2tNjHY9E3j9U7+mtXMdzR/52qQt/isrJlqvcp5HHsisLoOAb+zAJIiBRr7bkAaoFsz9lC5hOKXTpl6sN6HgAAAABJRU5ErkJggg==",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGUAAAAkCAYAAACQePQGAAABkklEQVR4nO2bYVKDMBCFE0Ad6h+OAvc/F3VsHbGrJtI0BNClvIzvmzKEJWwDj92FQu1wwZjLx1jzMzfm1jaYNHZmPVmK/RKFIFG4Rtd1xlqrMokv8nt8pMjB1AoaTV//kWK+C7k3FAUQigIIRQGEogBCUQChKIBQFEAoCiAUBRCKAghFAYSiAEJRAKEoiAzflGUpD0BUJk1fMrVtq+qvrmvYsYm/LB5yIfvbYmzV2HA6vvj246FW+yKyjqua4oSgIPvCQg9IlVoZprNYenO2MLpSqXBpmnT9quCdsqntxT4ep2vnFvk3hT7cidTyVPvBFuY8vM9uE1uO2cf+prafOoFiwqAX+lXpK3YAxTY+IFvwNvt2Zrwe5hYhjmT6EuZSQK47joyPlDBvr2XLaPnr2HLD1xTJ233fT575qdwvhDn7tT/65aWFPlYvhKfnw1XeTl1wOFtYU8Z90WvK4jv6NVcxyHfg2v52K/Q5XlbmzOL7FHI/kqIwOvaBP7MA4iOlaZrPIqOBpq8t/Lk/N2mwxb5+ABX/UnCH78SwAAAAAElFTkSuQmCC",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFIAAAA0CAYAAAAZgW/cAAAB2UlEQVR4nO2b7U6DMBSGWyEm+ItLgfu/Hk38L/MjBqRsB0ttC8y3oOx9IqEcyrF71q5aq+56lOq/lFbfZ6V+xjo1j56vclD0WST5LXd7N2AP6rpWWmvYMeS7xR5pXjzyZZt8N9kjU0CRICgSBEWCoEgQFAmCIkFQJAiKBEGRICgSBEWCoEgQFImiu1BVlVlXgh3IfEVRQNtWliU0X5Zl3bgemWKNDpXvL7dN8nFog6BIEBQJgiJBUCQIigRBkSAoEgRFgsjti4/T61i+fyg2b8x/ZtIjRR4lrodDG0Qeu+kOdd/Ql5jbi3Olg/eWfoRIvdzZdxl63sTtdkp5kxEmy2hSfG9OnU3sOla2Ugfr+a598fy8aS76vDnLYV/7nrHbhsDki/ZIF9+7a/eOVHwu2C3s632xnmiWvpCMIsuyHJKbYeQ2XGLuPV9dicsmTLfemhwSD+WK5Y59T0OXaj3y+fFpSN40zXC2D4m59+zrfvhM4m3beuvFcoTiby/Lnl9SRgqcyLyM8eDEIIQ+tK+ZUOYmi2tyhyZGt2xIsUK+eOvzZrPfBuz2p4YjSUzF4p8jSRz+VwMoH39FBEGRICgSBEWCoEgQFAmCIkFQJAiKBLFqYfcoyNorMt8XYYTr8rCNX8wAAAAASUVORK5CYII="
+      ],
+      "_option_image_sources": [
+        {
+          "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+          "name": "image3.png"
+        },
+        {
+          "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+          "name": "image4.png"
+        },
+        {
+          "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+          "name": "image5.png"
+        },
+        {
+          "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+          "name": "image6.png"
+        }
+      ],
+      "_image_verified": true,
+      "_image_verified_note": "四幅原生选项图顺序A至D视觉与段落关系核对",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 4,
+      "local_id": 4,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "在$0,-9,|-3|,-(-5),5,-|-2|,-1\\frac25,\\frac16$中，负数有（    ）个．",
+      "answer": "C",
+      "explanation": "负数为$-9,-|-2|,-1\\frac25$，共3个。",
+      "round": 2,
+      "_source_question_number": "4",
+      "_source_mother_numbers": [
+        4
+      ],
+      "_source_paragraphs": [
+        8,
+        9
+      ],
+      "_raw_excerpt": "4. 在0，－9，|－3|，－(－5)，5，－|－2|，－1，中，负数有（    ）个．\nA. 1\tB. 2\tC. 3\tD. 4",
+      "_native_positioned_excerpt": "4. 在0，－9，|－3|，－(－5)，5，－|－2|，－1[IMG:image7.wmf]，[IMG:image8.wmf]中，负数有（    ）个．\n\t\t\tA. 1\tB. 2\tC. 3\tD. 4",
+      "_source_answer_excerpt": "4. 在0，－9，|－3|，－(－5)，5，－|－2|，－1[IMG:image7.wmf]，[IMG:image8.wmf]中，负数有（    ）个．\n\t\t\tA. 1\tB. 2\tC. 3\tD. 4\n【答案】C\n【解析】\n【分析】根据负数去绝对值是其相反数，负数是小于0的数，可得负数的个数．\n【详解】[IMG:image9.wmf]0=0，不是负数；\n[IMG:image10.wmf]，是负数；\n[IMG:image11.wmf]，不是负数；\n[IMG:image12.wmf]，不是负数；\n[IMG:image13.wmf]，不是负数；\n[IMG:image14.wmf]，是负数\n[IMG:image15.wmf]，是负数；\n[IMG:image16.wmf]不，不是负数；\n[IMG:image17.wmf]负数的个数为：3个，\n故选：C．\n【点睛】本题考查了正数和负数判断，小于0是判断负数的标准，注意带负号的数不一定是负数．",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 5,
+      "local_id": 5,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "一潜水艇所在的海拔高度是-60米，一条海豚在潜水艇上方20米，则海豚所在的高度是海拔（    ）",
+      "answer": "C",
+      "explanation": "海豚海拔$-60+20=-40$米。",
+      "round": 1,
+      "_source_question_number": "5",
+      "_source_mother_numbers": [
+        5
+      ],
+      "_source_paragraphs": [
+        10,
+        11
+      ],
+      "_raw_excerpt": "5. 一潜水艇所在海拔高度是-60米，一条海豚在潜水艇上方20米，则海豚所在的高度是海拔（    ）\nA. -60米\tB. -80米\tC. -40米\tD. 40米",
+      "_native_positioned_excerpt": "5. 一潜水艇所在[IMG:image2.wmf]海拔高度是-60米，一条海豚在潜水艇上方20米，则海豚所在的高度是海拔（    ）\n\t\t\tA. -60米\tB. -80米\tC. -40米\tD. 40米",
+      "_source_answer_excerpt": "5. 一潜水艇所在的海拔高度是-60米，一条海豚在潜水艇上方20米，则海豚所在的高度是海拔（    ）\n\t\t\tA. -60米\tB. -80米\tC. -40米\tD. 40米\n【答案】C\n【解析】\n【详解】分析：根据正负数具有相反的意义，由已海豚所在的高度是海拔多少米实际就是求-60与20的和．\n解答：解：由已知，得\n-60+20=-40．\n故选C．",
+      "options": [
+        "A. -60米",
+        "B. -80米",
+        "C. -40米",
+        "D. 40米"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r4_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 6,
+      "local_id": 6,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "在数轴上与－3的距离等于4的点表示的数是（   ）",
+      "answer": "C",
+      "explanation": "两侧分别为$-3+4=1$和$-3-4=-7$。",
+      "round": 2,
+      "_source_question_number": "6",
+      "_source_mother_numbers": [
+        6
+      ],
+      "_source_paragraphs": [
+        12,
+        13
+      ],
+      "_raw_excerpt": "6. 在数轴上与－3的距离等于4的点表示的数是（   ）\nA. 1\tB. －7\tC. 1或－7\tD. 无数个",
+      "_native_positioned_excerpt": "6. 在数轴上与－3的距离等于4的点表示的数是（   ）\n\t\t\tA. 1\tB. －7\tC. 1或－7\tD. 无数个",
+      "_source_answer_excerpt": "6. 在数轴上与－3的距离等于4的点表示的数是（   ）\n\t\t\tA. 1\tB. －7\tC. 1或－7\tD. 无数个\n【答案】C\n【解析】\n【分析】此题注意考虑两种情况：该点在-3的左侧，该点在-3的右侧．\n【详解】根据数轴的意义可知，在数轴上与-3的距离等于4的点表示的数是-3+4=1或-3-4=-7．\n故选C．\n【点睛】主要考查了数轴，要注意数轴上距离某个点是一个定值的点有两个，左右各一个，不要漏掉一种情况．把数和点对应起来，也就是把“数”和“形”结合起来，二者互相补充，相辅相成，把很多复杂的问题转化为简单的问题，在学习中要注意培养数形结合的数学思想．",
+      "options": [
+        "A. 1",
+        "B. －7",
+        "C. 1或－7",
+        "D. 无数个"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 7,
+      "local_id": 7,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/相反数",
+      "content": "下列各对数中互为相反数的是（    ）",
+      "answer": "D",
+      "explanation": "A数值不同；B二者同为2；C为$-2.5$和2；D为$-\\frac12$和$\\frac12$，互为相反数。",
+      "round": 2,
+      "_source_question_number": "7",
+      "_source_mother_numbers": [
+        7
+      ],
+      "_source_paragraphs": [
+        14,
+        15,
+        16
+      ],
+      "_raw_excerpt": "7. 下列各对数中互为相反数的是（    ）\nA. 与\tB. 与\nC. 与\tD. 与 ",
+      "_native_positioned_excerpt": "7. 下列各对数中互为相反数的是（    ）\n\tA. [IMG:image9.wmf]与[IMG:image10.wmf]\tB. [IMG:image11.wmf]与[IMG:image12.wmf]\n\tC. [IMG:image13.wmf]与[IMG:image11.wmf]\tD. [IMG:image10.wmf]与 [IMG:image14.wmf]",
+      "_source_answer_excerpt": "7. 下列各对数中互为相反数的是（    ）\n\tA. [IMG:image18.wmf]与[IMG:image19.wmf]\tB. [IMG:image20.wmf]与[IMG:image21.wmf]\n\tC. [IMG:image22.wmf]与[IMG:image20.wmf]\tD. [IMG:image19.wmf]与 [IMG:image23.wmf]\n【答案】D\n【解析】\n【分析】先化简各选项中需要化简的数，再根据相反数的定义解得即可．\n【详解】解：由仅仅只有符号不同的两个数互为相反数可得：\n[IMG:image18.wmf]与[IMG:image19.wmf]不互为相反数，故A错误；\n由[IMG:image24.wmf] 所以[IMG:image20.wmf]与[IMG:image21.wmf]相等，故B错误；\n由[IMG:image24.wmf]所以[IMG:image22.wmf]与[IMG:image20.wmf]不互为相反数，故C错误；\n由[IMG:image25.wmf] 所以[IMG:image19.wmf]与 [IMG:image23.wmf]互为相反数，故D正确；\n故选D．\n【点睛】本题考查的是绝对值的含义，相反数的定义，掌握以上知识是解题的关键．",
+      "options": [
+        "A. $-2$与$-\\frac12$",
+        "B. $|-2|$与$2$",
+        "C. $-2.5$与$|-2|$",
+        "D. $-\\frac12$与 $|-\\frac12|$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 8,
+      "local_id": 8,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "下列式子中，正确的是（    ）",
+      "answer": "D",
+      "explanation": "$|-5|=5>0,-(-3)=3>0,\\frac23<\\frac34,-\\frac23>-\\frac34$，仅D正确。",
+      "round": 2,
+      "_source_question_number": "8",
+      "_source_mother_numbers": [
+        8
+      ],
+      "_source_paragraphs": [
+        17,
+        18
+      ],
+      "_raw_excerpt": "8. 下列式子中，正确的是（    ）\nA. |－5|＜0\tB. －(－3)＜0\tC. ＞\tD. －＞－",
+      "_native_positioned_excerpt": "8. 下列式子中，正确的是（    ）\n\t\t\tA. |－5|＜0\tB. －(－3)＜0\tC. [IMG:image15.wmf]＞[IMG:image16.wmf]\tD. －[IMG:image15.wmf]＞－[IMG:image16.wmf]",
+      "_source_answer_excerpt": "8. 下列式子中，正确的是（    ）\n\t\t\tA. |－5|＜0\tB. －(－3)＜0\tC. [IMG:image26.wmf]＞[IMG:image27.wmf]\tD. －[IMG:image26.wmf]＞－[IMG:image27.wmf]\n【答案】D\n【解析】\n【分析】选项A：根据|－5|=5可对其进行判断；\n选项B：根据－(－3)=3可对其进行判断；\n选项C：先将式子两边通分，再对其进行大小比较；\n选项D：先将式子通分，再求出其绝对值，根据两个负数，绝对值大的反而小进行比较．\n【详解】选项A：根据|－5|=5，则|－5|＞0，故不符合题意；\n选项B：根据－(－3)=3，则－(－3) ＞0，故不符合题意；\n选项C：根据[IMG:image28.wmf]，[IMG:image29.wmf]，则[IMG:image26.wmf]＜[IMG:image27.wmf]，故不符合题意；\n选项D：根据[IMG:image30.wmf]，[IMG:image31.wmf]，则－[IMG:image26.wmf]＞－[IMG:image27.wmf]，故符合题意，\n故选：D\n【点睛】本题考查了有理数[IMG:image32.wmf]大小比较，解题的关键是要熟知正数大于0，负数小于0，负数的绝对值越大，这个数越小．",
+      "options": [
+        "A. |－5|＜0",
+        "B. －(－3)＜0",
+        "C. $\\frac23$＞$\\frac34$",
+        "D. －$\\frac23$＞－$\\frac34$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 9,
+      "local_id": 9,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "绝对值小于3.1的整数有（    ）个．",
+      "answer": "C",
+      "explanation": "整数为$-3,-2,-1,0,1,2,3$，共7个。",
+      "round": 1,
+      "_source_question_number": "9",
+      "_source_mother_numbers": [
+        9
+      ],
+      "_source_paragraphs": [
+        19,
+        20
+      ],
+      "_raw_excerpt": "9. 绝对值小于3.1的整数有（    ）个．\nA. 5\tB. 6\tC. 7\tD. 8",
+      "_native_positioned_excerpt": "9. 绝对值小于3.1的整数有（    ）个．\n\t\t\tA. 5\tB. 6\tC. 7\tD. 8",
+      "_source_answer_excerpt": "9. 绝对值小于3.1的整数有（    ）个．\n\t\t\tA. 5\tB. 6\tC. 7\tD. 8\n【答案】C\n【解析】\n【分析】根据绝对值的性质进行解答，依次判断即可．\n【详解】设绝对值小于3.1的数为[IMG:image33.wmf]，\n∴[IMG:image34.wmf]，\n即[IMG:image35.wmf]，\n∵[IMG:image33.wmf]为整数，\n∴[IMG:image33.wmf]可以为[IMG:image36.wmf]，[IMG:image37.wmf]，[IMG:image38.wmf]，[IMG:image39.wmf],[IMG:image40.wmf]，[IMG:image21.wmf]，[IMG:image41.wmf]，共7个，\n所以选项A 、B 、D不符合题意，\n故选：C．\n【点睛】本题考查的是绝对值的性质，解答此题的关键是熟知0是整数，这是此题的易错点．",
+      "options": [
+        "A. 5",
+        "B. 6",
+        "C. 7",
+        "D. 8"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 10,
+      "local_id": 10,
+      "type": "choice",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "用相同的小正方体搭成的几何体，使它的主视图和俯视图如图所示，这样的几何体最少需要多少个小正方体（    ）",
+      "answer": "B",
+      "explanation": "俯视图底层5个，主视图要求第二层最少1个，共6个。",
+      "round": 3,
+      "_source_question_number": "10",
+      "_source_mother_numbers": [
+        10
+      ],
+      "_source_paragraphs": [
+        21,
+        22,
+        23
+      ],
+      "_raw_excerpt": "10. 用相同小正方体搭成的几何体，使它的主视图和俯视图如图所示，这样的几何体最少需要多少个小正方体（    ）\n\nA. 5\tB. 6\tC. 7\tD. 8",
+      "_native_positioned_excerpt": "10. 用相同[IMG:image2.wmf]小正方体搭成的几何体，使它的主视图和俯视图如图所示，这样的几何体最少需要多少个小正方体（    ）\n[IMG:image17.png]\n\t\t\tA. 5\tB. 6\tC. 7\tD. 8",
+      "_source_answer_excerpt": "10. 用相同的小正方体搭成的几何体，使它的主视图和俯视图如图所示，这样的几何体最少需要多少个小正方体（    ）\n[IMG:image42.png]\n\t\t\tA. 5\tB. 6\tC. 7\tD. 8\n【答案】B\n【解析】\n【分析】根据俯视图和主视图进行分析；俯视图可确定最底层正方体的个数，主视图第二层正方体的个数即为第二层最少正方体的个数，相加即可．\n【详解】解： 因为俯视图中有5个正方形，所以最底层有5个正方体，\n因为主视图第二层有1个正方形，所以几何体第二层最少有1个正方体，\n所以最少有几何体5+1=6个；\n故选B．\n【点睛】考查由三视图判断几何体；用到的知识点为：俯视图中正方形的个数即为几何体最底层正方体的个数．",
+      "options": [
+        "A. 5",
+        "B. 6",
+        "C. 7",
+        "D. 8"
+      ],
+      "image_data": "data:image/png;base64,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PlVyvg/eIkWGG6O9AMJx8DLxFJk+smmC/naB5V+I7dwrptPOjBepFe6Jb4m8zhIxGTUvjG1ZjE6YR77r7gXvjVuCNQo+u3/5/LgnOs8K+kxqhoIaRa1hf1FLRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERKRyVvXdAZHdgb0jjrg3Ym3f/ZiUPSPuuD3iur77MSkKm8gSsC7i8vRyfN/9mJRtER+6K+KkvvsxKXv03QERkVmzuu8OiOxmPH9LxAV9d2IcayJelLye1/Tdj2lR2ESWkFURt6WXzX33Yxypn3f03YfFYCgqItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVMfqvjvQlf0iDrk74sK++zElV2+JOLXvTkj/3Bvx2nURL+67H+PYFnFY331YDCtG2JJBrEkvJ/TdjylZ13cHZHmwKuKoyG1Zs6rvDiySFSNsg6TR5KXpxN/cdz/Gkfr4mNTXs/ruhywrrko2cX3fnejAkcl+H9R3J6pnn4gHJLdnG23viMP77k8X9op4bunzFX33Rfol2cDl2EKyidP77ksX1ka8jP6m14v67ss0WDwQkepQ2ESkOhQ2EakOhU1EqkNhE5HqUNhEpDoUNhGpDoVNRKpDYROR6lDYRKQ6FDYRqQ6FTUSqQ2ETkepQ2ESkOhQ2EakOhU1EqkNhE5HqUNhEpDoUNhGpDoVNRKpDYROR6lDYRKQ6FDYRqQ6FTUSqQ2ETkepQ2ESkOhQ2EakOhU1EqkNhE5HqUNhEpDoUNhGpDoVNRKpDYROR6lDYRKQ6FDYRqQ6FTUSqQ2ETkepQ2ESkOhQ2EakOhU1EqmP1XhEP7LsTXdgWcWjz870RL1wbcUuf/elC6vMjy49rVsp5bliVTvMdEdf23Y9h7B1xxLYVNiin/q4pr89Itntk3/3pwOPL614rzXbvjPjyqnXbz7XILmzeEnFw350YRrLZG9PLQX33Q5YnacRbv6JGPRGRLqzmnxTaPSyNgtf33Zlx3B1xWno5l5+3RpyUQpLP9NylsaQ+f7X8eFOKRY7ttTMduCuFICkMfU/f/ehCCjVOTWHdxX33YxwppH9EutEuKv89O9nBu3vtUAeS3X40vRyXzvHF6Ryf2nd/xpGii8OSl3ZZ8//twpZO9A23Rnytv251I8X6tzRxc/oSm1dCn9ft+HHbCunvzX33oStJgG9eCec03V+bm59Tn29ZCX1et9132M5dK6G/+yQtu2fg/4aiIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHUobCJSHQqbiFSHwiYi1aGwiUh1KGwiUh0Km4hUh8ImItWhsIlIdShsIlIdCpuIVIfCJiLVobCJSHWs5p97I85cF3Fz350Zx7aIRzU/J0V+VurzY/vsz4SsS/09u+9OjCOd4+NW9d2JjqS+npzO6UP67kcHHtj8kPp8YurzAX12pgupnwdjB6kduRLsNmnYgYP/X7Vu+3cQ2YXNW5Jx992JYSSbvTG9HNR3P2R5kpye9auTqn28747IsuSWvjvQRrLZT6aX/fvuhyxP9oy46/8BkHpmbHcoWmEAAAAASUVORK5CYII=",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX关系和完整页面视觉核对：主视图与俯视图",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+        "name": "image17.png"
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r2_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 11,
+      "local_id": 11,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "已知$(b+3)^2+|a-2|=0$，则$a+b$的值是（    ）",
+      "answer": "D",
+      "explanation": "两非负数之和为0，所以$b=-3,a=2$，$a+b=-1$。",
+      "round": 2,
+      "_source_question_number": "11",
+      "_source_mother_numbers": [
+        11
+      ],
+      "_source_paragraphs": [
+        24,
+        25
+      ],
+      "_raw_excerpt": "11. 已知(b＋3)2＋|a－2|＝0，则a＋b值是（    ）\nA. 1\tB. 5\tC. －5\tD. －1",
+      "_native_positioned_excerpt": "11. 已知(b＋3)2＋|a－2|＝0，则a＋b[IMG:image2.wmf]值是（    ）\n\t\t\tA. 1\tB. 5\tC. －5\tD. －1",
+      "_source_answer_excerpt": "11. 已知(b＋3)2＋|a－2|＝0，则a＋b的值是（    ）\n\t\t\tA. 1\tB. 5\tC. －5\tD. －1\n【答案】D\n【解析】\n【分析】由非负数的性质，先求出a、b的值，然后代入计算即可．\n【详解】解：∵[IMG:image43.wmf]，\n∴[IMG:image44.wmf]，[IMG:image45.wmf]，\n∴[IMG:image46.wmf]，[IMG:image47.wmf]，\n∴[IMG:image48.wmf]；\n故选：D．\n【点睛】本题考查了非负数的性质的应用，解题的关键是正确的求出a、b的值．",
+      "options": [
+        "A. 1",
+        "B. 5",
+        "C. $-5$",
+        "D. $-1$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 12,
+      "local_id": 12,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "已知数a，b，c的大小关系如图所示，则下列各式：①$abc>0$；②$a+b-c>0$；③$\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{|c|}{c}=1$；④$bc-a>0$；⑤$|a-b|-|c+a|+|b-c|=-2a$，其中正确的有（   ）个．",
+      "answer": "C",
+      "explanation": "数轴给$a<0<b<c$。①$abc<0$错误；②$a+b-c<0$错误；③$-1+1+1=1$正确；④$bc-a>0$正确；⑤因$c+a>0$，化为$b-a-(c+a)+(c-b)=-2a$正确，共3个。",
+      "round": 3,
+      "_source_question_number": "12",
+      "_source_mother_numbers": [
+        12
+      ],
+      "_source_paragraphs": [
+        26,
+        27,
+        28
+      ],
+      "_raw_excerpt": "12. 已知数a，b，c的大小关系如图所示，则下列各式：①；②；③；④；⑤，其中正确的有（   ）个．\n\nA. 1\tB. 2\tC. 3\tD. 4",
+      "_native_positioned_excerpt": "12. 已知数a，b，c的大小关系如图所示，则下列各式：①[IMG:image18.wmf]；②[IMG:image19.wmf]；③[IMG:image20.wmf]；④[IMG:image21.wmf]；⑤[IMG:image22.wmf]，其中正确的有（   ）个．\n[IMG:image23.png]\n\t\t\tA. 1\tB. 2\tC. 3\tD. 4",
+      "_source_answer_excerpt": "12. 已知数a，b，c的大小关系如图所示，则下列各式：①[IMG:image49.wmf]；②[IMG:image50.wmf]；③[IMG:image51.wmf]；④[IMG:image52.wmf]；⑤[IMG:image53.wmf]，其中正确的有（   ）个．\n[IMG:image54.png]\n\t\t\tA. 1\tB. 2\tC. 3\tD. 4\n【答案】C\n【解析】\n【分析】①先根据数轴的定义可得[IMG:image55.wmf]，再根据有理数的乘法法则即可得；②先根据数轴的定义可得[IMG:image56.wmf]，从而可得[IMG:image57.wmf]，再根据有理数的减法法则即可得；③根据[IMG:image55.wmf]化简绝对值，求和即可得；④先根据有理数的乘法法则可得[IMG:image58.wmf]，再根据有理数的减法法则即可得；⑤先根据[IMG:image59.wmf]可得[IMG:image60.wmf]，再化简绝对值即可得．\n【详解】①由数轴的定义得：[IMG:image55.wmf]，\n则[IMG:image61.wmf]，错误；\n②由数轴的定义得：[IMG:image56.wmf]，\n[IMG:image62.wmf]，\n[IMG:image63.wmf]，错误；\n③由数轴的定义得：[IMG:image55.wmf]，\n则[IMG:image64.wmf]，正确；\n④由数轴的定义得：[IMG:image55.wmf]，\n[IMG:image65.wmf]，\n[IMG:image66.wmf]，正确；\n⑤由数轴的定义得：[IMG:image59.wmf]，\n[IMG:image67.wmf]，\n[IMG:image68.wmf]，\n[IMG:image69.wmf]，\n[IMG:image70.wmf]，正确；\n综上，正确的有3个，\n故选：C．\n【点睛】本题考查了数轴的定义、化简绝对值、有理数的加减乘除运算，熟练掌握数轴的定义是解题关键．\n二、填空题",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 3",
+        "D. 4"
+      ],
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX关系和完整页面视觉核对：数轴a<0<b<c",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+        "name": "image23.png"
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 13,
+      "local_id": 13,
+      "type": "fill",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "将如图所示的展开图折起来得到一个正方体，那么与「1」相对的数是____．",
+      "answer": "5",
+      "explanation": "折叠时1与5相对、2与4相对、3与6相对。",
+      "round": 2,
+      "_source_question_number": "13",
+      "_source_mother_numbers": [
+        13
+      ],
+      "_source_paragraphs": [
+        30,
+        31
+      ],
+      "_raw_excerpt": "13. 将如图所示的展开图折起来得到一个正方体，那么与“1”相对的数是_______．\n",
+      "_native_positioned_excerpt": "13. 将如图所示的展开图折起来得到一个正方体，那么与“1”相对的数是_______．\n[IMG:image24.png]",
+      "_source_answer_excerpt": "13. 将如图所示的展开图折起来得到一个正方体，那么与“1”相对的数是_______．\n[IMG:image71.png]\n【答案】5\n【解析】\n【分析】正方体的表面展开图，相对的面之间一定相隔一个正方形，根据这一特点作答．\n【详解】∵正方体的表面展开图，相对的面之间一定相隔一个正方形，\n∴“1”与“5”是相对面，\n故答案是：5．\n【点睛】本题主要考查了正方体相对两个面上的文字，注意正方体的空间图形，从相对面入手，分析及解答问题．",
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQoAAADTCAYAAAB5jV2aAAAACXBIWXMAACHVAAAh1QEEnLSdAAAPCklEQVR4nO3dfYxl9V3H8c/v4Zx77szsLk+lsLAsKPQBpRhNVShKTRUsKVhhS0mVxiiahvpQbWKpbUMfgIrpH6BNpIiRhBhrgVCkKfLQ2I1SWgrFNhBdUSyhD2yBCgs7M/eec34//7hzd4btLGeXPQ/3zrxfyU3Ozj17vt+bmfnM7557fr8jAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwZUzDx/ct1ED98q4bwGRp+pd4p6QjG66B+hHueAnb0HE3Snpa0hENHR/NelrSj3XdBCaHb+i4Rssh8T5JjzZUpwuHS/rs0vZ7JP1Ph73U7RhJN2r0vXPdtoL1YJOkuPQ4veNe6rZZy6/t1I57qduJWn5tJ3XcCyZIU289AKwhBAWASgQFgEoEBYBKBAWASgQFgEoEBYBKBAWASgQFgEoEBYBKBAWASgQFgEoEBYBKTU0z78qclX7LJf2v5/nC17pupgaHJdZelIeQjP7pvieVd0na1WlXQE3anma+0VtdbqSnJMU0m/lIg7XamGY+560ut8aM66x4mOdl/dWzs7NHNVCXaeZoVVtBcaSVLjPScyvqTX1Q9Ly7Uz8SEC99WJ/umJmZObrm0gQFVjXV5yhSp9Ot9w84r7c7Yxa77qcOWeJ+d1iUb5GxzzuX3CDpNZJOsNJ7rNEL4/1CMXzN4rC8rLtOgYPX+gpXiTUPaQ2MKHrOPmmseyZJ+j+793NZ5s/01uwa1zfWPSfN1bl4MSMKrGqqRxQrGTv9C0f3+/3Ti6ijo03Oz/OFB/Z+fnGx2J4k/sPjVxpj3CSVvZbbxDq0ZoJiLbAhn4lyN6pY/Nd97RNkv+ismW+zL4CgmCC7B8W9IeSXaDT0X9VgMHhCMX5bkowxUr+t7rCeERRTZjZNXy9jTpYkY93DWlj4Qdc9Ye0jKKaNCZvLECUZWSUflDTouiWsfQTFlCmKsC1KMtY/XBS77+66H6wPBMUUyTIdX4RwoYydd9a/Vy9zLgOoE0ExPUzI7dVl1Abr0muLYuH+rhvC+kFQTIl+6i7Iy3Ch8717QrH4Z133g/WFoJgCPem1wyLcJJc8WBbJb3TdD9aftTbNfM3pS8fk1txSRrdDIf9VKX+2656w/hAUE2xmRkfni/beUvYIxeL1kggJdIK3HhOq3+8fUwztvxSyx6ZJ+m5Jz+xj1y1SdnyLrWEdIigmUL/f31Lmg7vy0mxJk/TCwWD+ztX2S1Od7Ky9L+nZs9ruEesLbz0mzMyMNufDwZ15EX7COHfrYDC/WdLv7L2flY7Ph7okWjcsB/P/0EGrWEfWTFDEEPZsr9icKjPS0fmi/XIewkmSFMvyAkkXrLbv+CVaY28IWl7QBmjCtAfFoZK2Js5eUpThDeMvlvngUklflfS0pG9p+fdqks3k1n5pHBL7x8h63RLK5poCpOkPiiipyMtwnaTr9nwxTuVvziAP4cID+y9RxWCwo5l2gGXTHhTPLT3WglLSI103AayGTz0AVCIoAFQiKABUIigAVCIoAFQiKABUIigAVCIoAFQiKABUIigAVCIoAFQiKABUIigAVGpj9uhGSYe1UKcth6zY3iReGyZDUIMzqU1Dx92ktTP9G5gGT0s6sqmDN/XW43lJPY2aB9C8IyQtavRHunZNjSjGflpS0nCNtr1K0h1L2xdLeqzDXuq2RdLNS9vvkPRkh73U7SRJNy1tn6u19UfsFEl/s7R9qBjNT4TNGi3BFyWd2nEvdTtRy6/tANbunAqnavm1be64l7qdpuXXdkjFvq8In3oAqERQAKhEUACoRFAAqERQAKhEUACoRFAAqERQAKhEUACoRFAAqERQAKhEUACoRFAAqNTGClfAvhwuae5lnh9K+n5LvTTtcEnHWOm8IGn0Nzp8WlMyJZwRBTqTJe42Sd/e18On2e930li9NnjpSiM9KumhaOw2a91WKdyn0UIzU4ERxYTzXmcVxfj7lDwt5V/vtqN6bOj703cvFm/a1/PG+h8Uw8U/b7OnuqXOvbMI5XVF1CHG+m/KmXNinn8jxq47O3AExWRKU+feUYRwTVHEw7Rn5JcPjbFPeJ9eleeLN3bZ4EHyeR4/EWStFD6mVYbf1tj/LaUXOuitDib19uphUb5fMtb79O6iGJynoEHXjaE9ja9wlSXJDWZ0/AWN3qPvXFEzytjc+94vN1C6lRWu5jL/ZmcUnc+2q72lEtta4cqmVleMa3nfu1Mvfx6mDo2vcIUD12hQzPTcedaYeWP8HVIyPn4vkS41ZjksrEu/J8nVXL6VoMhS90UZG302d2ZTNVbRSlBkqb/SjOu49C5Js03VWoGgmECNBkXi7aPy6SdXe66X2Ev31DYu9vv9Y2su33hQ9KUtzuhZY5PHlSQ/00SNfWg8KDLvz7CjFeijMTYmycwbm6izCoJiAjUaFGmanq/RTZN+RJZlJzhrXtBSUCTJ7E/VXL7xoOh5e+2KGouS+Y6su9773llqdlX4xoMi9e6r4xrOpbeo+VXuxwiKCdTpKtzemp2SorHJf6r+j7cbDYos01ZntGtFjRUPE43z/6zR7RCa0GhQzPb82UYqRse3IU37vy5pU+LcxZL+YPTwZ0jq111bBMVE6iwoZmdnX+2MnpNMTJKZSxoo0fSI4lWSzrXWfkDS54zR49o7MIzf0evNnNNA7UaDoufd58fHty4ZOqu/NEYD7fX6jPH/kSTJz9dcnqCYQJ0FRZa4i41MdEn6t2rmYrm27+uReOk0Z8yeIbtGYfGItOGImms1GRQbEmeL5eObUrKfdS7dJinrOXeus+Yp7QkLV3ifvbnG+gTFBOokKLLM/6IzZpfz6RckpQ2V6eoGQBtTbz9qpHJc3/neP6neMGwsKGakzW7lJ1I+vWzvfWbT9A3OmudX7POI6vulJigmUNtBkTnpt63R/y3VfFE2+UyWZcc3UKvTO4Vl3l41rm+sj9JcnTfdbSwo5nq995rl0USUz35htf2yxH1mTw/GRt+bPbumFrhT2HrmpTON0d8H6doQ9/wAzCrkvzfMw/Ysy7Z22mDNFovwqdTZ70tSDKV6vfiurnvaH0FBe67KNkber34NmTfuGmeXPgiJQaEs6z5X0RiCYoIV0vYYdUGUNjuni5w1z46fC+XwuDyPH+iyvwb80Fl39WgzKih0281+W/41Mtr3vIgXh8MdVvHh8b9DmJbXR1BMixfKUv+YhniqN9o+/mKM5bul2aO6bKxuMc8/P/qja2Sn5cfTmIXxBRNRo89I9yEY68o2WqrblHwnIEkL0nd7qb/Kjk6cKcQwK4W25kq0ZpQTVjGae7ruZX/MLy7esvyWIsqU4cf3ta9dcQ2W99MzJ5OgmDK7B8Xdzphvdt1HU1yanhGiZJ379+Hwxce67mc/LVhrHhptRgUVp+9rxz1nM4yVrPm3NpqrA0ExhZwz3xhttXWFcHvystwWjQ3euo9rtMLVNMi9Mx8zGp1UiWV5oVa5DH9OOjKEcKwkGevvLhZ3f7ndNl85gmIaLZ3lM8Y+KS1My5oNJrX2LyQ9ZG36Qa0yvTxxujgP5VnW+Y8Phwu3td/iKzc/KO9IvbtfkkIoNvk0++O99ylT95YyxKNk7MAZ+wmNrhvBGtXpXA9JSqx5WFJM0pm/q/nQTV5H4VdelCTjviaXXiSp35NOdNb+tTEmtzb9SM11x9qYZn6IN7pPo+skdkrpKeMnZtL015wxC5IZyPXOrbkuF1xNoE6DIkv9h41UGut3qv5FX5oMCtPz/vYVxx8/BpJZMMZtl5K6Z8Ou1NbCNRud0S1LdXJJNxtjvmSkQsY+3kBISC0ExfScdl0H5tL0J+fz/PYQozXG/VeM5mqpeEijNQ42pN7/4TAvPirrdkbXe6tCkXfd8wGIg6J4ZyK9LpfeNv6itcmuEPLbYiyfXCMj8V1l1Dbv/ZuKovglSYoxSvJXKhYPqhzs6rg/tKSxEcVcml5gRifwVv7FfVzSV4z0mGQWjPO3SY1dkdnpJdwNa2tE0QVGFOvJi8PhrYn0c8HaPylDWLHOot0dFT4lZQ/EcuE7L3tJD9AAgmLC5NLDCuHil351fKnvQuv9ABIfjwLYDwQFgEoEBYBKBAWASgQFgEoEBYBKBAWASgQFgEoEBYBKBAWASgQFgErM9Tg4myU913UTNTpmr+1pWYpuf6ycMbpF9a/l0aWjmy6w9hZdbN5mSd/tuglgL1GjYH+1RuuX1IoRBbA2PCOpzlswvgRBcXDOl7Sj6yZqdJykO5e2z5H0RIe94MCwSMmE6Xxx3Qat5RWucBD41ANAJYICQCWCAkAlggJAJYICQCWCAkAlggJAJYICQCWCAkAlggJAJYICQCWCAkAlggJAJYICQCWCAkAlFq6ZMkmSnJrn+evknFSWn9No7QgAE6bLhWsO9UYPSIrWJVH1Bz0L12BVvPWYIpm37y+i3th1H1h/CIopMZOmbx+W4UNd94H1iaCYDofnZXG9jOP+CugEQTEFet5dl5fxiKSXfpqgQBcIigmXpem78rI8z7rkJm/DF7ruB+sTQTHBsiw7Ls+HV0TjfxjK4R913Q/WL66jmFwu5MMrg+wJzrq3FqFYS/c4xZRhRDGhZpx7W16G37Q+vb4oBvd03Q/WN4JiAs1KRw1CeY1s8t9l7i6XVHbdE9Y33npMoNy7W8syHpv6ZNtwuPuprvsBGFFMmH7q/zQvwmnWpVcMh/O3d90PIBEUE2U2TU8ZFuWHZP23QrH4ya77AcZ46zE5esMy/6symo1y7n0KeSYpW7lDyOPMXv9no0a3u4+SXmipTwD7oanZo4dZs+e4B/RwPn2+ph6YPYpVMaKYHIWJ+krFPodIOnm0aSTF+yVFKc432xqAA9XZehSzs72z7VJt1qNAmziZCaASQQGgEkEBoBJBAaASn3pMkd27Bw9K+hVJCmWUmAOClhAU0+VZSfeONotOG8H6wlsPAJUICgCVCAoAlQgKAJUICgCVCAoAlQgKAJUICgCVCAoAlQgKAJUICgCVmOtxcE7S2pqYtbXrBjCZCIoDFyQ9I+lwSTd33EtTntHaCkAcJNN1A1PsRUmzXTfREH4u8BKMKF6514pzPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJPp/wFuzEuTuVaIHAAAAABJRU5ErkJggg==",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX关系和完整页面视觉核对：数字正方体展开图",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+        "name": "image24.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r3_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 14,
+      "local_id": 14,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "已知B是数轴上的点，如果点B表示数3，将B向左移动7个单位长度，再向右移动5个单位长度，那么终点表示的数是____",
+      "answer": "1",
+      "explanation": "$3-7+5=1$。",
+      "round": 2,
+      "_source_question_number": "14",
+      "_source_mother_numbers": [
+        14
+      ],
+      "_source_paragraphs": [
+        32
+      ],
+      "_raw_excerpt": "14. 已知B是数轴上的点，如果点B表示数3，将B向左移动7个单位长度，再向右移动5个单位长度，那么终点表示的数是_______",
+      "_native_positioned_excerpt": "14. 已知B是数轴上的点，如果点B表示数3，将B向左移动7个单位长度，再向右移动5个单位长度，那么终点表示的数是_______",
+      "_source_answer_excerpt": "14. 已知B是数轴上的点，如果点B表示数3，将B向左移动7个单位长度，再向右移动5个单位长度，那么终点表示的数是_______\n【答案】1\n【解析】\n【分析】根据数轴可以得到向右移动几个单位长度，就是原数的基础上加上这个数，向左移动就是减去这个数．\n[IMG:image72.wmf]详解】解：根据题意，则\n那么终点表示的数是：[IMG:image73.wmf]；\n故答案为：1．\n【点睛】本题考查了数轴上表示的点，正确理解向右或向左移动的含义，是解决本题的关键．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 15,
+      "local_id": 15,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/相反数",
+      "content": "$-\\frac25$的绝对值是____，相反数是____，倒数是____．",
+      "answer": "2/5,2/5,-5/2",
+      "explanation": "$-\\frac25$的绝对值和相反数都是$\\frac25$，倒数为$-\\frac52$。",
+      "round": 1,
+      "_source_question_number": "15",
+      "_source_mother_numbers": [
+        15
+      ],
+      "_source_paragraphs": [
+        33
+      ],
+      "_raw_excerpt": "15. 的绝对值是__________，相反数是__________，倒数是__________．",
+      "_native_positioned_excerpt": "15. [IMG:image25.wmf]的绝对值是__________，相反数是__________，倒数是__________．",
+      "_source_answer_excerpt": "15. [IMG:image74.wmf]的绝对值是__________，相反数是__________，倒数是__________．\n【答案】    ①. [IMG:image7.wmf]    ②. [IMG:image7.wmf]    ③. [IMG:image75.wmf]\n【解析】\n【分析】负数的绝对值是正数，负数的相反数是正数，互为倒数的两个数之积为1．\n【详解】[IMG:image74.wmf]的绝对值是[IMG:image76.wmf]，相反数是[IMG:image77.wmf]，倒数是[IMG:image78.wmf]\n【点睛】本题考查有理数的绝对值，相反数，倒数的求法．",
+      "answer_blanks": [
+        "2/5",
+        "2/5",
+        "-5/2"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 16,
+      "local_id": 16,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "计算：$|\\frac12-1|+|\\frac13-\\frac12|+|\\frac14-\\frac13|+\\cdots+|\\frac1{99}-\\frac1{98}|+|\\frac1{100}-\\frac1{99}|=$____．",
+      "answer": "99/100",
+      "explanation": "各项化为$1-\\frac12,\\frac12-\\frac13,\\ldots,\\frac1{99}-\\frac1{100}$，相加抵消得$1-\\frac1{100}=\\frac{99}{100}$。",
+      "round": 3,
+      "_source_question_number": "16",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        34
+      ],
+      "_raw_excerpt": "16. 计算：|－1|＋|－|＋|－|＋…＋|－|＋|－|＝___________．",
+      "_native_positioned_excerpt": "16. 计算：|[IMG:image26.wmf]－1|＋|[IMG:image27.wmf]－[IMG:image26.wmf]|＋|[IMG:image28.wmf]－[IMG:image27.wmf]|＋…＋|[IMG:image29.wmf]－[IMG:image30.wmf]|＋|[IMG:image31.wmf]－[IMG:image29.wmf]|＝___________．",
+      "_source_answer_excerpt": "16. 计算：|[IMG:image79.wmf]－1|＋|[IMG:image80.wmf]－[IMG:image79.wmf]|＋|[IMG:image81.wmf]－[IMG:image80.wmf]|＋…＋|[IMG:image82.wmf]－[IMG:image83.wmf]|＋|[IMG:image84.wmf]－[IMG:image82.wmf]|＝___________．\n【答案】[IMG:image85.wmf]\n【解析】\n【分析】先根据绝对值的性质化简，再从第二项开始依次相加即可得出结果．\n【详解】解：原式=[IMG:image86.wmf]\n=[IMG:image87.wmf]\n=[IMG:image85.wmf]，\n故答案为：[IMG:image85.wmf]．\n【点睛】本题考查化简绝对值，有理数的加法．在本题中应先化简，再计算．\n三、解答题",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 17,
+      "local_id": 17,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n1. $(-3)+(-7)$",
+      "answer": "-10",
+      "explanation": "$-3-7=-10$。",
+      "round": 2,
+      "_source_question_number": "17(1)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 1,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 18,
+      "local_id": 18,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n2. $-12-(-3)$",
+      "answer": "-9",
+      "explanation": "$-12+3=-9$。",
+      "round": 2,
+      "_source_question_number": "17(2)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 2,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 19,
+      "local_id": 19,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n3. $(-12)-5+(-14)-(-39)$",
+      "answer": "8",
+      "explanation": "$-12-5-14+39=8$。",
+      "round": 2,
+      "_source_question_number": "17(3)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 3,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 20,
+      "local_id": 20,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n4. $3\\frac12-(-\\frac13)+2\\frac23+(-\\frac12)$",
+      "answer": "6",
+      "explanation": "$3\\frac12+\\frac13+2\\frac23-\\frac12=6$。",
+      "round": 2,
+      "_source_question_number": "17(4)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 4,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 21,
+      "local_id": 21,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n5. $(-5)\\div(-\\frac57)\\times\\frac75$",
+      "answer": "49/5",
+      "explanation": "$(-5)\\times(-\\frac75)\\times\\frac75=\\frac{49}5$。",
+      "round": 2,
+      "_source_question_number": "17(5)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 5,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 22,
+      "local_id": 22,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n6. $|-2-3|-(\\frac13+\\frac14-\\frac16)\\times24$",
+      "answer": "-5",
+      "explanation": "$5-(8+6-4)=-5$。",
+      "round": 2,
+      "_source_question_number": "17(6)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3－(－)＋2＋(－)\n（5）(－5)÷(－)×    \n（6）|－2－3|－(＋－)×24",
+      "_native_positioned_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image26.wmf]－(－[IMG:image27.wmf])＋2[IMG:image15.wmf]＋(－[IMG:image26.wmf])\n（5）(－5)÷(－[IMG:image32.wmf])×[IMG:image33.wmf]    \n（6）|－2－3|－([IMG:image27.wmf]＋[IMG:image28.wmf]－[IMG:image8.wmf])×24",
+      "_source_answer_excerpt": "17. 计算：\n（1）(－3)＋(－7)\n（2）－12－(－3)\n（3）(－12)－5＋(－14)－(－39)\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]    \n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n【答案】（1）－10；（2）－9；（3）8；（4）6；（5）[IMG:image90.wmf]；（6）－5\n【解析】\n【分析】（1）根据有理数的加法法则，即可求解；\n（2）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（3）先把减法化为加法，再根据有理数的加法法则，求解即可；\n（4）先把减法化为加法，再根据加法交换律和结合律进行简便计算，即可；\n（5）先把除法运算化为乘法运算，进而即可求解；\n（6）根据分配律进行简便计算．\n【详解】（1）(－3)＋(－7)\n=-（3+7）\n=-10；\n（2）－12－(－3)\n=-12+（+3）\n=-（12-3）\n=-9；\n（3）(－12)－5＋(－14)－(－39)\n=(－12)+(－5)＋(－14)+(+39)\n=(－31) +(+39)\n=8；\n（4）3[IMG:image79.wmf]－(－[IMG:image80.wmf])＋2[IMG:image26.wmf]＋(－[IMG:image79.wmf])\n=[IMG:image91.wmf] \n=[IMG:image92.wmf]\n=6；\n（5）(－5)÷(－[IMG:image88.wmf])×[IMG:image89.wmf]\n=(－5)×(－[IMG:image89.wmf])×[IMG:image89.wmf]\n=7×[IMG:image89.wmf]\n=[IMG:image90.wmf]；\n（6）|－2－3|－([IMG:image80.wmf]＋[IMG:image81.wmf]－[IMG:image8.wmf])×24\n=5－([IMG:image80.wmf]×24＋[IMG:image81.wmf]×24－[IMG:image8.wmf]×24)\n=5－(8＋6－4)\n=5－10\n=-5．\n【点睛】本题主要考查有理数[IMG:image32.wmf]混合运算，掌握有理数的混合运算法则以及运算律，是解题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q17",
+      "group_order": 6,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 23,
+      "local_id": 23,
+      "type": "subjective",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "请画出下面的主视图、左视图和俯视图",
+      "answer": "主视图两列高度3、1；左视图三列高度3、1、1；俯视图一列三格、相邻列一格，位置见原图。",
+      "explanation": "家长审核要点：必须画出三视图。主视图左列高3右列高1；左视图左列高3其余两列高1；俯视图左列3格，右列顶格1格。须与原几何体及官方作图一致。",
+      "round": 3,
+      "_source_question_number": "18",
+      "_source_mother_numbers": [
+        18
+      ],
+      "_source_paragraphs": [
+        43,
+        44
+      ],
+      "_raw_excerpt": "18. 请画出下面的主视图、左视图和俯视图\n",
+      "_native_positioned_excerpt": "18. 请画出下面的主视图、左视图和俯视图\n[IMG:image34.png]",
+      "_source_answer_excerpt": "18. 请画出下面的主视图、左视图和俯视图\n[IMG:image93.png]\n【答案】图见解析\n【解析】\n【分析】主视图有2列，每列小正方形数目分别为3，1；左视图有3列，每列小正方形数目分别为3，1，1；俯视图有2列，每行小正方形数目分别为3，1．\n【详解】如图所示：\n[IMG:image94.png]\n【点睛】本题考查实物体的三视图．在画图时一定要将物体的边缘、棱、顶点都体现出来，看得见的轮廓线都画成实线，看不见的画成虚线，不能漏掉．本题画几何体的三视图时应注意小正方形的数目及位置．",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX关系和完整页面视觉核对：三视图作图原六小方块几何体",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+        "name": "image34.png"
+      },
+      "_parent_review_criteria": "家长审核要点：必须画出三视图。主视图左列高3右列高1；左视图左列高3其余两列高1；俯视图左列3格，右列顶格1格。须与原几何体及官方作图一致。",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r2_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 24,
+      "local_id": 24,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：\n1. 上星期五借出多少册书？",
+      "answer": "188册",
+      "explanation": "$200-12=188$册。",
+      "round": 2,
+      "_source_question_number": "19(1)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "_raw_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_native_positioned_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_source_answer_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？\n【答案】（1）188册；（2）25册；（3）202册\n【解析】\n【分析】（1）由题意可知，周五借出的册数少于200册，即可解答．\n（2）根据正负数的定义分别求出周三、周四的册数，再解答即可．\n（3）将5天的册数分别求出，再求平均数即可．\n【详解】解：（1）200[IMG:image2.wmf]12=188册．\n（2）（200+8）[IMG:image2.wmf]（200[IMG:image2.wmf]17）=208[IMG:image2.wmf]183=25册．\n（3）[（200+21）+（200+10）+（200[IMG:image2.wmf]17）+（200+8）+（200[IMG:image2.wmf]12）]÷5=202册．\n答：上星期五借出188册书，上星期四比上星期三多借出25册，上周平均每天借出202册．\n【点睛】主要考查正负数在实际生活中的应用，有理数加减乘除混合运算的应用，解题关键是理解“正”和“负”的相对性，确定一对具有相反意义的量．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q19",
+      "group_order": 1,
+      "_common_prefix_raw": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：",
+      "_source_table_evidence": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/xinzi_upper_20261204/NATIVE_TABLES.json",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 25,
+      "local_id": 25,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：\n2. 上星期四比上星期三多借出几册？",
+      "answer": "25册",
+      "explanation": "$(200+8)-(200-17)=25$册。",
+      "round": 2,
+      "_source_question_number": "19(2)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "_raw_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_native_positioned_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_source_answer_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？\n【答案】（1）188册；（2）25册；（3）202册\n【解析】\n【分析】（1）由题意可知，周五借出的册数少于200册，即可解答．\n（2）根据正负数的定义分别求出周三、周四的册数，再解答即可．\n（3）将5天的册数分别求出，再求平均数即可．\n【详解】解：（1）200[IMG:image2.wmf]12=188册．\n（2）（200+8）[IMG:image2.wmf]（200[IMG:image2.wmf]17）=208[IMG:image2.wmf]183=25册．\n（3）[（200+21）+（200+10）+（200[IMG:image2.wmf]17）+（200+8）+（200[IMG:image2.wmf]12）]÷5=202册．\n答：上星期五借出188册书，上星期四比上星期三多借出25册，上周平均每天借出202册．\n【点睛】主要考查正负数在实际生活中的应用，有理数加减乘除混合运算的应用，解题关键是理解“正”和“负”的相对性，确定一对具有相反意义的量．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q19",
+      "group_order": 2,
+      "_common_prefix_raw": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：",
+      "_source_table_evidence": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/xinzi_upper_20261204/NATIVE_TABLES.json",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 26,
+      "local_id": 26,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：\n3. 上周平均每天借出几册？",
+      "answer": "202册",
+      "explanation": "$200+(21+10-17+8-12)\\div5=202$册。",
+      "round": 2,
+      "_source_question_number": "19(3)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "_raw_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_native_positioned_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？",
+      "_source_answer_excerpt": "19. 表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n请你列式计算以下问题：\n（1）上星期五借出多少册书？\n（2）上星期四比上星期三多借出几册？\n（3）上周平均每天借出几册？\n【答案】（1）188册；（2）25册；（3）202册\n【解析】\n【分析】（1）由题意可知，周五借出的册数少于200册，即可解答．\n（2）根据正负数的定义分别求出周三、周四的册数，再解答即可．\n（3）将5天的册数分别求出，再求平均数即可．\n【详解】解：（1）200[IMG:image2.wmf]12=188册．\n（2）（200+8）[IMG:image2.wmf]（200[IMG:image2.wmf]17）=208[IMG:image2.wmf]183=25册．\n（3）[（200+21）+（200+10）+（200[IMG:image2.wmf]17）+（200+8）+（200[IMG:image2.wmf]12）]÷5=202册．\n答：上星期五借出188册书，上星期四比上星期三多借出25册，上周平均每天借出202册．\n【点睛】主要考查正负数在实际生活中的应用，有理数加减乘除混合运算的应用，解题关键是理解“正”和“负”的相对性，确定一对具有相反意义的量．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q19",
+      "group_order": 3,
+      "_common_prefix_raw": "表格记录的是龙岗区图书馆上周借书情况：(规定：超过200册记为正，少于200册记为负)．\n| 星期一 | 星期二 | 星期三 | 星期四 | 星期五 |\n| --- | --- | --- | --- | --- |\n| $+21$ | $+10$ | $-17$ | $+8$ | $-12$ |\n请你列式计算以下问题：",
+      "_source_table_evidence": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/xinzi_upper_20261204/NATIVE_TABLES.json",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 27,
+      "local_id": 27,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n1. 若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？",
+      "answer": "3.4升",
+      "explanation": "总路程$2+5+1+1+6+2=17$千米，耗油$17\\times0.2=3.4$升。",
+      "round": 3,
+      "_source_question_number": "20(2)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "_raw_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？",
+      "_native_positioned_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？",
+      "_source_answer_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？\n【答案】（1）小李在向西5米的位置；（2）出租车共耗油3.4升；（3）小李这天上午共得车费57元．\n【解析】\n【分析】\n【详解】试题分析：\n（1）计算这几个有理数的和，若和为正，则在向东方向，若和为负，则在向西方向．\n因为题目要求向东记为正，向西记为负．（－2）+5+（－1）+1+（－6）+（－2）=（-2）+（-1）+（-6）+(-1)+5+1=(-11)+6=-5,故向西5米．\n求消耗的油量，则需要计算出出租车行驶的总路程，即求出上述数据的绝对值的和，即[IMG:image95.png]（km),．每千米耗油0.2升，则17千米耗油为17×0.2=3.4升\n根据题目要求，不足2.5千米或者2.5千米的只收起步价8元，超过的部分，除收取起步价8元外，外加部分费用，用超过的部分路程乘以1.5元，为加收的部分．故从数据上来看，只有+5和-6超过了2.5，其余的直接收8元即可．那么，行驶+5米，我们的收费为8+（5-2.5）×1.5=8+3.75； 行驶-6米的，代表向西行驶了6米，我们的收费为8+（6-2.5)×1.5=8+5.25,则上午共收车费为8+8+3.75+8+8+8+5.25+8=57(元)．\n考点：1．正负数的概念理解 2．有理数的计算\n试题解析：\n（1）（－2）+5+（－1）+1+（－6）+（－2）=（-2）+（-1）+（-6）+(-1)+5+1=(-11)+6=-5,故向西5米．\n（2）[IMG:image96.png]\n17×0.2=3.4升\n（3）8+8+3.75+8+8+8+5.25+8=57(元)",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q20",
+      "group_order": 1,
+      "_common_prefix_raw": "出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 28,
+      "local_id": 28,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n2. 若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？",
+      "answer": "57|||58.5",
+      "explanation": "原参考答案为57元，按$6\\times8+(5-2.5)\\times1.5+(6-2.5)\\times1.5=57$计算，漏用了题面明确给出的「不足1千米按1千米计算」。严格逐乘客进位：5千米一单超程2.5千米按3千米、6千米一单超程3.5千米按4千米，其余四单均只付起步价；应为$6\\times8+(3+4)\\times1.5=58.5$元。保留原答案57与严格答案58.5供家长审核。",
+      "round": 3,
+      "_source_question_number": "20(3)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "_raw_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？",
+      "_native_positioned_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？",
+      "_source_answer_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？\n（2）若汽车耗油量为0.2L/km（升/千米），这天上午小李接送乘客，出租车共耗油多少升？\n（3）若出租车起步价为8元，起步里程为2.5km（包括2.5km），超过部分（不足1千米按1千米计算）每千米1.5元，问小李这天上午共得车费多少元？\n【答案】（1）小李在向西5米的位置；（2）出租车共耗油3.4升；（3）小李这天上午共得车费57元．\n【解析】\n【分析】\n【详解】试题分析：\n（1）计算这几个有理数的和，若和为正，则在向东方向，若和为负，则在向西方向．\n因为题目要求向东记为正，向西记为负．（－2）+5+（－1）+1+（－6）+（－2）=（-2）+（-1）+（-6）+(-1)+5+1=(-11)+6=-5,故向西5米．\n求消耗的油量，则需要计算出出租车行驶的总路程，即求出上述数据的绝对值的和，即[IMG:image95.png]（km),．每千米耗油0.2升，则17千米耗油为17×0.2=3.4升\n根据题目要求，不足2.5千米或者2.5千米的只收起步价8元，超过的部分，除收取起步价8元外，外加部分费用，用超过的部分路程乘以1.5元，为加收的部分．故从数据上来看，只有+5和-6超过了2.5，其余的直接收8元即可．那么，行驶+5米，我们的收费为8+（5-2.5）×1.5=8+3.75； 行驶-6米的，代表向西行驶了6米，我们的收费为8+（6-2.5)×1.5=8+5.25,则上午共收车费为8+8+3.75+8+8+8+5.25+8=57(元)．\n考点：1．正负数的概念理解 2．有理数的计算\n试题解析：\n（1）（－2）+5+（－1）+1+（－6）+（－2）=（-2）+（-1）+（-6）+(-1)+5+1=(-11)+6=-5,故向西5米．\n（2）[IMG:image96.png]\n17×0.2=3.4升\n（3）8+8+3.75+8+8+8+5.25+8=57(元)",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q20",
+      "group_order": 2,
+      "_common_prefix_raw": "出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 29,
+      "local_id": 29,
+      "type": "subjective",
+      "chapter": "丰富的图形世界",
+      "knowledge_point": "几何图形初步/立体图形",
+      "content": "如图是长方体的展开图，若图中的正方形边长为6cm，长方形的长为8cm，宽为6cm，请求出由展开图折叠而成的长方体的表面积和体积．",
+      "answer": "表面积$264\\mathrm{cm}^2$，体积$288\\mathrm{cm}^3$。",
+      "explanation": "家长审核要点：两结果均需给出。长宽高为8、6、6厘米，表面积$6\\times8\\times4+6^2\\times2=264$平方厘米，体积$6\\times8\\times6=288$立方厘米。",
+      "round": 2,
+      "_source_question_number": "21",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        54,
+        55
+      ],
+      "_raw_excerpt": "21. 如图是长方体的展开图，若图中的正方形边长为6cm，长方形的长为8cm，宽为6cm，请求出由展开图折叠而成的长方体的表面积和体积．\n",
+      "_native_positioned_excerpt": "21. 如图是长方体的展开图，若图中的正方形边长为6cm，长方形的长为8cm，宽为6cm，请求出由展开图折叠而成的长方体的表面积和体积．\n[IMG:image35.png]",
+      "_source_answer_excerpt": "21. 如图是长方体的展开图，若图中的正方形边长为6cm，长方形的长为8cm，宽为6cm，请求出由展开图折叠而成的长方体的表面积和体积．\n[IMG:image97.png]\n【答案】表面积：264cm2，体积：288 cm3\n【解析】\n【分析】根据表面积公式，可得答案；根据长方体的体积，可得答案．\n【详解】解：根据题意，则\n表面积=6×8×4+62×2=192+72=264cm2．\n折叠而成的长方体的体积=6×8×6=288cm3．\n【点睛】本题考查了展开图折叠成几何题，利用长方体展开图中每个面都有一个全等的对面是解题关键．",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX关系和完整页面视觉核对：长方体展开图",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+        "name": "image35.png"
+      },
+      "_parent_review_criteria": "家长审核要点：两结果均需给出。长宽高为8、6、6厘米，表面积$6\\times8\\times4+6^2\\times2=264$平方厘米，体积$6\\times8\\times6=288$立方厘米。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 30,
+      "local_id": 30,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数$b$，得到运算运算$(a-b)-|b-a|$．\n1. 求$(-3)\\ast2$的值；",
+      "answer": "-10",
+      "explanation": "$(-3)-2-|2-(-3)|=-5-5=-10$。",
+      "round": 3,
+      "_source_question_number": "22(1)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        56,
+        57,
+        58
+      ],
+      "_raw_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数，得到运算运算．\n（1）求值；\n（2）求的值．",
+      "_native_positioned_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数[IMG:image36.wmf]，得到运算运算[IMG:image37.wmf]．\n（1）求[IMG:image38.wmf][IMG:image2.wmf]值；\n（2）求[IMG:image39.wmf]的值．",
+      "_source_answer_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数[IMG:image98.wmf]，得到运算运算[IMG:image99.wmf]．\n（1）求[IMG:image100.wmf]的值；\n（2）求[IMG:image101.wmf]的值．\n【答案】（1）[IMG:image102.wmf]    \n（2）[IMG:image39.wmf]\n【解析】\n【分析】（1）根据题中给出的例子列出有理数相加减的式子，再进行计算即可；\n（2）先计算出[IMG:image103.wmf]的值，再代入原式进行计算即可．\n【小问1详解】\n[IMG:image104.wmf]；\n【小问2详解】\n∵[IMG:image105.wmf]，[IMG:image106.wmf]\n∴[IMG:image107.wmf]．\n【点睛】本题考查的是有理数的加减混合运算，熟知有理数的加法法则是解答此题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q22",
+      "group_order": 1,
+      "_common_prefix_raw": "小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数$b$，得到运算运算$(a-b)-|b-a|$．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 31,
+      "local_id": 31,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数$b$，得到运算运算$(a-b)-|b-a|$．\n2. 求$(3\\ast4)\\ast(-5)$的值．",
+      "answer": "0",
+      "explanation": "$3\\ast4=(3-4)-|4-3|=-2$，所以$(-2)\\ast(-5)=[-2-(-5)]-|-5-(-2)|=3-3=0$。",
+      "round": 3,
+      "_source_question_number": "22(2)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        56,
+        57,
+        58
+      ],
+      "_raw_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数，得到运算运算．\n（1）求值；\n（2）求的值．",
+      "_native_positioned_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数[IMG:image36.wmf]，得到运算运算[IMG:image37.wmf]．\n（1）求[IMG:image38.wmf][IMG:image2.wmf]值；\n（2）求[IMG:image39.wmf]的值．",
+      "_source_answer_excerpt": "22. 小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数[IMG:image98.wmf]，得到运算运算[IMG:image99.wmf]．\n（1）求[IMG:image100.wmf]的值；\n（2）求[IMG:image101.wmf]的值．\n【答案】（1）[IMG:image102.wmf]    \n（2）[IMG:image39.wmf]\n【解析】\n【分析】（1）根据题中给出的例子列出有理数相加减的式子，再进行计算即可；\n（2）先计算出[IMG:image103.wmf]的值，再代入原式进行计算即可．\n【小问1详解】\n[IMG:image104.wmf]；\n【小问2详解】\n∵[IMG:image105.wmf]，[IMG:image106.wmf]\n∴[IMG:image107.wmf]．\n【点睛】本题考查的是有理数的加减混合运算，熟知有理数的加法法则是解答此题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q22",
+      "group_order": 2,
+      "_common_prefix_raw": "小明在电脑中设置了一个有理数的运算程序：输入数a，加*键，再输入数$b$，得到运算运算$(a-b)-|b-a|$．",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 32,
+      "local_id": 32,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：\n1. $|4-(-2)|$的值．",
+      "answer": "6",
+      "explanation": "$|4-(-2)|=|6|=6$。",
+      "round": 2,
+      "_source_question_number": "23(1)",
+      "_source_mother_numbers": [
+        23
+      ],
+      "_source_paragraphs": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "_raw_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_native_positioned_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_source_answer_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．\n【答案】(1)6;(2) x=﹣3或7 ;(3) 整数是﹣2、﹣1、0、1、2、3、4\n【解析】\n【分析】（1）根据4与-2两数在数轴上所对应[IMG:image32.wmf]两点之间的距离是6，可得|4-（-2）|=6．\n（2）根据|x-2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，可得x=-3或7．\n（3）因为4与-2两数在数轴上所对应的两点之间的距离是6，所以使得|x-4|+|x+2|=6成立的整数是-2和4之间的所有整数（包括-2和4），据此求出这样的整数有哪些即可．\n【详解】（1）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴|4﹣（﹣2）|=6．\n（2）|x﹣2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，\n∵﹣3或7与2两数在数[IMG:image108.png]轴上所对应的两点之间的距离是5，\n∴若|x﹣2|=5，则x=﹣3或7．\n（3）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴使得|x﹣4|+|x+2|=6成立的整数是﹣2和4之间的所有整数（包括﹣2和4），\n∴这样[IMG:image32.wmf]整数是﹣2、﹣1、0、1、2、3、4．\n【点睛】（1）此题主要考查了绝对值的含义和应用，要熟练掌握，解答此题的关键是要明确：①当a是正有理数时，a的绝对值是它本身a；②当a是负有理数时，a的绝对值是它的相反数-a；③当a是零时，a的绝对值是零．\n（2）解答此题的关键是要明确：|x-a|既可以理解为x与a的差的绝对值，也可理解为x与a两数在数轴上所对应的两点之间的距离．\n",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q23",
+      "group_order": 1,
+      "_common_prefix_raw": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 33,
+      "local_id": 33,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：\n2. 若$|x-2|=5$，求$x$的值是多少？",
+      "answer": "x=-3或7",
+      "explanation": "家长审核要点：两解均给出，$x-2=5$或$-5$，所以$x=7$或$-3$。",
+      "round": 2,
+      "_source_question_number": "23(2)",
+      "_source_mother_numbers": [
+        23
+      ],
+      "_source_paragraphs": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "_raw_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_native_positioned_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_source_answer_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．\n【答案】(1)6;(2) x=﹣3或7 ;(3) 整数是﹣2、﹣1、0、1、2、3、4\n【解析】\n【分析】（1）根据4与-2两数在数轴上所对应[IMG:image32.wmf]两点之间的距离是6，可得|4-（-2）|=6．\n（2）根据|x-2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，可得x=-3或7．\n（3）因为4与-2两数在数轴上所对应的两点之间的距离是6，所以使得|x-4|+|x+2|=6成立的整数是-2和4之间的所有整数（包括-2和4），据此求出这样的整数有哪些即可．\n【详解】（1）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴|4﹣（﹣2）|=6．\n（2）|x﹣2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，\n∵﹣3或7与2两数在数[IMG:image108.png]轴上所对应的两点之间的距离是5，\n∴若|x﹣2|=5，则x=﹣3或7．\n（3）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴使得|x﹣4|+|x+2|=6成立的整数是﹣2和4之间的所有整数（包括﹣2和4），\n∴这样[IMG:image32.wmf]整数是﹣2、﹣1、0、1、2、3、4．\n【点睛】（1）此题主要考查了绝对值的含义和应用，要熟练掌握，解答此题的关键是要明确：①当a是正有理数时，a的绝对值是它本身a；②当a是负有理数时，a的绝对值是它的相反数-a；③当a是零时，a的绝对值是零．\n（2）解答此题的关键是要明确：|x-a|既可以理解为x与a的差的绝对值，也可理解为x与a两数在数轴上所对应的两点之间的距离．\n",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q23",
+      "group_order": 2,
+      "_common_prefix_raw": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：",
+      "_parent_review_criteria": "家长审核要点：两解均给出，$x-2=5$或$-5$，所以$x=7$或$-3$。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 34,
+      "local_id": 34,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：\n3. 同理$|x-4|+|x+2|=6$表示数轴上有理数$x$所对应的点到4和$-2$所对应的两点距离之和，请你找出所有符合条件的整数$x$，使得$|x-4|+|x+2|=6$，写出求解的过程．",
+      "answer": "-2、-1、0、1、2、3、4",
+      "explanation": "家长审核要点：必须写过程。两点距离和等于端点间距6时，x在闭区间$[-2,4]$，其外距离和大于6；故所有符合的整数为$-2,-1,0,1,2,3,4$。",
+      "round": 2,
+      "_source_question_number": "23(3)",
+      "_source_mother_numbers": [
+        23
+      ],
+      "_source_paragraphs": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "_raw_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_native_positioned_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．",
+      "_source_answer_excerpt": "23. 同学们都知道，|4﹣（﹣2）|表示4与﹣2的差的绝对值，实际上也可理解为4与﹣2两数在数轴上所对应的两点之间的距离；同理|x﹣3|也可理解为x与3两数在数轴上所对应的两点之间的距离.试探索：\n（1）|4﹣（﹣2）|的值．\n（2）若|x﹣2|=5，求x的值是多少？\n（3）同理|x﹣4|+|x+2|=6表示数轴上有理数x所对应的点到4和﹣2所对应的两点距离之和，请你找出所有符合条件的整数x，使得|x﹣4|+|x+2|=6，写出求解的过程．\n【答案】(1)6;(2) x=﹣3或7 ;(3) 整数是﹣2、﹣1、0、1、2、3、4\n【解析】\n【分析】（1）根据4与-2两数在数轴上所对应[IMG:image32.wmf]两点之间的距离是6，可得|4-（-2）|=6．\n（2）根据|x-2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，可得x=-3或7．\n（3）因为4与-2两数在数轴上所对应的两点之间的距离是6，所以使得|x-4|+|x+2|=6成立的整数是-2和4之间的所有整数（包括-2和4），据此求出这样的整数有哪些即可．\n【详解】（1）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴|4﹣（﹣2）|=6．\n（2）|x﹣2|=5表示x与2两数在数轴上所对应的两点之间的距离是5，\n∵﹣3或7与2两数在数[IMG:image108.png]轴上所对应的两点之间的距离是5，\n∴若|x﹣2|=5，则x=﹣3或7．\n（3）∵4与﹣2两数在数轴上所对应的两点之间的距离是6，\n∴使得|x﹣4|+|x+2|=6成立的整数是﹣2和4之间的所有整数（包括﹣2和4），\n∴这样[IMG:image32.wmf]整数是﹣2、﹣1、0、1、2、3、4．\n【点睛】（1）此题主要考查了绝对值的含义和应用，要熟练掌握，解答此题的关键是要明确：①当a是正有理数时，a的绝对值是它本身a；②当a是负有理数时，a的绝对值是它的相反数-a；③当a是零时，a的绝对值是零．\n（2）解答此题的关键是要明确：|x-a|既可以理解为x与a的差的绝对值，也可理解为x与a两数在数轴上所对应的两点之间的距离．\n",
+      "group_id": "realpaper_g7_math_beishida_yk_xinzi_upper_2020_001_q23",
+      "group_order": 3,
+      "_common_prefix_raw": "同学们都知道，$|4-(-2)|$表示4与$-2$的差的绝对值，实际上也可理解为4与$-2$两数在数轴上所对应的两点之间的距离；同理$|x-3|$也可理解为$x$与3两数在数轴上所对应的两点之间的距离.试探索：",
+      "_parent_review_criteria": "家长审核要点：必须写过程。两点距离和等于端点间距6时，x在闭区间$[-2,4]$，其外距离和大于6；故所有符合的整数为$-2,-1,0,1,2,3,4$。",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    }
+  ],
+  "knowledge_points_added": [],
+  "_exam_identity": "g7_math_upper_95c3ce4cd768375d",
+  "_skipped_for_future": [
+    {
+      "mother": 20,
+      "qnum": "20(1)",
+      "atomic_tasks": [
+        "20(1)"
+      ],
+      "reason": "official_answer_unit_conflict",
+      "raw_excerpt": "20. 出租车司机小李某天上午营运时是在东西走向的大街上进行的，如果规定：向东为正，向西为负，他这天上午所接六位乘客的行车里程（单位：km）如下：﹣2，+5，﹣1，+1，﹣6，﹣2，问：\n（1）将最后一位乘客送到目的地时，小李在什么位置？",
+      "source_evidence": "原卷单位km，官方答案/详解写向西5米；正确位置为出发地以西5km。未擅改官方答案，待独审裁定。"
+    }
+  ],
+  "_duplicate_atomic_tasks": [],
+  "_quality_meta": {
+    "mother_questions_total": 23,
+    "author": "/root/scan_20261204/xinzi_author",
+    "status": "author_checks_in_progress",
+    "answer_dual": [
+      {
+        "qnum": "20(3)",
+        "reference_answer": "57",
+        "strict_answer": "58.5",
+        "reason": "Reference calculation omits explicit per-passenger ceiling rule; no_doctoring allowed missing-explicit-quantity fallback; original conditions preserved",
+        "source_original_paragraph": 53,
+        "source_answer_paragraphs": [
+          247,
+          254,
+          260
+        ]
+      }
+    ]
+  },
+  "_source_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+  "_source_docx_sha1": "98b2c2d906d64af7",
+  "_source_docx_sha1_full": "98b2c2d906d64af7dab280a28d55b3ebf7660188",
+  "_original_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（原卷版）.docx",
+  "_original_docx_sha1": "98b2c2d906d64af7",
+  "_original_docx_sha1_full": "98b2c2d906d64af7dab280a28d55b3ebf7660188",
+  "_answer_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题/精品解析：广东省深圳市龙岗区新梓学校2020~2021学年七年级上学期10月月考数学试题（解析版）.docx",
+  "_answer_docx_sha1": "0e5242bea3aa8c66",
+  "_answer_docx_sha1_full": "0e5242bea3aa8c6628e350b3321beebf9de7fd2f",
+  "_random_sample_verified": [
+    {
+      "qid": 23,
+      "result": "match"
+    },
+    {
+      "qid": 10,
+      "result": "match"
+    },
+    {
+      "qid": 12,
+      "result": "match"
+    }
+  ],
+  "_round_routing_status": "g7_stage0_provisional_user_authorized"
+}
