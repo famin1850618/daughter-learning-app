@@ -1,6 +1,6 @@
 {
-  "version": 348,
-  "updated_at": "2026-12-03",
+  "version": 349,
+  "updated_at": "2026-12-04",
   "batches": [
     {
       "source": "batch_2026_05_07_g6_english_pet_r1",
@@ -2385,9 +2385,22 @@
       "grade": 7,
       "count": 30,
       "batch_hash": "640364559d509293732bf59d77824a6f6410dbc4"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_yk_nanshifu_lower_2021_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_yk_nanshifu_lower_2021_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 16,
+      "batch_hash": "bbf4d22effdfd2aa6e4e660d530fc4c8112f5c94"
     }
   ],
   "_changelog": [
+    {
+      "version": 349,
+      "date": "2026-12-04",
+      "note": "v349 (2026-12-04): 新增nanshifu_lower_20261204真实DOCX 16行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 348,
       "date": "2026-12-03",
@@ -3625,6 +3638,7 @@
     }
   ],
   "changelog": [
+    "v349 (2026-12-04): 新增nanshifu_lower_20261204真实DOCX 16行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v348 (2026-12-03): 新增shendafu_lower_20261203真实DOCX 30行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v347 (2026-12-03): 新增guangming_lower_20261203真实DOCX 27行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v346 (2026-12-03): 新增zhongying_upper_20261203真实DOCX 33行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
