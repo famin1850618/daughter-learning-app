@@ -1,0 +1,1195 @@
+{
+  "source": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001",
+  "subject": "math",
+  "grade": 7,
+  "textbook": "北师大",
+  "semester": "上",
+  "questions": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "$-\\frac13$的倒数是（　　）",
+      "answer": "A",
+      "explanation": "$-\\frac13\\times(-3)=1$，故倒数为$-3$。",
+      "round": 1,
+      "_source_question_number": "1",
+      "_source_mother_numbers": [
+        1
+      ],
+      "_source_paragraphs": [
+        2,
+        3
+      ],
+      "_raw_excerpt": "1. 的倒数是（　　）\nA. \tB. \tC. \tD. 3",
+      "_native_positioned_excerpt": "1. [IMG:image2.wmf]的倒数是（　　）\n\t\t\tA. [IMG:image3.wmf]\tB. [IMG:image2.wmf]\tC. [IMG:image4.wmf]\tD. 3",
+      "_source_answer_excerpt": "1[IMG:image2.wmf] [IMG:image3.wmf]的倒数是（　　）\n\t\t\tA. [IMG:image4.wmf]\tB. [IMG:image3.wmf]\tC. [IMG:image5.wmf]\tD. 3\n【答案】A\n【解析】\n【分析】根据倒数的定义，即乘积为1的两个数互为倒数，进行计算即可．\n【详解】解：∵[IMG:image6.wmf]，\n∴[IMG:image3.wmf]的倒数是[IMG:image4.wmf]．\n故选：A．\n【点睛】本题考查倒数，理解倒数的定义，即乘积为1的两个数互为倒数，是正确解答的前提．",
+      "options": [
+        "A. $-3$",
+        "B. $-\\frac13$",
+        "C. $\\frac13$",
+        "D. 3"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R1，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "一天早晨的气温是$-7^\\circ C$，中午上升了$11^\\circ C$，晚上又下降了$9^\\circ C$，晚上的气温是（    ）",
+      "answer": "A",
+      "explanation": "$-7+11-9=-5$，晚上的气温为$-5^\\circ C$。",
+      "round": 2,
+      "_source_question_number": "2",
+      "_source_mother_numbers": [
+        2
+      ],
+      "_source_paragraphs": [
+        4,
+        5
+      ],
+      "_raw_excerpt": "2. 一天早晨的气温是，中午上升了，晚上又下降了，晚上的气温是（    ）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "2. 一天早晨的气温是[IMG:image5.wmf]，中午上升了[IMG:image6.wmf]，晚上又下降了[IMG:image7.wmf]，晚上的气温是（    ）\n\t\t\tA. [IMG:image8.wmf]\tB. [IMG:image9.wmf]\tC. [IMG:image5.wmf]\tD. [IMG:image10.wmf]",
+      "_source_answer_excerpt": "2. 一天早晨的气温是[IMG:image7.wmf]，中午上升了[IMG:image8.wmf]，晚上又下降了[IMG:image9.wmf]，晚上的气温是（    ）\n\t\t\tA. [IMG:image10.wmf]\tB. [IMG:image11.wmf]\tC. [IMG:image7.wmf]\tD. [IMG:image12.wmf]\n【答案】A\n【解析】\n【分析】根据题意列出算式，再进行有理数的加减混合运算即可．\n【详解】依题意，得[IMG:image13.wmf]．\n故选A\n【点睛】本题考查了有理数的加减混合运算的应用，根据题意列出算式是解题的关键．",
+      "options": [
+        "A. $-5^\\circ C$",
+        "B. $-6^\\circ C$",
+        "C. $-7^\\circ C$",
+        "D. $-8^\\circ C$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r4_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 3,
+      "local_id": 3,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/科学记数法",
+      "content": "共享单车为市民短距离出行带来了极大便利．据2017年「深圳互联网自行车发展评估报告」披露，深圳市日均使用共享单车2590000人次，其中2590000用科学记数法表示为（　　）",
+      "answer": "C",
+      "explanation": "$2590000=2.59\\times10^6$，故C。",
+      "round": 1,
+      "_source_question_number": "3",
+      "_source_mother_numbers": [
+        3
+      ],
+      "_source_paragraphs": [
+        6,
+        7
+      ],
+      "_raw_excerpt": "3. 共享单车为市民短距离出行带来了极大便利．据2017年“深圳互联网自行车发展评估报告”披露，深圳市日均使用共享单车2590000人次，其中2590000用科学记数法表示为（　　）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "3. 共享单车为市民短距离出行带来了极大便利．据2017年“深圳互联网自行车发展评估报告”披露，深圳市日均使用共享单车2590000人次，其中2590000用科学记数法表示为（　　）\n\t\t\tA. [IMG:image11.wmf]\tB. [IMG:image12.wmf]\tC. [IMG:image13.wmf]\tD. [IMG:image14.wmf]",
+      "_source_answer_excerpt": "3. 共享单车为市民短距离出行带来了极大便利．据2017年“深圳互联网自行车发展评估报告”披露，深圳市日均使用共享单车2590000人次，其中2590000用科学记数法表示为（　　）\n\t\t\tA. [IMG:image14.wmf]\tB. [IMG:image15.wmf]\tC. [IMG:image16.wmf]\tD. [IMG:image17.wmf]\n【答案】C\n【解析】\n【分析】根据科学记数法的定义解答，科学记数法的表示形式为[IMG:image18.wmf]的形式，其中[IMG:image19.wmf]为整数，确定n的值时，要看把原数变成a时，小数点移动了多少位，n的绝对值与小数点移动的位数相同．当原数绝对值[IMG:image20.wmf]时，n是正数；当原数的绝对值[IMG:image21.wmf]时，n是负数．\n【详解】解：[IMG:image22.wmf]，\n故选：C．\n【点睛】本题考查了科学记数法，熟悉科学记数法概念是解题的关键．",
+      "options": [
+        "A. $259\\times10^4$",
+        "B. $25.9\\times10^5$",
+        "C. $2.59\\times10^6$",
+        "D. $2.59\\times10^7$"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R1，最近候选g7_math_r1_candidate_02未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 4,
+      "local_id": 4,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "把$(-9)+(-3)-(-5)-(+7)$写成省略括号的代数和形式是(    )",
+      "answer": "B",
+      "explanation": "去括号得$-9-3+5-7$，故B。",
+      "round": 2,
+      "_source_question_number": "4",
+      "_source_mother_numbers": [
+        4
+      ],
+      "_source_paragraphs": [
+        8,
+        9
+      ],
+      "_raw_excerpt": "4. 把写成省略括号的代数和形式是(    )\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "4. 把[IMG:image15.wmf]写成省略括号的代数和形式是(    )\n\t\t\tA. [IMG:image16.wmf]\tB. [IMG:image17.wmf]\tC. [IMG:image18.wmf]\tD. [IMG:image19.wmf]",
+      "_source_answer_excerpt": "4. 把[IMG:image23.wmf]写成省略括号的代数和形式是(    )\n\t\t\tA. [IMG:image24.wmf]\tB. [IMG:image25.wmf]\tC. [IMG:image26.wmf]\tD. [IMG:image27.wmf]\n【答案】B\n【解析】\n【分析】直接利用去括号法则化简，进而得出答案．\n【详解】把（−9）＋（−3）−（−5）−（＋7）写成省略括号的代数和形式是−9−3＋5−7．\n故选B．\n【点睛】此题主要考查了去括号法则，正确去括号是解题关键．",
+      "options": [
+        "A. $-9+3-5-7$",
+        "B. $-9-3+5-7$",
+        "C. $-9+3+5+7$",
+        "D. $-9+3+5-7$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r4_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 5,
+      "local_id": 5,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "下列各数：$-1$，$+(-2)$ ，0，$-\\frac12$，$-(-0.1)$ 中，负有理数有（    ）",
+      "answer": "C",
+      "explanation": "$-1,+(-2),-\\frac12$为负数，$-(-0.1)=0.1$为正数，0不为负数，共3个。",
+      "round": 2,
+      "_source_question_number": "5",
+      "_source_mother_numbers": [
+        5
+      ],
+      "_source_paragraphs": [
+        10,
+        11
+      ],
+      "_raw_excerpt": "5. 下列各数：， ，0，， 中，负有理数有（    ）\nA. 1个\tB. 2个\tC. 3个\tD. 4个",
+      "_native_positioned_excerpt": "5. 下列各数：[IMG:image20.wmf]，[IMG:image21.wmf] ，0，[IMG:image22.wmf]，[IMG:image23.wmf] 中，负有理数有（    ）\n\t\t\tA. 1个\tB. 2个\tC. 3个\tD. 4个",
+      "_source_answer_excerpt": "5. 下列各数：[IMG:image28.wmf]，[IMG:image29.wmf] ，0，[IMG:image30.wmf]，[IMG:image31.wmf] 中，负有理数有（    ）\n\t\t\tA. 1个\tB. 2个\tC. 3个\tD. 4个\n【答案】C\n【解析】\n【分析】根据负有理数的定义进行判断即可．\n【详解】解：[IMG:image28.wmf]是负有理数，[IMG:image32.wmf]是负有理数，0不是负有理数，[IMG:image30.wmf]是负有理数，[IMG:image33.wmf]不是负有理数；\n故[IMG:image28.wmf]，[IMG:image29.wmf] ，[IMG:image30.wmf]是负有理数，共3个，\n故选C．\n【点睛】本题考查有理数的分类．注意0既不是正有理数也不是负有理数．",
+      "options": [
+        "A. 1个",
+        "B. 2个",
+        "C. 3个",
+        "D. 4个"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 6,
+      "local_id": 6,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "下列各组计算正确的是（    ）",
+      "answer": "D",
+      "explanation": "A为$-4$，B为$-\\frac32$，C为4，D $(-3)^2=9$正确。",
+      "round": 2,
+      "_source_question_number": "6",
+      "_source_mother_numbers": [
+        6
+      ],
+      "_source_paragraphs": [
+        12,
+        13,
+        14
+      ],
+      "_raw_excerpt": "6. 下列各组计算正确的是（    ）\nA. \tB. \nC. \tD. ",
+      "_native_positioned_excerpt": "6. 下列各组计算正确的是（    ）\n\tA. [IMG:image24.wmf]\tB. [IMG:image25.wmf]\n\tC. [IMG:image26.wmf]\tD. [IMG:image27.wmf]",
+      "_source_answer_excerpt": "6. 下列各组计算正确的是（    ）\n\tA. [IMG:image34.wmf]\tB. [IMG:image35.wmf]\n\tC[IMG:image2.wmf] [IMG:image36.wmf]\tD. [IMG:image37.wmf]\n【答案】D\n【解析】\n【分析】根据有理数减法、除法和乘方运算法则进行计算，逐项判断即可．\n【详解】解：A．[IMG:image38.wmf]，故A错误；\nB．[IMG:image39.wmf]，故B错误；\nC．[IMG:image40.wmf]，故C错误；\nD．[IMG:image37.wmf]，故D正确．\n故选：D．\n【点睛】本题主要考查了有理数的运算，解题的关键是熟练掌握有理数减法、除法和乘方运算法则，准确计算．",
+      "options": [
+        "A. $-3-1=-2$",
+        "B. $(-\\frac34)-(+\\frac34)=0$",
+        "C. $-8\\div(-2)=-4$",
+        "D. $(-3)^2=9$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 7,
+      "local_id": 7,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "如图所示，根据有理数$a$，$b$，在数轴上的位置，则有（　　）",
+      "answer": "C",
+      "explanation": "原图有$-1<a<0<1<b$，所以$-b<-1<a$，C正确；其余错误。",
+      "round": 2,
+      "_source_question_number": "9",
+      "_source_mother_numbers": [
+        9
+      ],
+      "_source_paragraphs": [
+        20,
+        21,
+        22
+      ],
+      "_raw_excerpt": "9. 如图所示，根据有理数a，b，在数轴上的位置，则有（　　）\n  \nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "9. 如图所示，根据有理数a，b，在数轴上的位置，则有（　　）\n[IMG:image35.png]  \n\t\t\tA. [IMG:image36.wmf]\tB. [IMG:image37.wmf]\tC. [IMG:image38.wmf]\tD. [IMG:image39.wmf]",
+      "_source_answer_excerpt": "9. 如图所示，根据有理数a，b，在数轴上的位置，则有（　　）\n[IMG:image54.png]  \n\t\t\tA. [IMG:image55.wmf]\tB. [IMG:image56.wmf]\tC. [IMG:image57.wmf]\tD. [IMG:image58.wmf]\n【答案】C\n【解析】\n【分析】根据数轴可得[IMG:image59.wmf]，据此再计算即可．\n【详解】根据数轴可得：[IMG:image59.wmf]，\n∴[IMG:image60.wmf]，[IMG:image61.wmf]，\n∴[IMG:image57.wmf]， [IMG:image62.wmf]，\n故选：C．\n【点睛】本题主要考查了数轴的知识，掌握数轴上右边的数大于左边数，离原点越远的数的绝对值越大，根据数轴得出[IMG:image59.wmf]，是解答本题的关键．",
+      "options": [
+        "A. $a<-1$",
+        "B. $a-b>0$",
+        "C. $-b<a$",
+        "D. $ab>0$"
+      ],
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷与答案全页视觉及段落原图绑定核对：有理数数轴",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（原卷版）.docx",
+        "name": "image35.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 8,
+      "local_id": 8,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "规定「※」是一种数学运算符号，$a$※$b=-2a+b$，那么$3$※$(-5)=$（　　）",
+      "answer": "B",
+      "explanation": "按定义$-2\\times3+(-5)=-11$，故B。",
+      "round": 2,
+      "_source_question_number": "10",
+      "_source_mother_numbers": [
+        10
+      ],
+      "_source_paragraphs": [
+        23,
+        24
+      ],
+      "_raw_excerpt": "10. 规定“※”是一种数学运算符号，，那么（　　）\nA. \tB. \tC. 0\tD. 10",
+      "_native_positioned_excerpt": "10. 规定“※”是一种数学运算符号，[IMG:image40.wmf]，那么[IMG:image41.wmf]（　　）\n\t\t\tA. [IMG:image42.wmf]\tB. [IMG:image43.wmf]\tC. 0\tD. 10",
+      "_source_answer_excerpt": "10. 规定“※”是一种数学运算符号，[IMG:image63.wmf]，那么[IMG:image64.wmf]（　　）\n\t\t\tA. [IMG:image65.wmf]\tB. [IMG:image66.wmf]\tC. 0\tD. 10\n【答案】B\n【解析】\n【分析】根据新定义的运算法则计算即可．\n【详解】∵[IMG:image63.wmf]，\n∴[IMG:image67.wmf]，\n故选：B．\n【点睛】本题考查了有理数的混合运算，根据题目给出的定义列出算式，是解题的关键．\n二、填空题（每小题3分，共15分）",
+      "options": [
+        "A. $-10$",
+        "B. $-11$",
+        "C. 0",
+        "D. 10"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 9,
+      "local_id": 9,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "如果向北走$6\\mathrm{km}$记作$+6\\mathrm{km}$，那么向南走$8\\mathrm{km}$记作____$\\mathrm{km}$．",
+      "answer": "-8",
+      "explanation": "向北为正，向南为负，向南8千米记为$-8$千米。",
+      "round": 1,
+      "_source_question_number": "11",
+      "_source_mother_numbers": [
+        11
+      ],
+      "_source_paragraphs": [
+        26
+      ],
+      "_raw_excerpt": "11. 如果向北走记作，那么向南走记作___________．",
+      "_native_positioned_excerpt": "11. 如果向北走[IMG:image44.wmf]记作[IMG:image45.wmf]，那么向南走[IMG:image46.wmf]记作___________[IMG:image47.wmf]．",
+      "_source_answer_excerpt": "11. 如果向北走[IMG:image68.wmf]记作[IMG:image69.wmf]，那么向南走[IMG:image70.wmf]记作___________[IMG:image71.wmf]．\n【答案】[IMG:image72.wmf]\n【解析】\n【分析】向北记为“[IMG:image73.wmf]”，则向南记为“[IMG:image74.wmf]”，据此作答即可．\n【详解】根据题意向北走[IMG:image68.wmf]记作[IMG:image69.wmf]，可知向北记为“[IMG:image73.wmf]”，则向南记为“[IMG:image74.wmf]”，\n向南走[IMG:image70.wmf]记作[IMG:image75.wmf]，\n故答案为：[IMG:image72.wmf]．\n【点睛】本题考查了正负数的应用，明确题意，是解答本题的关键．",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R1，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 10,
+      "local_id": 10,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "比较大小：$-\\frac34$____$-\\frac45$．",
+      "answer": ">",
+      "explanation": "$\\frac34=\\frac{15}{20}<\\frac{16}{20}=\\frac45$，负数绝对值大的反而小，故$-\\frac34>-\\frac45$。",
+      "round": 2,
+      "_source_question_number": "12",
+      "_source_mother_numbers": [
+        12
+      ],
+      "_source_paragraphs": [
+        27
+      ],
+      "_raw_excerpt": "12. 比较大小：______．",
+      "_native_positioned_excerpt": "12. 比较大小：[IMG:image48.wmf]______[IMG:image49.wmf]．",
+      "_source_answer_excerpt": "12. 比较大小：[IMG:image76.wmf]______[IMG:image77.wmf]．\n【答案】[IMG:image78.wmf]\n【解析】\n【分析】比较两个负数的大小，绝对值大的反而小．\n【详解】∵[IMG:image79.wmf]，[IMG:image80.wmf]，[IMG:image81.wmf]，∴[IMG:image82.wmf]．\n故答案为：[IMG:image78.wmf]\n【点睛】此题主要考查了有理数大小比较的方法，要熟练掌握，解答此题的关键是要明确：①正数都大于0；②负数都小于0；③正数大于一切负数；④两个负数，绝对值大的其值反而小．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_04未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 11,
+      "local_id": 11,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "绝对值小于3的所有负整数的和是____．",
+      "answer": "-3",
+      "explanation": "满足的负整数为$-2,-1$，和为$-3$。",
+      "round": 2,
+      "_source_question_number": "13",
+      "_source_mother_numbers": [
+        13
+      ],
+      "_source_paragraphs": [
+        28
+      ],
+      "_raw_excerpt": "13. 绝对值小于3的所有负整数的和是__________．",
+      "_native_positioned_excerpt": "13. 绝对值小于3的所有负整数的和是__________．",
+      "_source_answer_excerpt": "13. 绝对值小于3的所有负整数的和是__________．\n【答案】-3\n【解析】\n【分析】找出所有绝对值小于3的负整数，把这些数相加即可．\n【详解】绝对值小于3的所有负整数分别有-2、-1，则-2+（-1）=-3;\n故答案为：-3\n【点睛】本题考查了绝对值、有理数的加法，掌握它们是解答本题的关键．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_04未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 12,
+      "local_id": 12,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "若$|x-3|+(y+1)^2=0$，则$x-2y=$____",
+      "answer": "5",
+      "explanation": "非负数和为0，所以$x=3,y=-1$，$x-2y=3+2=5$。",
+      "round": 2,
+      "_source_question_number": "14",
+      "_source_mother_numbers": [
+        14
+      ],
+      "_source_paragraphs": [
+        29
+      ],
+      "_raw_excerpt": "14 若，则___________",
+      "_native_positioned_excerpt": "14[IMG:image50.wmf] 若[IMG:image51.wmf]，则[IMG:image52.wmf]___________",
+      "_source_answer_excerpt": "14. 若[IMG:image83.wmf]，则[IMG:image84.wmf]___________\n【答案】[IMG:image85.wmf]\n【解析】\n【分析】根据绝对值非负，[IMG:image86.wmf]，可得[IMG:image87.wmf]，[IMG:image88.wmf]，问题随之得解．\n【详解】∵[IMG:image83.wmf]，\n又∵[IMG:image89.wmf]，[IMG:image86.wmf]，\n∴[IMG:image90.wmf]，[IMG:image91.wmf]，\n∴[IMG:image87.wmf]，[IMG:image88.wmf]，\n∴[IMG:image92.wmf]，[IMG:image93.wmf]，\n∴[IMG:image94.wmf]，\n故答案为：[IMG:image85.wmf]．\n【点睛】本题考查了绝对值非负，平方的值非负的知识，得出[IMG:image90.wmf]，[IMG:image91.wmf]，是解答本题的关键．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_04未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 13,
+      "local_id": 13,
+      "type": "subjective",
+      "chapter": "整式及其加减",
+      "knowledge_point": "整式/用字母表示数",
+      "content": "如图所示是一组有规律的图案，第l个图案由4个基础图形组成，第2个图案由7个基础图形组成，……，第n（n是正整数）个图案中的基础图形个数为____ （用含n的式子表示）．",
+      "answer": "$3n+1$",
+      "explanation": "家长审核要点：保留n的代数式。每加一个图案增加3个基础图形，第n个为$4+3(n-1)=3n+1$。",
+      "round": 3,
+      "_source_question_number": "15",
+      "_source_mother_numbers": [
+        15
+      ],
+      "_source_paragraphs": [
+        30,
+        31
+      ],
+      "_raw_excerpt": "15. 如图所示是一组有规律的图案，第l个图案由4个基础图形组成，第2个图案由7个基础图形组成，……，第n（n是正整数）个图案中的基础图形个数为_______ （用含n的式子表示）．\n",
+      "_native_positioned_excerpt": "15. 如图所示是一组有规律的图案，第l个图案由4个基础图形组成，第2个图案由7个基础图形组成，……，第n（n是正整数）个图案中的基础图形个数为_______ （用含n的式子表示）．\n[IMG:image53.png]",
+      "_source_answer_excerpt": "15. 如图所示是一组有规律的图案，第l个图案由4个基础图形组成，第2个图案由7个基础图形组成，……，第n（n是正整数）个图案中的基础图形个数为_______ （用含n的式子表示）．\n[IMG:image95.png]\n【答案】3n+1\n【解析】\n【详解】解：观察可知，第1个图案由4个基础图形组成，4=3+1，\n第2个图案由7个基础图形组成，7=3×2+1，\n第3个图案由10个基础图形组成，10=3×3+1，\n…，\n第n个图案中基础图形有：3n+1，\n故答案为：3n+1．\n三、填空题（共15分，第16题6分，第17题11分，第18题8分，第19题8分，第20题6分，第21题6分，第22题10分）",
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXsAAABWCAYAAAAuezZXAAAWkElEQVR42u2dWciv0xfHXxdukHk+phyZyTxnOOHIECFD5iFDXAghx5gQQmalKJJEuVDUkShKUSQJIcqFCxcuXLhQ/+ff56n1a5119n7GvZ/3+f2e9a1fr/P6ve/qffbe37XWd629fktFif8V634Nfe9/DV4Oh8PhGCOW/BE4HA6Hk73D4XA4nOzT4Y8//ihOO+204s8///RVcTgcjkUl+/PPP7/Yf//9i2uvvdZXxeFwOBaR7N95552S6P/9999i7733Lr755htfGYfD4Vgksv/777+L3Xbbrfjiiy/Kf7///vvFiSee6CszEJDPTj755OK3334bdM2HtulwONkvM5BtbrnllnW+BxEQ7TvyA/nsoIMOGtTB3n777WUm5049nwMfuv7lQYOTfSU++eSTMqr/559/ys2yatWq4ueffy6+++67Us5B1nHkg5bPjjrqqOK1117LbpP1lTUfyuYUHfjQ9S8PGpzso4Bg9thjj+LDDz8s/3366acXe+65Z3HhhReW/77hhhuKRx991FcoY1Sk5TMc7NZbb509GjzzzDOLN954Y1CbU3XgQ9W/PGhwsq/1yldeeWX536+++mpx8MEHl8Sz7bbbll//+uuvcjGdCPIgJJ/df//9ZYSWCx999FF5MIe0OWUHPkT9y4MGJ/tKEG1sv/32JaEj30DwH3zwQfHjjz8WDzzwQHHMMceU73viiSe8FTMDtHzGAdlrr73KSEmiwffeey+5zf/++6+M/iAFbB5//PGl1prTpjvw/PUvDxqc7CsPPdreW2+9NZNv7rjjjpLoeX3//felvMMG5b3eipkWVj67+uqri2222WYmn0HGO+20UxmxpcRLL71UXHrppTObu+++e0n4OW26A89b/xpD0DCETSf7jiBaJwXT8g0EL2TP6+WXXy5WrlxZLqy3YqaFls8ggi233LJYu3btTD4DN998c1kzSZnqQ+ZkcWITW0Rnzz77bBab7sC3yVr/GkvQMIRNJ/sOwAOjrXHorXxjXxDBU089NUgqOhVo+QyceuqpxW233baefEakxqEhckvlYEizrc2PP/643APIOaltugNfm7X+NZagIbdNJ/uOIEJ/7rnngvKNfZGObbbZZuUCeytmevkM3ZOD8+23364nnwEyqhTPXLom+D3WJq977713JueksukO/Las9a+xBQ05bTrZd8Arr7wyK6rE5Bv7Ou+888oFzpWKTglaPoP4DzzwwOLxxx+PymfgoosuKu66665edqVrImZTsjiRc1LYdAf+bbb61xiDhlw2new7gofPIgH66SH8KqLn9e677xYbb7zxbLFZUEc/+Uyc7QEHHFArnxG5EcF1JQjdNVFlU8s5fW26A388a/1rrEFDDptO9h3x9NNPzzYaURwkUEf2F1xwQanB2RTO0V0+I9rZbrvtitdff71WPgNcVjnssMNmh6hNBChdE3U2rZzT1aY78AOy1r/GHjSktOlk3zP90zfdONgc8NjhJwrZaqutykXTKZyju3wG7rvvvuKUU05pLJ8B5qwQ0bWB7ppoYtPKOV1sugN/PWv9a+xBQyqbTvYJoG+6kbKTupPChxbuhBNOKB555JF1UjhHP/kM0N9eFWGLfMahEXz22Wels20DDuhXX33V2CYv3sN7u9p0B56v/jUvQUMKm072iaBvusXkHFK1XXfddVaMsbflHN3kM4DWiSOtOjBnnXXWOpIZ69VWQtPdH01sUmRDi33xxRc723QH3syBd6l/jSFoINNvYlPqfB40LDPZ25tuVs7h0O+3336zYoykcI408pkUuJ588sngYSGCo4Auab4MueqSfkv3R51NXlddddXsckxXm+7AmznwLvWvMQQNa9asKbP8pnU+DxoykT0Hk5SLQ8oCVR1UfdPNyjmkl4ceeuh6KVxVegmpoCU6OdTLZ/L8d9hhh+LLL79c56DQyrbzzjvPepTtkKu20N0fMZu8XnjhhbKTgh7pvjbdgVc78K71rzEEDewNNPu33367ts7nQUMmsie946FCzKRc3KwjTeThx6BvuomcA9lA/JCNvi0XApsWIuHnsC///cMPP/iq1shn4KabbiouvvjidQ7L9ddfX1xxxRWz94SGXLWF7v4I2ZS2S+maSGHTHXjcgfepf40haEDmo+haV+fzoCEx2UO4bB5I1j5USP+4444rDzubxMLedEPO2WeffYqzzz67MtXES5M5sOmkM0BA1MH3+bkpeXP+VtLsqgzHymcchh133HEWJXGgiJokKtJDrvpkVLr7w9q0On2dTc/k+jnwFPWv5Q4aWHMyhmeeeSZa5/OgISHZc2ghYw6mRAk8ZKrlpFH33HPPrP2Jm3ZE+UTxQiTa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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷与答案全页视觉及段落原图绑定核对：基础图形规律",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（原卷版）.docx",
+        "name": "image53.png"
+      },
+      "_parent_review_criteria": "家长审核要点：保留n的代数式。每加一个图案增加3个基础图形，第n个为$4+3(n-1)=3n+1$。",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R3，最近候选g7_math_r1_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 14,
+      "local_id": 14,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n$-(-2)=$____；    $|-2|=$____；    $-|-1-2|=$____；\n$(-2)^2=$____；    $-2^2=$____；    $-\\frac{2^3}{4}=$____．",
+      "answer": "2,2,-3,4,-4,-2",
+      "explanation": "依次为$-(-2)=2,|-2|=2,-|-1-2|=-3,(-2)^2=4,-2^2=-4,-\\frac{2^3}{4}=-2$。",
+      "round": 2,
+      "_source_question_number": "16",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35
+      ],
+      "_raw_excerpt": "16 计算：\n___________；    ___________；    ___________；\n___________；    ___________；    ___________．",
+      "_native_positioned_excerpt": "16[IMG:image50.wmf] 计算：\n[IMG:image54.wmf]___________；    [IMG:image55.wmf]___________；    [IMG:image56.wmf]___________；\n[IMG:image57.wmf]___________；    [IMG:image58.wmf]___________；    [IMG:image59.wmf]___________．",
+      "_source_answer_excerpt": "16. 计算：\n[IMG:image96.wmf]___________；    [IMG:image97.wmf]___________；    [IMG:image98.wmf]___________；\n[IMG:image99.wmf]___________；    [IMG:image100.wmf]___________；    [IMG:image101.wmf]___________．\n【答案】[IMG:image45.wmf]，[IMG:image45.wmf]，[IMG:image4.wmf]，[IMG:image102.wmf]，[IMG:image103.wmf]，[IMG:image41.wmf]\n【解析】\n【分析】根据有理数的乘方、加法运算法则以及绝对值等知识计算、化简即可．\n【详解】[IMG:image104.wmf]；    [IMG:image105.wmf]；    [IMG:image106.wmf]；\n[IMG:image107.wmf]；    [IMG:image108.wmf]；    [IMG:image109.wmf]，\n故答案为： [IMG:image45.wmf]，[IMG:image45.wmf]，[IMG:image4.wmf]，[IMG:image102.wmf]，[IMG:image103.wmf]，[IMG:image41.wmf]．\n【点睛】本题考查了有理数的乘方、加法运算法则以及绝对值等知识，掌握相应的运算法则以及绝对值，是解答本题的关键．",
+      "answer_blanks": [
+        "2",
+        "2",
+        "-3",
+        "4",
+        "-4",
+        "-2"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_04未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 15,
+      "local_id": 15,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n1. $12+(-4)-(-8)$",
+      "answer": "16",
+      "explanation": "$12-4+8=16$。",
+      "round": 2,
+      "_source_question_number": "17(1)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）\n（2）\n（3）\n（4）\n（5）",
+      "_native_positioned_excerpt": "17. 计算：\n（1）[IMG:image60.wmf]\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]\n（4）[IMG:image63.wmf]\n（5）[IMG:image64.wmf]",
+      "_source_answer_excerpt": "17. 计算：\n（1）[IMG:image110.wmf]\n（2）[IMG:image111.wmf]\n（3）[IMG:image112.wmf]\n（4）[IMG:image113.wmf]\n（5）[IMG:image114.wmf]\n【答案】（1）[IMG:image115.wmf]    \n（2）[IMG:image116.wmf]    \n（3）[IMG:image117.wmf]    \n（4）[IMG:image118.wmf]    \n（5）[IMG:image28.wmf]\n【解析】\n【分析】（1）根据有理数的加减混合运算法则计算即可；\n（2）根据有理数的加减混合运算法则计算即可；\n（3）根据有理数的四则混合运算法则计算即可；\n（4）根据有理数的混合运算法则计算即可；\n（5）根据有理数的混合运算法则计算即可；\n【小问1详解】\n[IMG:image110.wmf]\n[IMG:image119.wmf]\n[IMG:image120.wmf]；\n【小问2详解】\n[IMG:image111.wmf]\n[IMG:image121.wmf]\n[IMG:image122.wmf]\n[IMG:image123.wmf]；\n【小问3详解】\n[IMG:image112.wmf]\n[IMG:image124.wmf]\n[IMG:image125.wmf]；\n【小问4详解】\n[IMG:image113.wmf]\n[IMG:image126.wmf]\n[IMG:image127.wmf]\n[IMG:image128.wmf]；\n【小问5详解】\n[IMG:image114.wmf]\n[IMG:image129.wmf]\n[IMG:image130.wmf]\n[IMG:image131.wmf]\n[IMG:image132.wmf]\n[IMG:image133.wmf]．\n【点睛】本题考查了有理数的混合运算，掌握相应的运算法则，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q17",
+      "group_order": 1,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 16,
+      "local_id": 16,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n2. $-\\frac13-(+13)+(-\\frac23)-(-17)$",
+      "answer": "3",
+      "explanation": "$-\\frac13-\\frac23-13+17=-1+4=3$。",
+      "round": 2,
+      "_source_question_number": "17(2)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）\n（2）\n（3）\n（4）\n（5）",
+      "_native_positioned_excerpt": "17. 计算：\n（1）[IMG:image60.wmf]\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]\n（4）[IMG:image63.wmf]\n（5）[IMG:image64.wmf]",
+      "_source_answer_excerpt": "17. 计算：\n（1）[IMG:image110.wmf]\n（2）[IMG:image111.wmf]\n（3）[IMG:image112.wmf]\n（4）[IMG:image113.wmf]\n（5）[IMG:image114.wmf]\n【答案】（1）[IMG:image115.wmf]    \n（2）[IMG:image116.wmf]    \n（3）[IMG:image117.wmf]    \n（4）[IMG:image118.wmf]    \n（5）[IMG:image28.wmf]\n【解析】\n【分析】（1）根据有理数的加减混合运算法则计算即可；\n（2）根据有理数的加减混合运算法则计算即可；\n（3）根据有理数的四则混合运算法则计算即可；\n（4）根据有理数的混合运算法则计算即可；\n（5）根据有理数的混合运算法则计算即可；\n【小问1详解】\n[IMG:image110.wmf]\n[IMG:image119.wmf]\n[IMG:image120.wmf]；\n【小问2详解】\n[IMG:image111.wmf]\n[IMG:image121.wmf]\n[IMG:image122.wmf]\n[IMG:image123.wmf]；\n【小问3详解】\n[IMG:image112.wmf]\n[IMG:image124.wmf]\n[IMG:image125.wmf]；\n【小问4详解】\n[IMG:image113.wmf]\n[IMG:image126.wmf]\n[IMG:image127.wmf]\n[IMG:image128.wmf]；\n【小问5详解】\n[IMG:image114.wmf]\n[IMG:image129.wmf]\n[IMG:image130.wmf]\n[IMG:image131.wmf]\n[IMG:image132.wmf]\n[IMG:image133.wmf]．\n【点睛】本题考查了有理数的混合运算，掌握相应的运算法则，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q17",
+      "group_order": 2,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 17,
+      "local_id": 17,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n3. $-5\\times2+3\\div\\frac13-(-1)$",
+      "answer": "0",
+      "explanation": "$-10+9+1=0$。",
+      "round": 2,
+      "_source_question_number": "17(3)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）\n（2）\n（3）\n（4）\n（5）",
+      "_native_positioned_excerpt": "17. 计算：\n（1）[IMG:image60.wmf]\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]\n（4）[IMG:image63.wmf]\n（5）[IMG:image64.wmf]",
+      "_source_answer_excerpt": "17. 计算：\n（1）[IMG:image110.wmf]\n（2）[IMG:image111.wmf]\n（3）[IMG:image112.wmf]\n（4）[IMG:image113.wmf]\n（5）[IMG:image114.wmf]\n【答案】（1）[IMG:image115.wmf]    \n（2）[IMG:image116.wmf]    \n（3）[IMG:image117.wmf]    \n（4）[IMG:image118.wmf]    \n（5）[IMG:image28.wmf]\n【解析】\n【分析】（1）根据有理数的加减混合运算法则计算即可；\n（2）根据有理数的加减混合运算法则计算即可；\n（3）根据有理数的四则混合运算法则计算即可；\n（4）根据有理数的混合运算法则计算即可；\n（5）根据有理数的混合运算法则计算即可；\n【小问1详解】\n[IMG:image110.wmf]\n[IMG:image119.wmf]\n[IMG:image120.wmf]；\n【小问2详解】\n[IMG:image111.wmf]\n[IMG:image121.wmf]\n[IMG:image122.wmf]\n[IMG:image123.wmf]；\n【小问3详解】\n[IMG:image112.wmf]\n[IMG:image124.wmf]\n[IMG:image125.wmf]；\n【小问4详解】\n[IMG:image113.wmf]\n[IMG:image126.wmf]\n[IMG:image127.wmf]\n[IMG:image128.wmf]；\n【小问5详解】\n[IMG:image114.wmf]\n[IMG:image129.wmf]\n[IMG:image130.wmf]\n[IMG:image131.wmf]\n[IMG:image132.wmf]\n[IMG:image133.wmf]．\n【点睛】本题考查了有理数的混合运算，掌握相应的运算法则，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q17",
+      "group_order": 3,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 18,
+      "local_id": 18,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n4. $(1-\\frac16+\\frac34)\\times(-24)$",
+      "answer": "-38",
+      "explanation": "$-24+4-18=-38$。",
+      "round": 2,
+      "_source_question_number": "17(4)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）\n（2）\n（3）\n（4）\n（5）",
+      "_native_positioned_excerpt": "17. 计算：\n（1）[IMG:image60.wmf]\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]\n（4）[IMG:image63.wmf]\n（5）[IMG:image64.wmf]",
+      "_source_answer_excerpt": "17. 计算：\n（1）[IMG:image110.wmf]\n（2）[IMG:image111.wmf]\n（3）[IMG:image112.wmf]\n（4）[IMG:image113.wmf]\n（5）[IMG:image114.wmf]\n【答案】（1）[IMG:image115.wmf]    \n（2）[IMG:image116.wmf]    \n（3）[IMG:image117.wmf]    \n（4）[IMG:image118.wmf]    \n（5）[IMG:image28.wmf]\n【解析】\n【分析】（1）根据有理数的加减混合运算法则计算即可；\n（2）根据有理数的加减混合运算法则计算即可；\n（3）根据有理数的四则混合运算法则计算即可；\n（4）根据有理数的混合运算法则计算即可；\n（5）根据有理数的混合运算法则计算即可；\n【小问1详解】\n[IMG:image110.wmf]\n[IMG:image119.wmf]\n[IMG:image120.wmf]；\n【小问2详解】\n[IMG:image111.wmf]\n[IMG:image121.wmf]\n[IMG:image122.wmf]\n[IMG:image123.wmf]；\n【小问3详解】\n[IMG:image112.wmf]\n[IMG:image124.wmf]\n[IMG:image125.wmf]；\n【小问4详解】\n[IMG:image113.wmf]\n[IMG:image126.wmf]\n[IMG:image127.wmf]\n[IMG:image128.wmf]；\n【小问5详解】\n[IMG:image114.wmf]\n[IMG:image129.wmf]\n[IMG:image130.wmf]\n[IMG:image131.wmf]\n[IMG:image132.wmf]\n[IMG:image133.wmf]．\n【点睛】本题考查了有理数的混合运算，掌握相应的运算法则，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q17",
+      "group_order": 4,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 19,
+      "local_id": 19,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n5. $-1^{2023}-|2-3|+8\\times[1-(-\\frac12)^2]\\div6$",
+      "answer": "-1",
+      "explanation": "$-1-1+8\\times\\frac34\\div6=-2+1=-1$。",
+      "round": 2,
+      "_source_question_number": "17(5)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "_raw_excerpt": "17. 计算：\n（1）\n（2）\n（3）\n（4）\n（5）",
+      "_native_positioned_excerpt": "17. 计算：\n（1）[IMG:image60.wmf]\n（2）[IMG:image61.wmf]\n（3）[IMG:image62.wmf]\n（4）[IMG:image63.wmf]\n（5）[IMG:image64.wmf]",
+      "_source_answer_excerpt": "17. 计算：\n（1）[IMG:image110.wmf]\n（2）[IMG:image111.wmf]\n（3）[IMG:image112.wmf]\n（4）[IMG:image113.wmf]\n（5）[IMG:image114.wmf]\n【答案】（1）[IMG:image115.wmf]    \n（2）[IMG:image116.wmf]    \n（3）[IMG:image117.wmf]    \n（4）[IMG:image118.wmf]    \n（5）[IMG:image28.wmf]\n【解析】\n【分析】（1）根据有理数的加减混合运算法则计算即可；\n（2）根据有理数的加减混合运算法则计算即可；\n（3）根据有理数的四则混合运算法则计算即可；\n（4）根据有理数的混合运算法则计算即可；\n（5）根据有理数的混合运算法则计算即可；\n【小问1详解】\n[IMG:image110.wmf]\n[IMG:image119.wmf]\n[IMG:image120.wmf]；\n【小问2详解】\n[IMG:image111.wmf]\n[IMG:image121.wmf]\n[IMG:image122.wmf]\n[IMG:image123.wmf]；\n【小问3详解】\n[IMG:image112.wmf]\n[IMG:image124.wmf]\n[IMG:image125.wmf]；\n【小问4详解】\n[IMG:image113.wmf]\n[IMG:image126.wmf]\n[IMG:image127.wmf]\n[IMG:image128.wmf]；\n【小问5详解】\n[IMG:image114.wmf]\n[IMG:image129.wmf]\n[IMG:image130.wmf]\n[IMG:image131.wmf]\n[IMG:image132.wmf]\n[IMG:image133.wmf]．\n【点睛】本题考查了有理数的混合运算，掌握相应的运算法则，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q17",
+      "group_order": 5,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 20,
+      "local_id": 20,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "18. 将下列各数填入适当的括号内：$1.5$，$-2^2$，$3\\frac12$，0，$\\pi$，$(-1)^{100}$，$-|3|$，$-(-2)$，\n负数集合：{____…}",
+      "answer": "$-2^2,-|3|$",
+      "explanation": "家长审核要点：按原式填写负数集合$\\{-2^2,-|3|,\\ldots\\}$；两项分别为$-4,-3$，其余给定数非负。",
+      "round": 2,
+      "_source_question_number": "18(1)",
+      "_source_mother_numbers": [
+        18
+      ],
+      "_source_paragraphs": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "_raw_excerpt": "18. 将下列各数填入适当的括号内：，，，0，，，，，\n负数集合：{           …}\n分数集合：{           …}\n非负整数集合：{           …}\n正有理数集合：{           …}",
+      "_native_positioned_excerpt": "18. 将下列各数填入适当的括号内：[IMG:image65.wmf]，[IMG:image66.wmf]，[IMG:image67.wmf]，0，[IMG:image68.wmf]，[IMG:image69.wmf]，[IMG:image70.wmf]，[IMG:image71.wmf]，\n负数集合：{           …}\n分数集合：{           …}\n非负整数集合：{           …}\n正有理数集合：{           …}",
+      "_source_answer_excerpt": "18. 将下列各数填入适当的括号内：[IMG:image134.wmf]，[IMG:image135.wmf]，[IMG:image136.wmf]，0，[IMG:image137.wmf]，[IMG:image138.wmf]，[IMG:image139.wmf]，[IMG:image140.wmf]，\n负数集合：{           …}\n分数集合：{           …}\n非负整数集合：{           …}\n正有理数集合：{           …}\n【答案】[IMG:image135.wmf]，[IMG:image139.wmf]；[IMG:image134.wmf]，[IMG:image136.wmf]；0，[IMG:image138.wmf]，[IMG:image140.wmf]；[IMG:image134.wmf]，[IMG:image136.wmf]，[IMG:image138.wmf]，[IMG:image140.wmf]\n【解析】\n【分析】先将各数能化简的化简，小数也是分式的一种，[IMG:image137.wmf]不是有理数，据此作答即可．\n【详解】[IMG:image108.wmf]，[IMG:image136.wmf]，0，[IMG:image137.wmf]，[IMG:image141.wmf]，[IMG:image142.wmf]，[IMG:image104.wmf]，\n即[IMG:image135.wmf]，[IMG:image139.wmf]，是负数；\n[IMG:image134.wmf]，[IMG:image136.wmf]，是分数；\n0，[IMG:image138.wmf]，[IMG:image140.wmf]，是非负整数；\n[IMG:image134.wmf]，[IMG:image136.wmf]，[IMG:image138.wmf]，[IMG:image140.wmf]，是正有理数；\n故答案为：[IMG:image135.wmf]，[IMG:image139.wmf]；[IMG:image134.wmf]，[IMG:image136.wmf]；0，[IMG:image138.wmf]，[IMG:image140.wmf]；[IMG:image134.wmf]，[IMG:image136.wmf]，[IMG:image138.wmf]，[IMG:image140.wmf]．\n【点睛】本题考查了多重符号的化简，乘方的运算，数的分类等知识，掌握小数也是分式的一种，[IMG:image137.wmf]不是有理数，是解答本题的关键．",
+      "_parent_review_criteria": "家长审核要点：按原式填写负数集合$\\{-2^2,-|3|,\\ldots\\}$；两项分别为$-4,-3$，其余给定数非负。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 21,
+      "local_id": 21,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "把下列各数在数轴上表示出来，并用「>」连接：\n$-(-3)$；$50\\%$；$-|-2.5|$；0；$-1^3$；$3\\frac12$",
+      "answer": "$3\\frac12>-(-3)>50\\%>0>-1^3>-|-2.5|$；数轴标记依次$-2.5,-1,0,0.5,3,3.5$。",
+      "explanation": "家长审核要点：必须在数轴正确标出全部六数，并用原式连接大小关系。各值为$3,0.5,-2.5,0,-1,3.5$，从左向右是$-2.5,-1,0,0.5,3,3.5$；大小关系如答案。",
+      "round": 2,
+      "_source_question_number": "19",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        47,
+        48
+      ],
+      "_raw_excerpt": "19. 把下列各数在数轴上表示出来，并用“>”连接：\n；；；0；；",
+      "_native_positioned_excerpt": "19. 把下列各数在数轴上表示出来，并用“>”连接：\n[IMG:image72.wmf]；[IMG:image73.wmf]；[IMG:image74.wmf]；0；[IMG:image75.wmf]；[IMG:image67.wmf]",
+      "_source_answer_excerpt": "19. 把下列各数在数轴上表示出来，并用“>”连接：\n[IMG:image143.wmf]；[IMG:image144.wmf]；[IMG:image145.wmf]；0；[IMG:image146.wmf]；[IMG:image136.wmf]\n【答案】数轴见详解，[IMG:image147.wmf]\n【解析】\n【分析】先化简多重符号和绝对值，然后在数轴上表示出各数，再根据数轴上左边的数小于右边的数进行求解即可．\n【详解】解：[IMG:image148.wmf]，[IMG:image149.wmf]， [IMG:image150.wmf]，[IMG:image151.wmf]，\n数轴表示如下：\n[IMG:image152.png]\n∴[IMG:image147.wmf]．\n【点睛】本题主要考查了化简多重符号，化简绝对值，在数轴上表示有理数，利用数轴比较有理数大小，正确在数轴上表示出各数是解题的关键．",
+      "_parent_review_criteria": "家长审核要点：必须在数轴正确标出全部六数，并用原式连接大小关系。各值为$3,0.5,-2.5,0,-1,3.5$，从左向右是$-2.5,-1,0,0.5,3,3.5$；大小关系如答案。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 22,
+      "local_id": 22,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$\n1. 守门员最后是否回到了球门线的位置？",
+      "answer": "回到了球门线的位置",
+      "explanation": "家长审核要点：说明总位移为$5-3+10-8-6+12-10=0$，所以回到球门线。",
+      "round": 2,
+      "_source_question_number": "20(1)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "_raw_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_native_positioned_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image76.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_source_answer_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image153.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？\n【答案】（1）守门员最后回到了球门线的位置    \n（2）12米    （3）54米\n【解析】\n【分析】（1）计算[IMG:image154.wmf]的值，判断是否为零即可；\n（2）计算[IMG:image155.wmf]即可求解；\n（3）将所有数据取绝对值相加即可．\n【小问1详解】\n解：[IMG:image156.wmf]\n[IMG:image157.wmf]\n[IMG:image158.wmf]\n[IMG:image159.wmf]\n答：守门员最后回到了球门线的位置\n【小问2详解】\n解 ：[IMG:image160.wmf]（米）.\n答：在练习过程中，守门员离开球门线的最远距离是12米；\n【小问3详解】\n解：[IMG:image161.wmf][IMG:image162.wmf]（米）\n答：守门员全部练习结束后，他共跑了54米．\n【点睛】本题考查了有理数的加减运算在实际生活中的运用．注意计算的准确性．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q20",
+      "group_order": 1,
+      "_common_prefix_raw": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$",
+      "_parent_review_criteria": "家长审核要点：说明总位移为$5-3+10-8-6+12-10=0$，所以回到球门线。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 23,
+      "local_id": 23,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$\n2. 在练习过程中，守门员离开球门线的最远距离是多少米？",
+      "answer": "12",
+      "explanation": "每次累计位移依次为5、2、12、4、-2、10、0米，绝对值最大为12米。",
+      "round": 2,
+      "_source_question_number": "20(2)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "_raw_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_native_positioned_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image76.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_source_answer_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image153.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？\n【答案】（1）守门员最后回到了球门线的位置    \n（2）12米    （3）54米\n【解析】\n【分析】（1）计算[IMG:image154.wmf]的值，判断是否为零即可；\n（2）计算[IMG:image155.wmf]即可求解；\n（3）将所有数据取绝对值相加即可．\n【小问1详解】\n解：[IMG:image156.wmf]\n[IMG:image157.wmf]\n[IMG:image158.wmf]\n[IMG:image159.wmf]\n答：守门员最后回到了球门线的位置\n【小问2详解】\n解 ：[IMG:image160.wmf]（米）.\n答：在练习过程中，守门员离开球门线的最远距离是12米；\n【小问3详解】\n解：[IMG:image161.wmf][IMG:image162.wmf]（米）\n答：守门员全部练习结束后，他共跑了54米．\n【点睛】本题考查了有理数的加减运算在实际生活中的运用．注意计算的准确性．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q20",
+      "group_order": 2,
+      "_common_prefix_raw": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 24,
+      "local_id": 24,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$\n3. 守门员全部练习结束后，他共跑了多少米？",
+      "answer": "54",
+      "explanation": "总路程为$5+3+10+8+6+12+10=54$米。",
+      "round": 2,
+      "_source_question_number": "20(3)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "_raw_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_native_positioned_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image76.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？",
+      "_source_answer_excerpt": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n[IMG:image153.wmf]\n（1）守门员最后是否回到了球门线的位置？\n（2）在练习过程中，守门员离开球门线的最远距离是多少米？\n（3）守门员全部练习结束后，他共跑了多少米？\n【答案】（1）守门员最后回到了球门线的位置    \n（2）12米    （3）54米\n【解析】\n【分析】（1）计算[IMG:image154.wmf]的值，判断是否为零即可；\n（2）计算[IMG:image155.wmf]即可求解；\n（3）将所有数据取绝对值相加即可．\n【小问1详解】\n解：[IMG:image156.wmf]\n[IMG:image157.wmf]\n[IMG:image158.wmf]\n[IMG:image159.wmf]\n答：守门员最后回到了球门线的位置\n【小问2详解】\n解 ：[IMG:image160.wmf]（米）.\n答：在练习过程中，守门员离开球门线的最远距离是12米；\n【小问3详解】\n解：[IMG:image161.wmf][IMG:image162.wmf]（米）\n答：守门员全部练习结束后，他共跑了54米．\n【点睛】本题考查了有理数的加减运算在实际生活中的运用．注意计算的准确性．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q20",
+      "group_order": 3,
+      "_common_prefix_raw": "20. 一名足球守门员练习折返跑，从球门线出发，向前记作正数，返回记作负数，他的记录如下（单位：米）：\n$+5,-3,+10,-8,-6,+12,-10.$",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 25,
+      "local_id": 25,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|\n1. 在上面的表格中填出每天的车流量．",
+      "answer": "5.1,5.9,4.2,3.9,4.5,6.7,7.1",
+      "explanation": "家长审核要点：须补齐七日对应表格，每天按前一天加变化量得到5.1、5.9、4.2、3.9、4.5、6.7、7.1万辆。",
+      "round": 2,
+      "_source_question_number": "21(1)",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_native_positioned_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_answer_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．\n【答案】（1）详见解析；（2）车流量最大的一天比最小的一天多3.2万辆；（3）37.4万辆．\n【解析】\n【分析】（1）用9月30日的车流量加上每日的变化量即可求出1日到7日每一天的车流量；（2）用最大的一天的车流量减去最小的一天的车流量，计算即可得解；（3）把7天的车流量相加，计算即可得解．\n【详解】解：（1）完成表格如下：\n\n（2）7.1﹣3.9＝3.2，\n答：车流量最大的一天比最小的一天多3.2万辆；\n（3）10月1日到7日的车流总量为5.1+5.9+4.2+3.9+4.5+6.7+7.1＝37.4（万辆）．\n【点睛】本题解题关键是理解“正”和“负”的相对性,明确什么是一对具有相反意义的量.在一对具有相反意义的量中,先规定其中一个为正,则另一个就用负表示.",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q21",
+      "group_order": 1,
+      "_common_prefix_raw": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|",
+      "_parent_review_criteria": "家长审核要点：须补齐七日对应表格，每天按前一天加变化量得到5.1、5.9、4.2、3.9、4.5、6.7、7.1万辆。",
+      "_complete_question_source_version": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+      "_question_version_paragraphs": [
+        249,
+        250,
+        251,
+        252
+      ],
+      "_question_version_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_table_version": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+        "table_index": 0,
+        "reason": "原卷表第7日写+04；同卷解析版的原题表明确+0.4，本题完整表来自解析版题面，不从答案补数。"
+      },
+      "answer_blanks": [
+        "5.1",
+        "5.9",
+        "4.2",
+        "3.9",
+        "4.5",
+        "6.7",
+        "7.1"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 26,
+      "local_id": 26,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|\n2. 求车流量最大的一天比最小的一天多多少万辆；",
+      "answer": "3.2",
+      "explanation": "$7.1-3.9=3.2$万辆。",
+      "round": 2,
+      "_source_question_number": "21(2)",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_native_positioned_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_answer_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．\n【答案】（1）详见解析；（2）车流量最大的一天比最小的一天多3.2万辆；（3）37.4万辆．\n【解析】\n【分析】（1）用9月30日的车流量加上每日的变化量即可求出1日到7日每一天的车流量；（2）用最大的一天的车流量减去最小的一天的车流量，计算即可得解；（3）把7天的车流量相加，计算即可得解．\n【详解】解：（1）完成表格如下：\n\n（2）7.1﹣3.9＝3.2，\n答：车流量最大的一天比最小的一天多3.2万辆；\n（3）10月1日到7日的车流总量为5.1+5.9+4.2+3.9+4.5+6.7+7.1＝37.4（万辆）．\n【点睛】本题解题关键是理解“正”和“负”的相对性,明确什么是一对具有相反意义的量.在一对具有相反意义的量中,先规定其中一个为正,则另一个就用负表示.",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q21",
+      "group_order": 2,
+      "_common_prefix_raw": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|",
+      "_complete_question_source_version": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+      "_question_version_paragraphs": [
+        249,
+        250,
+        251,
+        252
+      ],
+      "_question_version_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_table_version": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+        "table_index": 0,
+        "reason": "原卷表第7日写+04；同卷解析版的原题表明确+0.4，本题完整表来自解析版题面，不从答案补数。"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 27,
+      "local_id": 27,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|\n3. 求10月1日到7日的车流总量为多少万辆．",
+      "answer": "37.4",
+      "explanation": "$5.1+5.9+4.2+3.9+4.5+6.7+7.1=37.4$万辆。",
+      "round": 2,
+      "_source_question_number": "21(3)",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_native_positioned_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_answer_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．\n【答案】（1）详见解析；（2）车流量最大的一天比最小的一天多3.2万辆；（3）37.4万辆．\n【解析】\n【分析】（1）用9月30日的车流量加上每日的变化量即可求出1日到7日每一天的车流量；（2）用最大的一天的车流量减去最小的一天的车流量，计算即可得解；（3）把7天的车流量相加，计算即可得解．\n【详解】解：（1）完成表格如下：\n\n（2）7.1﹣3.9＝3.2，\n答：车流量最大的一天比最小的一天多3.2万辆；\n（3）10月1日到7日的车流总量为5.1+5.9+4.2+3.9+4.5+6.7+7.1＝37.4（万辆）．\n【点睛】本题解题关键是理解“正”和“负”的相对性,明确什么是一对具有相反意义的量.在一对具有相反意义的量中,先规定其中一个为正,则另一个就用负表示.",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q21",
+      "group_order": 3,
+      "_common_prefix_raw": "21. 「十一」黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n|日期|1日|2日|3日|4日|5日|6日|7日|\n|---|---|---|---|---|---|---|---|\n|车流量变化 单位：万辆|$+2.1$|$+0.8$|$-1.7$|$-0.3$|$+0.6$|$+2.2$|$+0.4$|\n|每天的车流量（万辆）|____|____|____|____|____|____|____|",
+      "_complete_question_source_version": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+      "_question_version_paragraphs": [
+        249,
+        250,
+        251,
+        252
+      ],
+      "_question_version_raw_excerpt": "21. “十一”黄金周期间，国家高速公路实行免费通行政策．某市某路段在7天假期中的车流量变化如下表（正号表示车流量比前一天多，负号表示车流量比前一天少）注：已知9月30日的车流量为3万辆．\n（1）在上面的表格中填出每天的车流量．\n（2）求车流量最大的一天比最小的一天多多少万辆；\n（3）求10月1日到7日的车流总量为多少万辆．",
+      "_source_table_version": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+        "table_index": 0,
+        "reason": "原卷表第7日写+04；同卷解析版的原题表明确+0.4，本题完整表来自解析版题面，不从答案补数。"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r4_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 28,
+      "local_id": 28,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：\n1. $999\\times15$；",
+      "answer": "14985",
+      "explanation": "$999\\times15=(1000-1)\\times15=14985$。",
+      "round": 3,
+      "_source_question_number": "22(1)①",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "_raw_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①；\n②．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足，求的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即，，时，\n则：；\n当a，b，c有一个正数，另两个为负数时，设，，，\n即：，所以的值为3或．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知，，，则___________，___________，___________；\n②三个有理数a，b，c满足，求的值；",
+      "_native_positioned_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image80.wmf]；\n②[IMG:image81.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image82.wmf]，求[IMG:image83.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image84.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]时，\n则：[IMG:image87.wmf]；\n当a，b，c有一个[IMG:image88.wmf]正数，另两个为负数时，设[IMG:image84.wmf]，[IMG:image89.wmf]，[IMG:image90.wmf]，\n即：[IMG:image91.wmf]，所以[IMG:image83.wmf]的值为3或[IMG:image20.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image92.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]，则[IMG:image93.wmf]___________，[IMG:image94.wmf]___________，[IMG:image95.wmf]___________；\n②三个有理数a，b，c满足[IMG:image96.wmf]，求[IMG:image83.wmf]的值；",
+      "_source_answer_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image166.wmf]；\n②[IMG:image167.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image168.wmf]，求[IMG:image169.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image170.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]时，\n则：[IMG:image173.wmf]；\n当a，b，c有一个为正数，另两个为负数时，设[IMG:image170.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n即：[IMG:image176.wmf]，所以[IMG:image169.wmf]的值为3或[IMG:image28.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，则[IMG:image178.wmf]___________，[IMG:image179.wmf]___________，[IMG:image180.wmf]___________；\n②三个有理数a，b，c满足[IMG:image181.wmf]，求[IMG:image169.wmf][IMG:image43.wmf]值；\n【答案】（1）①[IMG:image182.wmf]，②[IMG:image183.wmf]；（2）①[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]，②[IMG:image4.wmf]或者[IMG:image44.wmf]\n【解析】\n【分析】（1）根据题干的思路，用运算律简便计算即可；\n（2）①根据绝对值的性质计算即可；②根据题干的思路，分类讨论计算即可．\n【详解】（1）①[IMG:image166.wmf]\n[IMG:image184.wmf]\n[IMG:image185.wmf]\n[IMG:image186.wmf]\n[IMG:image187.wmf]；\n②[IMG:image167.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]\n[IMG:image190.wmf]\n[IMG:image191.wmf]；\n（2）①∵[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n则[IMG:image192.wmf]，[IMG:image193.wmf]，[IMG:image194.wmf]，\n故答案为：[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]；\n②三个有理数a，b，c满足[IMG:image181.wmf]，\n∴a，b，c这三个有理中有两个正数一个负数，或者三个都是负数，\n当a，b，c三个都是负数时，[IMG:image177.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n[IMG:image195.wmf]；\n当a，b，c三个数中有两个正数一个负数时，[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n[IMG:image196.wmf]；\n综上：[IMG:image169.wmf]的值为[IMG:image4.wmf]或者[IMG:image44.wmf]．\n【点睛】本题考查了运算律简便计算，去绝对值的知识，注重分类讨论，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q22",
+      "group_order": 1,
+      "_common_prefix_raw": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 4,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 29,
+      "local_id": 29,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：\n2. $999\\times118\\frac45+999\\times(-\\frac15)-999\\times18\\frac35$．",
+      "answer": "99900",
+      "explanation": "$999\\times(118\\frac45-\\frac15-18\\frac35)=999\\times100=99900$。",
+      "round": 3,
+      "_source_question_number": "22(1)②",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "_raw_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①；\n②．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足，求的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即，，时，\n则：；\n当a，b，c有一个正数，另两个为负数时，设，，，\n即：，所以的值为3或．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知，，，则___________，___________，___________；\n②三个有理数a，b，c满足，求的值；",
+      "_native_positioned_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image80.wmf]；\n②[IMG:image81.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image82.wmf]，求[IMG:image83.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image84.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]时，\n则：[IMG:image87.wmf]；\n当a，b，c有一个[IMG:image88.wmf]正数，另两个为负数时，设[IMG:image84.wmf]，[IMG:image89.wmf]，[IMG:image90.wmf]，\n即：[IMG:image91.wmf]，所以[IMG:image83.wmf]的值为3或[IMG:image20.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image92.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]，则[IMG:image93.wmf]___________，[IMG:image94.wmf]___________，[IMG:image95.wmf]___________；\n②三个有理数a，b，c满足[IMG:image96.wmf]，求[IMG:image83.wmf]的值；",
+      "_source_answer_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image166.wmf]；\n②[IMG:image167.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image168.wmf]，求[IMG:image169.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image170.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]时，\n则：[IMG:image173.wmf]；\n当a，b，c有一个为正数，另两个为负数时，设[IMG:image170.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n即：[IMG:image176.wmf]，所以[IMG:image169.wmf]的值为3或[IMG:image28.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，则[IMG:image178.wmf]___________，[IMG:image179.wmf]___________，[IMG:image180.wmf]___________；\n②三个有理数a，b，c满足[IMG:image181.wmf]，求[IMG:image169.wmf][IMG:image43.wmf]值；\n【答案】（1）①[IMG:image182.wmf]，②[IMG:image183.wmf]；（2）①[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]，②[IMG:image4.wmf]或者[IMG:image44.wmf]\n【解析】\n【分析】（1）根据题干的思路，用运算律简便计算即可；\n（2）①根据绝对值的性质计算即可；②根据题干的思路，分类讨论计算即可．\n【详解】（1）①[IMG:image166.wmf]\n[IMG:image184.wmf]\n[IMG:image185.wmf]\n[IMG:image186.wmf]\n[IMG:image187.wmf]；\n②[IMG:image167.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]\n[IMG:image190.wmf]\n[IMG:image191.wmf]；\n（2）①∵[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n则[IMG:image192.wmf]，[IMG:image193.wmf]，[IMG:image194.wmf]，\n故答案为：[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]；\n②三个有理数a，b，c满足[IMG:image181.wmf]，\n∴a，b，c这三个有理中有两个正数一个负数，或者三个都是负数，\n当a，b，c三个都是负数时，[IMG:image177.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n[IMG:image195.wmf]；\n当a，b，c三个数中有两个正数一个负数时，[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n[IMG:image196.wmf]；\n综上：[IMG:image169.wmf]的值为[IMG:image4.wmf]或者[IMG:image44.wmf]．\n【点睛】本题考查了运算律简便计算，去绝对值的知识，注重分类讨论，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q22",
+      "group_order": 2,
+      "_common_prefix_raw": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 4,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 30,
+      "local_id": 30,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：\n3. 已知$a<0$，$b>0$，$c>0$，则$\\frac{|a|}{a}=$____，$\\frac{|b|}{b}=$____，$\\frac{|c|}{c}=$____；",
+      "answer": "-1,1,1",
+      "explanation": "$a<0$则$|a|=-a$，$b,c>0$则$|b|=b,|c|=c$，三个值分别$-1,1,1$。",
+      "round": 3,
+      "_source_question_number": "22(2)①",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "_raw_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①；\n②．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足，求的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即，，时，\n则：；\n当a，b，c有一个正数，另两个为负数时，设，，，\n即：，所以的值为3或．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知，，，则___________，___________，___________；\n②三个有理数a，b，c满足，求的值；",
+      "_native_positioned_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image80.wmf]；\n②[IMG:image81.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image82.wmf]，求[IMG:image83.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image84.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]时，\n则：[IMG:image87.wmf]；\n当a，b，c有一个[IMG:image88.wmf]正数，另两个为负数时，设[IMG:image84.wmf]，[IMG:image89.wmf]，[IMG:image90.wmf]，\n即：[IMG:image91.wmf]，所以[IMG:image83.wmf]的值为3或[IMG:image20.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image92.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]，则[IMG:image93.wmf]___________，[IMG:image94.wmf]___________，[IMG:image95.wmf]___________；\n②三个有理数a，b，c满足[IMG:image96.wmf]，求[IMG:image83.wmf]的值；",
+      "_source_answer_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image166.wmf]；\n②[IMG:image167.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image168.wmf]，求[IMG:image169.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image170.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]时，\n则：[IMG:image173.wmf]；\n当a，b，c有一个为正数，另两个为负数时，设[IMG:image170.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n即：[IMG:image176.wmf]，所以[IMG:image169.wmf]的值为3或[IMG:image28.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，则[IMG:image178.wmf]___________，[IMG:image179.wmf]___________，[IMG:image180.wmf]___________；\n②三个有理数a，b，c满足[IMG:image181.wmf]，求[IMG:image169.wmf][IMG:image43.wmf]值；\n【答案】（1）①[IMG:image182.wmf]，②[IMG:image183.wmf]；（2）①[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]，②[IMG:image4.wmf]或者[IMG:image44.wmf]\n【解析】\n【分析】（1）根据题干的思路，用运算律简便计算即可；\n（2）①根据绝对值的性质计算即可；②根据题干的思路，分类讨论计算即可．\n【详解】（1）①[IMG:image166.wmf]\n[IMG:image184.wmf]\n[IMG:image185.wmf]\n[IMG:image186.wmf]\n[IMG:image187.wmf]；\n②[IMG:image167.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]\n[IMG:image190.wmf]\n[IMG:image191.wmf]；\n（2）①∵[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n则[IMG:image192.wmf]，[IMG:image193.wmf]，[IMG:image194.wmf]，\n故答案为：[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]；\n②三个有理数a，b，c满足[IMG:image181.wmf]，\n∴a，b，c这三个有理中有两个正数一个负数，或者三个都是负数，\n当a，b，c三个都是负数时，[IMG:image177.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n[IMG:image195.wmf]；\n当a，b，c三个数中有两个正数一个负数时，[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n[IMG:image196.wmf]；\n综上：[IMG:image169.wmf]的值为[IMG:image4.wmf]或者[IMG:image44.wmf]．\n【点睛】本题考查了运算律简便计算，去绝对值的知识，注重分类讨论，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q22",
+      "group_order": 3,
+      "_common_prefix_raw": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：",
+      "answer_blanks": [
+        "-1",
+        "1",
+        "1"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 4,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 31,
+      "local_id": 31,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：\n4. 三个有理数$a$，$b$，c满足$abc<0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值；",
+      "answer": "$-3$或1",
+      "explanation": "家长审核要点：分情况。$abc<0$，三负时三个比值均为$-1$，和为$-3$；一负两正时和为$-1+1+1=1$。两结果均须列出。",
+      "round": 3,
+      "_source_question_number": "22(2)②",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "_raw_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①；\n②．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足，求的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即，，时，\n则：；\n当a，b，c有一个正数，另两个为负数时，设，，，\n即：，所以的值为3或．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知，，，则___________，___________，___________；\n②三个有理数a，b，c满足，求的值；",
+      "_native_positioned_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image80.wmf]；\n②[IMG:image81.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image82.wmf]，求[IMG:image83.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image84.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]时，\n则：[IMG:image87.wmf]；\n当a，b，c有一个[IMG:image88.wmf]正数，另两个为负数时，设[IMG:image84.wmf]，[IMG:image89.wmf]，[IMG:image90.wmf]，\n即：[IMG:image91.wmf]，所以[IMG:image83.wmf]的值为3或[IMG:image20.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image92.wmf]，[IMG:image85.wmf]，[IMG:image86.wmf]，则[IMG:image93.wmf]___________，[IMG:image94.wmf]___________，[IMG:image95.wmf]___________；\n②三个有理数a，b，c满足[IMG:image96.wmf]，求[IMG:image83.wmf]的值；",
+      "_source_answer_excerpt": "22. （1）请你参考黑板中老师的讲解，用运算律简便计算：\n①[IMG:image166.wmf]；\n②[IMG:image167.wmf]．\n（2）在解决数学问题的过程中，我们常用到“分类讨论”的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的“探究”．\n（提出问题）三个有理数a、b、c满足[IMG:image168.wmf]，求[IMG:image169.wmf]的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即[IMG:image170.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]时，\n则：[IMG:image173.wmf]；\n当a，b，c有一个为正数，另两个为负数时，设[IMG:image170.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n即：[IMG:image176.wmf]，所以[IMG:image169.wmf]的值为3或[IMG:image28.wmf]．\n（探究）请根据上面的解题思路解答下面的问题：\n①已知[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，则[IMG:image178.wmf]___________，[IMG:image179.wmf]___________，[IMG:image180.wmf]___________；\n②三个有理数a，b，c满足[IMG:image181.wmf]，求[IMG:image169.wmf][IMG:image43.wmf]值；\n【答案】（1）①[IMG:image182.wmf]，②[IMG:image183.wmf]；（2）①[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]，②[IMG:image4.wmf]或者[IMG:image44.wmf]\n【解析】\n【分析】（1）根据题干的思路，用运算律简便计算即可；\n（2）①根据绝对值的性质计算即可；②根据题干的思路，分类讨论计算即可．\n【详解】（1）①[IMG:image166.wmf]\n[IMG:image184.wmf]\n[IMG:image185.wmf]\n[IMG:image186.wmf]\n[IMG:image187.wmf]；\n②[IMG:image167.wmf]\n[IMG:image188.wmf]\n[IMG:image189.wmf]\n[IMG:image190.wmf]\n[IMG:image191.wmf]；\n（2）①∵[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n则[IMG:image192.wmf]，[IMG:image193.wmf]，[IMG:image194.wmf]，\n故答案为：[IMG:image28.wmf]，[IMG:image44.wmf]，[IMG:image44.wmf]；\n②三个有理数a，b，c满足[IMG:image181.wmf]，\n∴a，b，c这三个有理中有两个正数一个负数，或者三个都是负数，\n当a，b，c三个都是负数时，[IMG:image177.wmf]，[IMG:image174.wmf]，[IMG:image175.wmf]，\n[IMG:image195.wmf]；\n当a，b，c三个数中有两个正数一个负数时，[IMG:image177.wmf]，[IMG:image171.wmf]，[IMG:image172.wmf]，\n[IMG:image196.wmf]；\n综上：[IMG:image169.wmf]的值为[IMG:image4.wmf]或者[IMG:image44.wmf]．\n【点睛】本题考查了运算律简便计算，去绝对值的知识，注重分类讨论，是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001_q22",
+      "group_order": 4,
+      "_common_prefix_raw": "（1）请你参考黑板中老师的讲解，用运算律简便计算：\n利用运算律有时能进行简便计算．\n例1 $98\\times12=(100-2)\\times12=1200-24=1176$\n例2 $-16\\times233+17\\times233=(-16+17)\\times233=233$\n（2）在解决数学问题的过程中，我们常用到「分类讨论」的数学思想，下面是运用分类讨论的数学思想解决问题的过程，请仔细阅读，并解答题目后提出的「探究」．\n（提出问题）三个有理数a、b、c满足$abc>0$，求$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值．\n（解决问题）由题意得：a，b，c三个有理数都为正数或其中一个为正数，另两个为负数．\n当a，b，c都是正数，即$a>0$，$b>0$，$c>0$时，\n则：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac bb+\\frac cc=1+1+1=3$；\n当a，b，c有一个为正数，另两个为负数时，设$a>0$，$b<0$，$c<0$，\n即：$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}=\\frac aa+\\frac{-b}{b}+\\frac{-c}{c}=1+(-1)+(-1)=-1$，所以$\\frac{|a|}{a}+\\frac{|b|}{b}+\\frac{|c|}{c}$的值为3或$-1$．\n（探究）请根据上面的解题思路解答下面的问题：",
+      "_parent_review_criteria": "家长审核要点：分情况。$abc<0$，三负时三个比值均为$-1$，和为$-3$；一负两正时和为$-1+1+1=1$。两结果均须列出。",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 4,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R3，最近候选g7_math_r2_candidate_03未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    }
+  ],
+  "knowledge_points_added": [],
+  "_exam_identity": "g7_math_upper_ce1dfdc9f47e3eec",
+  "_skipped_for_future": [
+    {
+      "mother": 7,
+      "qnum": "7",
+      "atomic_tasks": [
+        "7"
+      ],
+      "reason": "kp_missing: 有理数定义和分类，当前KP清单无有理数分类，不弱贴正负数或倒数单一知识点。",
+      "raw_excerpt": "7. 下列说法中，正确的是（　　）\nA. 整数和分数统称为有理数\tB. 1的倒数是\nC. 与互为相反数\tD. 最小负有理数是",
+      "source_evidence": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/tangtou_upper_20261205/render/0_page_1.png",
+      "resolved": false
+    },
+    {
+      "mother": 18,
+      "qnum": "18",
+      "atomic_tasks": [
+        "18(2)",
+        "18(3)",
+        "18(4)"
+      ],
+      "reason": "kp_missing: 本母题剩余分数/非负整数/正有理数分类，含π，无准确分类KP；第1负数集合已准确匹配正数与负数独立保留，其余不改造成仅辨正负数。",
+      "raw_excerpt": "18. 将下列各数填入适当的括号内：，，，0，，，，，\n负数集合：{           …}\n分数集合：{           …}\n非负整数集合：{           …}\n正有理数集合：{           …}",
+      "source_evidence": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/tangtou_upper_20261205/render/0_page_3.png",
+      "resolved": false
+    }
+  ],
+  "_duplicate_atomic_tasks": [
+    {
+      "mother": 8,
+      "qnum": "8",
+      "atomic_tasks": [
+        "8"
+      ],
+      "existing_source": "realpaper_g7_math_beishida_qz_huanggang_upper_2024_001",
+      "existing_local_id": 5,
+      "existing_file_sha1": "3c7a49219b940f99c4236eb197591ae9eea96a87",
+      "reason": "Complete task text,all4 options,type,answer equal,no images/material; exact duplicate zero credit",
+      "candidate": {
+        "index": 7,
+        "local_id": 7,
+        "type": "choice",
+        "chapter": "有理数及其运算",
+        "knowledge_point": "有理数/相反数",
+        "content": "若$a$与$b$互为相反数，c的绝对值为1，则$a+b+c^2$的值为（　　）",
+        "answer": "B",
+        "explanation": "$a+b=0$，$|c|=1$则$c^2=1$，故$a+b+c^2=1$。",
+        "round": null,
+        "_source_question_number": "8",
+        "_source_mother_numbers": [
+          8
+        ],
+        "_source_paragraphs": [
+          18,
+          19
+        ],
+        "_raw_excerpt": "8. 若与互为相反数，c的绝对值为1，则的值为（　　）\nA. 0\tB. 1\tC. \tD. ",
+        "_native_positioned_excerpt": "8. 若[IMG:image31.wmf]与[IMG:image32.wmf]互为相反数，c的绝对值为1，则[IMG:image33.wmf]的值为（　　）\n\t\t\tA. 0\tB. 1\tC. [IMG:image20.wmf]\tD. [IMG:image34.wmf]",
+        "_source_answer_excerpt": "8. 若[IMG:image46.wmf]与[IMG:image47.wmf]互为相反数，c的绝对值为1，则[IMG:image48.wmf]的值为（　　）\n\t\t\tA. 0\tB. 1\tC. [IMG:image28.wmf]\tD. [IMG:image49.wmf]\n【答案】B\n【解析】\n【分析】根据互为相反数的和为0，可得[IMG:image50.wmf]，根据绝对值的意义，可得c的值，根据有理数的加法，可得计算结果．\n【详解】解：∵[IMG:image46.wmf]与[IMG:image47.wmf]互为相反数，\n∴[IMG:image50.wmf]，\n∵c的绝对值为1，\n∴[IMG:image51.wmf]，\n∴[IMG:image52.wmf]，\n∴[IMG:image53.wmf]，\n故选：B．\n【点睛】本题考查了相反数的定义，绝对值的意义，灵活运用所学知识是关键．",
+        "options": [
+          "A. 0",
+          "B. 1",
+          "C. $-1$",
+          "D. $\\pm1$"
+        ]
+      },
+      "existing": {
+        "index": 5,
+        "local_id": 5,
+        "type": "choice",
+        "chapter": "有理数及其运算",
+        "knowledge_point": "有理数/相反数",
+        "content": "若$a$与$b$互为相反数，c的绝对值为1，则$a+b+c^2$的值为（　　）",
+        "answer": "B",
+        "explanation": "$a+b=0$，$|c|=1$所以$c^2=1$，故$a+b+c^2=1$。",
+        "round": 2,
+        "_source_question_number": "5",
+        "_source_mother_numbers": [
+          5
+        ],
+        "_source_paragraphs": [
+          14,
+          15
+        ],
+        "_raw_excerpt": "5. 若与互为相反数，c的绝对值为1，则的值为（　　）\nA. 0\tB. 1\tC. \tD. ",
+        "_source_answer_excerpt": "5. 若[IMG:image13.wmf]与[IMG:image24.wmf]互为相反数，c的绝对值为1，则[IMG:image25.wmf]的值为（　　）\n\t\t\tA. 0\tB. 1\tC. [IMG:image26.wmf]\tD. [IMG:image27.wmf]\n【答案】B\n【解析】\n【分析】根据互为相反数的和为0，可得[IMG:image28.wmf]，根据绝对值的意义，可得c的值，根据有理数的加法，可得计算结果．\n【详解】解：∵[IMG:image13.wmf]与[IMG:image24.wmf]互为相反数，\n∴[IMG:image28.wmf]，\n∵c的绝对值为1，\n∴[IMG:image29.wmf]，\n∴[IMG:image30.wmf]，\n∴[IMG:image31.wmf]，\n故选：B．\n【点睛】本题考查了相反数的定义，绝对值的意义，灵活运用所学知识是关键．",
+        "options": [
+          "A. 0",
+          "B. 1",
+          "C. $-1$",
+          "D. $\\pm1$"
+        ],
+        "_round_before_group_unify": 2,
+        "_round_status": "provisional_user_authorized",
+        "_round_bootstrap_suggestion": 1,
+        "_round_reasoning": "G7 rubric §1–3：相反数绝对值，暂定R2；最近候选g7_math_r1_candidate_01仅作未确认参照。用户2026-08-11授权内部判级，未经Famin校准。"
+      }
+    }
+  ],
+  "_quality_meta": {
+    "mother_questions_total": 22,
+    "author": "/root/scan_slot_20261205/tangtou_author",
+    "status": "author_checks_in_progress"
+  },
+  "_source_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（原卷版）.docx",
+  "_source_docx_sha1": "ae1d3ed411c2c0be",
+  "_source_docx_sha1_full": "ae1d3ed411c2c0be299e108e571efd67c460c563",
+  "_original_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（原卷版）.docx",
+  "_original_docx_sha1": "ae1d3ed411c2c0be",
+  "_original_docx_sha1_full": "ae1d3ed411c2c0be299e108e571efd67c460c563",
+  "_answer_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题/精品解析：广东省深圳市宝安中学（集团）塘头学校2023-2024学年七年级上学期月考数学试题（解析版）.docx",
+  "_answer_docx_sha1": "6016aa7da30dc47a",
+  "_answer_docx_sha1_full": "6016aa7da30dc47a66b493c0e03aa0cfbce5d255",
+  "_random_sample_verified": [
+    {
+      "qid": 7,
+      "result": "match"
+    },
+    {
+      "qid": 13,
+      "result": "match"
+    }
+  ],
+  "_round_routing_status": "g7_stage0_provisional_user_authorized"
+}

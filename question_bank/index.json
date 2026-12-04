@@ -1,5 +1,5 @@
 {
-  "version": 353,
+  "version": 354,
   "updated_at": "2026-12-05",
   "batches": [
     {
@@ -2425,9 +2425,22 @@
       "grade": 7,
       "count": 30,
       "batch_hash": "cd9d1b7783b8cc575c96430fab373498f97cc168"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_yk_tangtou_upper_2023_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_yk_tangtou_upper_2023_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 31,
+      "batch_hash": "303778d5432cc26a5feeb04dd84ffb372db97349"
     }
   ],
   "_changelog": [
+    {
+      "version": 354,
+      "date": "2026-12-05",
+      "note": "v354 (2026-12-05): 新增tangtou_upper_20261205真实DOCX 31行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 353,
       "date": "2026-12-05",
@@ -3690,6 +3703,7 @@
     }
   ],
   "changelog": [
+    "v354 (2026-12-05): 新增tangtou_upper_20261205真实DOCX 31行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v353 (2026-12-05): 新增pinganli_upper_20261205真实DOCX 30行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v352 (2026-12-04): 新增hongling_upper_20261204真实DOCX 27行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v351 (2026-12-04): 新增longgangwai_upper_20261204真实DOCX 35行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
