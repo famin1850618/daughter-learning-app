@@ -1,0 +1,1165 @@
+{
+  "source": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001",
+  "subject": "math",
+  "grade": 7,
+  "textbook": "北师大",
+  "semester": "上",
+  "questions": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/相反数",
+      "content": "﹣7的相反数是（　　）",
+      "answer": "C",
+      "explanation": "$-7$的相反数是$7$。",
+      "round": 1,
+      "_source_question_number": "1",
+      "_source_mother_numbers": [
+        1
+      ],
+      "_source_paragraphs": [
+        2,
+        3
+      ],
+      "_raw_excerpt": "1. ﹣7的相反数是（　　）\nA ﹣7\tB. ﹣\tC. 7\tD. 1",
+      "_native_positioned_excerpt": "1. ﹣7的相反数是（　　）\n\t\t\tA[IMG:image2.wmf] ﹣7\tB. ﹣[IMG:image3.wmf]\tC. 7\tD. 1",
+      "_source_answer_excerpt": "1. ﹣7的相反数是（　　）\n\t\t\tA. ﹣7\tB. ﹣[IMG:image2.wmf]\tC. 7\tD. 1\n【答案】C\n【解析】\n【分析】只有符号不同的两个数互为相反数．\n【详解】解：根据相反数的定义，[IMG:image3.wmf]的相反数是[IMG:image4.wmf]，即7．\n故选：C．\n【点睛】本题考查了相反数的定义，解题的关键是掌握相反数的定义，两个数的和为0的两个数互为相反数．",
+      "options": [
+        "A. ﹣7",
+        "B. ﹣$\\frac17$",
+        "C. 7",
+        "D. 1"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/科学记数法",
+      "content": "「厉行勤俭节约，反对铺张浪费」势在必行，最新统计数据显示，中国每年浪费食物总量折合粮食大约是210000000人一年的口粮．将210000000用科学记数法表示为【   】",
+      "answer": "C",
+      "explanation": "科学记数法要求系数绝对值不小于1且小于10，$210000000=2.1\\times10^8$。",
+      "round": 1,
+      "_source_question_number": "2",
+      "_source_mother_numbers": [
+        2
+      ],
+      "_source_paragraphs": [
+        4,
+        5
+      ],
+      "_raw_excerpt": "2. “厉行勤俭节约，反对铺张浪费”势在必行，最新统计数据显示，中国每年浪费食物总量折合粮食大约是210000000人一年的口粮．将210000000用科学记数法表示为【   】\nA. 2.1×109\tB. 0.21×109\tC. 2.1×108\tD. 21×107",
+      "_native_positioned_excerpt": "2. “厉行勤俭节约，反对铺张浪费”势在必行，最新统计数据显示，中国每年浪费食物总量折合粮食大约是210000000人一年的口粮．将210000000用科学记数法表示为【   】\n\t\t\tA. 2.1×109\tB. 0.21×109\tC. 2.1×108\tD. 21×107",
+      "_source_answer_excerpt": "2. “厉行勤俭节约，反对铺张浪费”势在必行，最新统计数据显示，中国每年浪费食物总量折合粮食大约是210000000人一年的口粮．将210000000用科学记数法表示为【   】\n\t\t\tA. 2.1×109\tB. 0.21×109\tC. 2.1×108\tD. 21×107\n【答案】C\n【解析】\n【分析】根据科学记数法的定义，科学记数法的表示形式为a×10n，其中1≤|a|＜10，n为整数，表示时关键要正确确定a的值以及n的值．在确定n的值时，看该数是大于或等于1还是小于1．当该数大于或等于1时，n为它的整数位数减1；当该数小于1时，-n为它第一个有效数字前0的个数（含小数点前的1个0）．\n【详解】210000000一共9位，从而210000000=2.1×108．\n故选：C．\n【点睛】本题考查了科学记数法，掌握科学记数法的规则是解题的关键．",
+      "options": [
+        "A. $2.1\\times10^9$",
+        "B. $0.21\\times10^9$",
+        "C. $2.1\\times10^8$",
+        "D. $21\\times10^7$"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_02未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 3,
+      "local_id": 3,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "某图纸上注明：一种零件的直径是$30^{+0.03}_{-0.02}\\mathrm{mm}$，下列尺寸合格的是（    ）",
+      "answer": "D",
+      "explanation": "合格区间为$29.98\\leq d\\leq30.03$毫米，只有D的30.01毫米满足。",
+      "round": 2,
+      "_source_question_number": "3",
+      "_source_mother_numbers": [
+        3
+      ],
+      "_source_paragraphs": [
+        6,
+        7
+      ],
+      "_raw_excerpt": "3. 某图纸上注明：一种零件的直径是，下列尺寸合格的是（    ）\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "3. 某图纸上注明：一种零件的直径是[IMG:image4.wmf]，下列尺寸合格的是（    ）\n\t\t\tA. [IMG:image5.wmf]\tB. [IMG:image6.wmf]\tC. [IMG:image7.wmf]\tD. [IMG:image8.wmf]",
+      "_source_answer_excerpt": "3. 某图纸上注明：一种零件的直径是[IMG:image5.wmf]，下列尺寸合格的是（    ）\n\t\t\tA. [IMG:image6.wmf]\tB. [IMG:image7.wmf]\tC. [IMG:image8.wmf]\tD. [IMG:image9.wmf]\n【答案】D\n【解析】\n【分析】依据正负数的意义求得零件直径的合格范围，然后找出不符要求的选项即可．\n【详解】解：∵30+0.03=30.03，30-0.02=29.98，\n∴零件的直径的合格范围是：29.98≤零件的直径≤30.03，\n∵30.01在该范围之内，\n∴合格的是D，\n故选：D．\n【点睛】本题主要考查的是正数和负数的意义，根据正负数的意义求得零件直径的合格范围是解题的关键．\n",
+      "options": [
+        "A. $30.05\\mathrm{mm}$",
+        "B. $29.08\\mathrm{mm}$",
+        "C. $29.97\\mathrm{mm}$",
+        "D. $30.01\\mathrm{mm}$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 4,
+      "local_id": 4,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "下列算式正确的是（　　）",
+      "answer": "B",
+      "explanation": "A应为$-5$；B为3正确；C应把$-9\\frac{11}{12}$写成$-10+\\frac1{12}$；D应为$5-3=2$。",
+      "round": 2,
+      "_source_question_number": "4",
+      "_source_mother_numbers": [
+        4
+      ],
+      "_source_paragraphs": [
+        8,
+        9,
+        10
+      ],
+      "_raw_excerpt": "4. 下列算式正确的是（　　）\nA \tB. \nC. \tD. ",
+      "_native_positioned_excerpt": "4. 下列算式正确的是（　　）\n\tA[IMG:image2.wmf] [IMG:image9.wmf]\tB. [IMG:image10.wmf]\n\tC. [IMG:image11.wmf]\tD. [IMG:image12.wmf]",
+      "_source_answer_excerpt": "4. 下列算式正确的是（　　）\n\tA. [IMG:image10.wmf]\tB. [IMG:image11.wmf]\n\tC. [IMG:image12.wmf]\tD. [IMG:image13.wmf]\n【答案】B\n【解析】\n【分析】根据有理数加减法法则和乘法法则进行计算即可得到答案．\n[IMG:image14.wmf]详解】解：A、[IMG:image15.wmf]，故原题计算错误；\nB、[IMG:image11.wmf]，故原题计算正确；\nC、[IMG:image16.wmf]，故原题计算错误；\nD、[IMG:image17.wmf]，故原题计算错误；\n故选：B．\n【点睛】此题主要考查了有理数的加减法和乘法，关键是掌握有理数的运算法则．",
+      "options": [
+        "A. $-3-2=-6$",
+        "B. $0-(-3)=3$",
+        "C. $(-9\\frac{11}{12})\\times12=(-10-\\frac1{12})\\times12$",
+        "D. $|3-5|=-(5-3)$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 5,
+      "local_id": 5,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "下面各对数中相等的是（　　）",
+      "answer": "C",
+      "explanation": "A为$-9,-8$；B为$9,-9$；C同为$-8$；D为$3,-3$。",
+      "round": 2,
+      "_source_question_number": "5",
+      "_source_mother_numbers": [
+        5
+      ],
+      "_source_paragraphs": [
+        11,
+        12
+      ],
+      "_raw_excerpt": "5. 下面各对数中相等的是（　　）\nA. ﹣32与﹣23\tB. （﹣3）2与﹣32\tC. （﹣2）3与﹣23\tD. ﹣（﹣3）与﹣|﹣3|",
+      "_native_positioned_excerpt": "5. 下面各对数中相等的是（　　）\n\t\t\tA. ﹣32与﹣23\tB. （﹣3）2与﹣32\tC. （﹣2）3与﹣23\tD. ﹣（﹣3）与﹣|﹣3|",
+      "_source_answer_excerpt": "5. 下面各对数中相等的是（　　）\n\t\t\tA. ﹣32与﹣23\tB. （﹣3）2与﹣32\tC. （﹣2）3与﹣23\tD. ﹣（﹣3）与﹣|﹣3|\n【答案】C\n【解析】\n【分析】根据有理数的乘方，绝对值的意义，相反数，即可解答．\n【详解】解：A、﹣32＝﹣9，﹣23＝﹣8，﹣8≠﹣9，故本选项不符合题意；\nB、（﹣3）2＝9，﹣32＝﹣9，9≠﹣9，故本选项不符合题意；\nC、（﹣2）3＝﹣8，﹣23＝﹣8，﹣8＝﹣8，故本选项符合题意；\nD、﹣（﹣3）＝3，﹣|﹣3|＝﹣3，3≠﹣3，故本选项不符合题意；\n故选：C．\n【点睛】本题主要考查有理数的乘方、绝对值及相反数，熟练掌握有理数的乘方、绝对值及相反数是解题的关键．",
+      "options": [
+        "A. $-3^2$与$-2^3$",
+        "B. $(-3)^2$与$-3^2$",
+        "C. $(-2)^3$与$-2^3$",
+        "D. $-(-3)$与$-|-3|$"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 6,
+      "local_id": 6,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "已知$a$，$b$都是实数，若$(a+2)^2+|b-1|=0$，则$(a+b)^{2023}$的值是（    ）",
+      "answer": "B",
+      "explanation": "非负数和为零给$a=-2,b=1$，所以$(a+b)^{2023}=(-1)^{2023}=-1$。",
+      "round": 2,
+      "_source_question_number": "6",
+      "_source_mother_numbers": [
+        6
+      ],
+      "_source_paragraphs": [
+        13,
+        14
+      ],
+      "_raw_excerpt": "6. 已知a，b都是实数，若，则值是（    ）\nA. \tB. \tC. 1\tD. 2023",
+      "_native_positioned_excerpt": "6. 已知a，b都是实数，若[IMG:image13.wmf]，则[IMG:image14.wmf][IMG:image15.wmf]值是（    ）\n\t\t\tA. [IMG:image16.wmf]\tB. [IMG:image17.wmf]\tC. 1\tD. 2023",
+      "_source_answer_excerpt": "6. 已知a，b都是实数，若[IMG:image18.wmf]，则[IMG:image19.wmf]的值是（    ）\n\t\t\tA. [IMG:image20.wmf]\tB. [IMG:image21.wmf]\tC. 1\tD. 2023\n【答案】B\n【解析】\n【分析】根据绝对值和偶次方的非负性可求解a，b的值，再代入计算可求解．\n【详解】解：∵[IMG:image18.wmf]，[IMG:image22.wmf]，\n∴[IMG:image23.wmf]，\n解得[IMG:image24.wmf]，\n∴[IMG:image25.wmf]．\n故选：B．\n【点睛】此题考查了绝对值与偶次方非负性的应用，解题关键是利用非负性求出a、b的值．",
+      "options": [
+        "A. $-2023$",
+        "B. $-1$",
+        "C. 1",
+        "D. 2023"
+      ],
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 7,
+      "local_id": 7,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "如图是一个简单的数值运算程序，若开始输入$x=-1$，则最后输出的结果是（    ）",
+      "answer": "C",
+      "explanation": "第一次$(-1)\\times4-(-1)=-3$，不小于$-5$；第二次$(-3)\\times4-(-1)=-11<-5$，输出$-11$。",
+      "round": 2,
+      "_source_question_number": "7",
+      "_source_mother_numbers": [
+        7
+      ],
+      "_source_paragraphs": [
+        15,
+        16,
+        17
+      ],
+      "_raw_excerpt": "7. 如图是一个简单的数值运算程序，若开始输入，则最后输出的结果是（    ）\n\nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "7. 如图是一个简单的数值运算程序，若开始输入[IMG:image18.wmf]，则最后输出的结果是（    ）\n[IMG:image19.png]\n\t\t\tA. [IMG:image20.wmf]\tB. [IMG:image21.wmf]\tC. [IMG:image22.wmf]\tD. [IMG:image23.wmf]",
+      "_source_answer_excerpt": "7. 如图是一个简单的数值运算程序，若开始输入[IMG:image26.wmf]，则最后输出的结果是（    ）\n[IMG:image27.png]\n\t\t\tA. [IMG:image28.wmf]\tB. [IMG:image29.wmf]\tC. [IMG:image30.wmf]\tD. [IMG:image31.wmf]\n【答案】C\n【解析】\n【分析】根据规定的运算程序输入[IMG:image26.wmf]计算，看结果是否小于-5，小于-5则输出，不小于-5则将运算结果作为x的值再次输入计算，直至结果小于-5时输出．\n【详解】解：根据规定的运算程序计算：\n当[IMG:image26.wmf]，[IMG:image32.wmf]，\n当[IMG:image33.wmf]，[IMG:image34.wmf]，\n最后输出的结果是[IMG:image30.wmf]，\n故选：C．\n【点睛】本题考查程序流程图，有理数的混合运算法则的掌握，正确的理解题意和数值加工机所提供的运算及顺序是解决问题的关键．",
+      "options": [
+        "A. $-3$",
+        "B. $-5$",
+        "C. $-11$",
+        "D. $-19$"
+      ],
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAwkAAAB+CAYAAABvVF1oAAAgAElEQVR4nO3df0zbd34/8KfjhJK6pWGhdHTsy5WasPqIqNChIVt06FizGqo0UShtREbELsIil8iUlUtGQ49rAkpKS7GaJTPiDgUFpWHJ4KKBKzZ2bJEtVE5cc2TuEVw6qujokBOnbt24ZsbfP4w/scEQA/4Jz4cUyfGPj9+A/fm8X+/36/16i1wulwtERERERETzNkW6AUREREREFF0YJBARERERkQ8GCURERERE5INBAhERERER+WCQQEREREREPhgkEBERERGRDwYJRERERETkg0ECERERERH5YJBAREREREQ+GCQQEREREZEPBglEREREROSDQQIREREREflgkEBERERERD4YJBARERERkQ8GCURERERE5INBAhERERER+WCQQEREREREPhgkEBERERGRDwYJRERE9FB2ux0qlQpZWVno7e2NdHOIKMRELpfLFelGEBERUfQaHh7G+fPn8W//9m+Ym5tDUlISXnnlFRw5cgQpKSmRbh4RhQCDBCIiIvJrenoaHR0dGB4eBgB89dVXsNvteOqpp7B161bEx8dj79692Lt3L+Lj4yPcWiIKpg0bJBgMBqSlpWHLli2RbgoFidlsxubNm7Fjx45IN4WIKKY5nU5cuXIF//zP/wyHwwEASEpKQnl5OXJyctDR0YGhoSE4nU4AQGJiIkpLS/HSSy9BLBZHsukUA/793/8dmZmZeOSRR/w+vm3bNsTFxYW5VbTQhgwSfvrTn+Lq1at44oknkJmZGenmUBDcvXsXX3zxBcRiMf7jP/4DUqk00k0iIopJIyMjaG9vx/T0NABALBajsLAQ5eXlSEhIEJ43PT0NjUYDo9Eo3Jeamoqamhqeg2lJ7777LlpaWrB161b88Ic/xKZNwV0em5iYuOIB4MTExICCki1btiAxMTGgY8bFxWHbtm0rasdKjr+a97Rarfjf//1fvPzyywH9vJtX3ZIYdfnyZVy/fh2AexEWxT6z2YwvvvgCLpcLc3Nz+PrrryPdJCKimGOxWNDe3g6DwSDMEKSlpUGtVvvt9KekpOD06dMYGRlBV1cXJicncfv2bdTU1CA/Px8VFRVISkoK949BUWxqagrXrl0DAMzOziIU49QWi2XFr5mZmQl6O6LN3Nwcbt68CbvdjuHhYbz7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",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX图片关系及完整页面视觉核对",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "name": "image19.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 8,
+      "local_id": 8,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "已知$a$、$b$两个点在数轴上的位置如图所示，下列结论中错误的是（    ）",
+      "answer": "C",
+      "explanation": "由数轴得$a<-1,1<|a|<b$，故A、B、D均成立，C中$|a|<1$错误。",
+      "round": 3,
+      "_source_question_number": "8",
+      "_source_mother_numbers": [
+        8
+      ],
+      "_source_paragraphs": [
+        18,
+        19,
+        20
+      ],
+      "_raw_excerpt": "8. 已知、两个点在数轴上的位置如图所示，下列结论中错误的是（    ）\n  \nA. \tB. \tC. \tD. ",
+      "_native_positioned_excerpt": "8. 已知[IMG:image24.wmf]、[IMG:image25.wmf]两个点在数轴上的位置如图所示，下列结论中错误的是（    ）\n[IMG:image26.png]  \n\t\t\tA. [IMG:image27.wmf]\tB. [IMG:image28.wmf]\tC. [IMG:image29.wmf]\tD. [IMG:image30.wmf]",
+      "_source_answer_excerpt": "8. 已知[IMG:image35.wmf]、[IMG:image36.wmf]两个点在数轴上[IMG:image37.wmf]位置如图所示，下列结论中错误的是（    ）\n[IMG:image38.png]  \n\t\t\tA. [IMG:image39.wmf]\tB. [IMG:image40.wmf]\tC. [IMG:image41.wmf]\tD. [IMG:image42.wmf]\n【答案】C\n【解析】\n【分析】根据绝对值的意义，数轴上右边的数大于左边的数，化简绝对值计算判断即可．\n【详解】解：由数轴可知[IMG:image43.wmf]，[IMG:image44.wmf]，[IMG:image45.wmf]，[IMG:image46.wmf]，\n∴[IMG:image39.wmf]，选项A正确；\n∵[IMG:image47.wmf]，[IMG:image44.wmf]，\n∴[IMG:image48.wmf]，\n∴[IMG:image40.wmf]，选项B正确；\n∵[IMG:image46.wmf]，\n∴[IMG:image49.wmf]，选项C错误；\n∵[IMG:image46.wmf]，\n∴[IMG:image50.wmf]，\n∴[IMG:image42.wmf]，选项D正确；\n故选： C．\n【点睛】本题考查了绝对值的意义（数轴上表示数a的点与原点的距离），不等式的性质；掌握绝对值的化简是解题关键．",
+      "options": [
+        "A. $1<|a|<b$",
+        "B. $-b<a<-1$",
+        "C. $|a|<1<|b|$",
+        "D. $1<-a<b$"
+      ],
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原DOCX图片关系及完整页面视觉核对",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "name": "image26.png"
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 9,
+      "local_id": 9,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "用十进制记数法表示正整数，如：$365=300+60+5=3\\times10^2+6\\times10^1+5$，用二进制记数法来表示正整数，如：$5=4+1=1\\times2^2+0\\times2^1+1$，记作：$5=(101)_2,14=8+4+2=1\\times2^3+1\\times2^2+1\\times2^1+0\\times1$，记作：$14=(1110)_2$，则$(1010110)_2$表示数（　　）",
+      "answer": "C",
+      "explanation": "$(1010110)_2=1\\times2^6+0\\times2^5+1\\times2^4+0\\times2^3+1\\times2^2+1\\times2^1+0\\times1=86$。",
+      "round": 3,
+      "_source_question_number": "10",
+      "_source_mother_numbers": [
+        10
+      ],
+      "_source_paragraphs": [
+        24,
+        25
+      ],
+      "_raw_excerpt": "10. 用十进制记数法表示正整数，如：，用二进制记数法来表示正整数，如：，记作：，记作：，则表示数（　　）\nA 60\tB. 72\tC. 86\tD. 132",
+      "_native_positioned_excerpt": "10. 用十进制记数法表示正整数，如：[IMG:image32.wmf]，用二进制记数法来表示正整数，如：[IMG:image33.wmf]，记作：[IMG:image34.wmf]，记作：[IMG:image35.wmf]，则[IMG:image36.wmf]表示数（　　）\n\t\t\tA[IMG:image2.wmf] 60\tB. 72\tC. 86\tD. 132",
+      "_source_answer_excerpt": "10. 用十进制记数法表示正整数，如：[IMG:image52.wmf]，用二进制记数法来表示正整数，如：[IMG:image53.wmf]，记作：[IMG:image54.wmf]，记作：[IMG:image55.wmf]，则[IMG:image56.wmf]表示数（　　）\n\t\t\tA. 60\tB. 72\tC. 86\tD. 132\n【答案】C\n【解析】\n【分析】根据二进制记数法可以得到[IMG:image57.wmf] 然后计算即可求得．\n【详解】解：[IMG:image56.wmf]\n[IMG:image58.wmf]\n[IMG:image59.wmf]．\n故选：C．\n【点睛】本题考查了有理数的混合运算，正确理解题目中介绍的二进制是关键，主要考查了学生的自学能力．\n二．填空题（共4小题）",
+      "options": [
+        "A. 60",
+        "B. 72",
+        "C. 86",
+        "D. 132"
+      ],
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 10,
+      "local_id": 10,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "如果将「收入50元」记作「+50元」，那么「﹣20元」表示____．",
+      "answer": "支出20元",
+      "explanation": "收入为正，支出为负，所以表示支出20元。",
+      "round": 1,
+      "_source_question_number": "11",
+      "_source_mother_numbers": [
+        11
+      ],
+      "_source_paragraphs": [
+        27
+      ],
+      "_raw_excerpt": "11. 如果将“收入50元”记作“+50元”，那么“﹣20元”表示__________．",
+      "_native_positioned_excerpt": "11. 如果将“收入50元”记作“+50元”，那么“﹣20元”表示__________．",
+      "_source_answer_excerpt": "11. 如果将“收入50元”记作“+50元”，那么“﹣20元”表示__________．\n【答案】支出20元；\n【解析】\n【分析】根据表示相反意义的量的概念进行求解,因为题目条件中规定收入表示正,则支出表示负,若收入50元记作+50元,则﹣20元表示支出20元.\n【详解】因为收入50元记作+50元,即规定收入表示正,则支出表示负,\n所以﹣20元表示支出20元,\n故答案为: 支出20元.\n【点睛】本题主要考查表示相反意义的量,解决本题的关键是要熟练掌握表示相反意义的量.",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 11,
+      "local_id": 11,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "比较大小：$-1\\frac27$____$-1\\frac13$.",
+      "answer": ">",
+      "explanation": "$|-1\\frac27|=\\frac{27}{21}<\\frac{28}{21}=|-1\\frac13|$，负数绝对值小者大。",
+      "round": 2,
+      "_source_question_number": "12",
+      "_source_mother_numbers": [
+        12
+      ],
+      "_source_paragraphs": [
+        28
+      ],
+      "_raw_excerpt": "12. 比较大小：_____.",
+      "_native_positioned_excerpt": "12. 比较大小：[IMG:image37.wmf]_____[IMG:image38.wmf].",
+      "_source_answer_excerpt": "12. 比较大小：[IMG:image60.wmf]_____[IMG:image61.wmf].\n【答案】>\n【解析】\n【分析】根据两个负数比较大小，其绝对值大的反而小即可比较[IMG:image60.wmf]和[IMG:image61.wmf]，先化简符号，再根据正数都大于负数比较即可．\n【详解】解：∵[IMG:image62.wmf]，[IMG:image63.wmf]，[IMG:image64.wmf]，\n∴[IMG:image65.wmf]，\n故答案为：[IMG:image66.wmf]．\n【点睛】此题考查有理数的大小比较的应用，解题关键在于掌握正数都大于0，负数都小于0，正数都大于负数，两个负数比较大小，其绝对值大的反而小．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 12,
+      "local_id": 12,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "$a$是最小的正整数，$b$是最小的非负数，$m$表示大于$-4$且小于3的整数的个数，则$a-b+m=$____.",
+      "answer": "7",
+      "explanation": "$a=1,b=0$，符合条件的整数$-3,-2,-1,0,1,2$共6个，所以$1-0+6=7$。",
+      "round": 2,
+      "_source_question_number": "13",
+      "_source_mother_numbers": [
+        13
+      ],
+      "_source_paragraphs": [
+        29
+      ],
+      "_raw_excerpt": "13. a是最小的正整数，b是最小的非负数，m表示大于-4且小于3的整数的个数，则a-b+m=_____.",
+      "_native_positioned_excerpt": "13. a是最小的正整数，b是最小的非负数，m表示大于-4且小于3的整数的个数，则a-b+m=_____.",
+      "_source_answer_excerpt": "13. a是最小的正整数，b是最小的非负数，m表示大于-4且小于3的整数的个数，则a-b+m=_____.\n【答案】7\n【解析】\n【详解】根据题意，得a=1，b=0，m=6，则a-b+m=1-0+6=7.\n故答案是7.",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 13,
+      "local_id": 13,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "定义新运算：$a\\bigstar b=a^b+1$，如$2\\bigstar3=2^3+1$．当$m=-4$，$n=3$时，式子$m\\bigstar2+n\\bigstar3$的值为____．",
+      "answer": "45",
+      "explanation": "$m\\bigstar2+n\\bigstar3=(-4)^2+1+3^3+1=16+1+27+1=45$。",
+      "round": 2,
+      "_source_question_number": "14",
+      "_source_mother_numbers": [
+        14
+      ],
+      "_source_paragraphs": [
+        30
+      ],
+      "_raw_excerpt": "14. 定义新运算：，如．当，时，式子的值为______．",
+      "_native_positioned_excerpt": "14. 定义新运算：[IMG:image39.wmf]，如[IMG:image40.wmf]．当[IMG:image41.wmf]，[IMG:image42.wmf]时，式子[IMG:image43.wmf]的值为______．",
+      "_source_answer_excerpt": "14. 定义新运算：[IMG:image67.wmf]，如[IMG:image68.wmf]．当[IMG:image69.wmf]，[IMG:image70.wmf]时，式子[IMG:image71.wmf]的值为______．\n【答案】45\n【解析】\n【分析】根据题目中给出的信息，列式计算即可．\n【详解】解：[IMG:image72.wmf]\n[IMG:image73.wmf]\n[IMG:image74.wmf]\n[IMG:image75.wmf]．\n故答案为：45．\n【点睛】本题主要考查了新定义运算，解题的关键是理解题意，列出代数式，准确计算．",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 14,
+      "local_id": 14,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "为了求$1+3+3^2+3^3+\\cdots+3^{100}$的值，可令$M=1+3+3^2+3^3+\\cdots+3^{100}$，则$3M=3+3^2+3^3+\\cdots+3^{100}+3^{101}$，因此，$3M-M=3^{101}-1$，所以$M=\\frac{3^{101}-1}{2}$ ，即$1+3+3^2+3^3+\\cdots+3^{100}=\\frac{3^{101}-1}{2}$，仿照以上推理计算：$1+5+5^2+\\cdots+5^{2015}$的值是____．",
+      "answer": "$(5^{2016}-1)/4$",
+      "explanation": "设原式为$M$，则$5M-M=5^{2016}-1$，所以$M=\\frac{5^{2016}-1}{4}$。",
+      "round": 3,
+      "_source_question_number": "15",
+      "_source_mother_numbers": [
+        15
+      ],
+      "_source_paragraphs": [
+        31
+      ],
+      "_raw_excerpt": "15. 为了求的值，可令，则，因此，，所以 ，即，仿照以上推理计算：的值是_____．",
+      "_native_positioned_excerpt": "15. 为了求[IMG:image44.wmf]的值，可令[IMG:image45.wmf]，则[IMG:image46.wmf]，因此，[IMG:image47.wmf]，所以[IMG:image48.wmf] ，即[IMG:image49.wmf]，仿照以上推理计算：[IMG:image50.wmf]的值是_____．",
+      "_source_answer_excerpt": "15. 为了求[IMG:image76.wmf]的值，可令[IMG:image77.wmf]，则[IMG:image78.wmf]，因此，[IMG:image79.wmf]，所以[IMG:image80.wmf] ，即[IMG:image81.wmf]，仿照以上推理计算：[IMG:image82.wmf]的值是_____．\n【答案】[IMG:image83.wmf]\n【解析】\n【分析】根据题干提示的信息进行计算即可．\n【详解】解：设[IMG:image84.wmf]，\n则[IMG:image85.wmf]，\n两式相减得：[IMG:image86.wmf]，\n则[IMG:image87.wmf] ．\n故答案为：[IMG:image83.wmf] ．\n【点睛】本题考查的是有理数的乘方的含义，新定义运算的理解，理解运算方法是解本题的关键．\n三．解答题（共7小题）",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 15,
+      "local_id": 15,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "计算：\n1. $-9+5-(-12)+(-3)$；",
+      "answer": "5",
+      "explanation": "$-9+5+12-3=5$。",
+      "round": 2,
+      "_source_question_number": "16(1)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 1,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 16,
+      "local_id": 16,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n2. $-4+(-2)^2\\times(-3)$；",
+      "answer": "-16",
+      "explanation": "$-4+4\\times(-3)=-16$。",
+      "round": 2,
+      "_source_question_number": "16(2)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 2,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 17,
+      "local_id": 17,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n3. $-56\\div(-8)+81\\times(-\\frac19)$；",
+      "answer": "-2",
+      "explanation": "$7-9=-2$。",
+      "round": 2,
+      "_source_question_number": "16(3)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 3,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 18,
+      "local_id": 18,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "计算：\n4. $(\\frac79+\\frac7{18}-0.75)\\times(-36)$；",
+      "answer": "-15",
+      "explanation": "$-28-14+27=-15$。",
+      "round": 2,
+      "_source_question_number": "16(4)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 4,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 19,
+      "local_id": 19,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n5. $(-1)^{2021}+1\\frac15\\times|-2-3|-4\\div(-2)$；",
+      "answer": "7",
+      "explanation": "$-1+\\frac65\\times5+2=7$。",
+      "round": 2,
+      "_source_question_number": "16(5)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 5,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 20,
+      "local_id": 20,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘方",
+      "content": "计算：\n6. $-4^2\\div(-4)\\times\\frac14-0.25\\times(-12)-|-5|$．",
+      "answer": "-1",
+      "explanation": "$-16\\div(-4)\\times\\frac14-\\frac14\\times(-12)-5=1+3-5=-1$。",
+      "round": 2,
+      "_source_question_number": "16(6)",
+      "_source_mother_numbers": [
+        16
+      ],
+      "_source_paragraphs": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "_raw_excerpt": "16. 计算：\n（1）；\n（2）；\n（3）；\n（4）；\n（5）；\n（6）．",
+      "_native_positioned_excerpt": "16. 计算：\n（1）[IMG:image51.wmf]；\n（2）[IMG:image52.wmf]；\n（3）[IMG:image53.wmf]；\n（4）[IMG:image54.wmf]；\n（5）[IMG:image55.wmf]；\n（6）[IMG:image56.wmf]．",
+      "_source_answer_excerpt": "16. 计算：\n（1）[IMG:image88.wmf]；\n（2）[IMG:image89.wmf]；\n（3）[IMG:image90.wmf]；\n（4）[IMG:image91.wmf]；\n（5）[IMG:image92.wmf]；\n（6）[IMG:image93.wmf]．\n【答案】（1）5    （2）[IMG:image94.wmf]    \n（3）[IMG:image95.wmf]    \n（4）[IMG:image96.wmf]    \n（5）7    （6）[IMG:image97.wmf]\n【解析】\n【分析】（1）先化简，再计算加减法；\n（2）先算乘方，再算乘发，最后算加法；\n（3）先算乘除，后算加法；\n（4）根据乘法分配律计算；\n（5）先算乘方，再算乘除法，最后算加减法；如果有括号，要先做括号内的运算；\n（6）将除法变为乘法，再根据乘法分配律计算．\n【小问1详解】\n解：[IMG:image88.wmf]\n[IMG:image98.wmf]\n[IMG:image99.wmf]\n[IMG:image100.wmf]；\n【小问2详解】\n解：[IMG:image89.wmf]\n[IMG:image101.wmf]\n[IMG:image102.wmf]\n[IMG:image103.wmf]；\n【小问3详解】\n解：[IMG:image90.wmf]\n[IMG:image104.wmf]\n[IMG:image105.wmf]；\n[IMG:image14.wmf]小问4详解】\n解：[IMG:image91.wmf]\n[IMG:image106.wmf]\n[IMG:image107.wmf]\n[IMG:image108.wmf]；\n【小问5详解】\n解：[IMG:image92.wmf]\n[IMG:image109.wmf][IMG:image110.wmf][IMG:image111.wmf]\n[IMG:image112.wmf]\n[IMG:image113.wmf]；\n【小问6详解】\n解：[IMG:image93.wmf]\n[IMG:image114.wmf][IMG:image115.wmf][IMG:image116.wmf][IMG:image115.wmf][IMG:image117.wmf]\n[IMG:image118.wmf]\n[IMG:image119.wmf]．\n【点睛】本题考查了有理数的混合运算，有理数混合运算顺序：先算乘方，再算乘除，最后算加减；同级运算，应按从左到右的顺序进行计算；如果有括号，要先做括号内的运算．进行有理数的混合运算时，注意各个运算律的运用，使运算过程得到简化．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q16",
+      "group_order": 6,
+      "_common_prefix_raw": "计算：",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 21,
+      "local_id": 21,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/数轴",
+      "content": "在数轴上表示出下列各数：$-3\\frac13,-(-5),|-2.5|,-\\frac53,0$，并用「<」号将各数连接起来．",
+      "answer": "$-3\\frac13<-\\frac53<0<|-2.5|<-(-5)$，数轴上依次标出这些数。",
+      "explanation": "家长审核要点：必须画出数轴并标出五个数，还须按题意用小于号连接。坐标分别为$-\\frac{10}3,-\\frac53,0,2.5,5$；顺序$-3\\frac13<-\\frac53<0<|-2.5|<-(-5)$。",
+      "round": 2,
+      "_source_question_number": "18",
+      "_source_mother_numbers": [
+        18
+      ],
+      "_source_paragraphs": [
+        47
+      ],
+      "_raw_excerpt": "18. 在数轴上表示出下列各数：，并用“<”号将各数连接起来．",
+      "_native_positioned_excerpt": "18. 在数轴上表示出下列各数：[IMG:image58.wmf]，并用“<”号将各数连接起来．",
+      "_source_answer_excerpt": "18. 在数轴上表示出下列各数：[IMG:image126.wmf]，并用“<”号将各数连接起来．\n【答案】数轴见解析，[IMG:image127.wmf]\n【解析】\n【分析】画出数轴，在数轴上找出点并标上数即可，再根据有理数从小到大用“<”号将各数连接起来即可．\n【详解】解：[IMG:image128.wmf]，[IMG:image129.wmf]，数轴如下，\n[IMG:image130.png]\n用“<”号将各数连接起来如下：\n[IMG:image127.wmf]，\n【点睛】此题考查了数轴上表示有理数、有理数比较大小等知识，准确地把有理数表示在数轴上是解题的关键．",
+      "_parent_review_criteria": "家长审核要点：必须画出数轴并标出五个数，还须按题意用小于号连接。坐标分别为$-\\frac{10}3,-\\frac53,0,2.5,5$；顺序$-3\\frac13<-\\frac53<0<|-2.5|<-(-5)$。",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 22,
+      "local_id": 22,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数加减",
+      "content": "2012年「十·一」黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n| 日期 | 1日 | 2日 | 3日 | 4日 | 5日 | 6日 | 7日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 人数变化单位：千人 | 1.6 | 0.8 | 0.4 | $-0.4$ | $-0.8$ | 0.2 | $-1.2$ |\n若9月30日的游客人数为3千人，求这7天的游客总人数是多少千人？",
+      "answer": "34.2千人",
+      "explanation": "各天人数为$4.6,5.4,5.8,5.4,4.6,4.8,3.6$千人，合计34.2千人。",
+      "round": 2,
+      "_source_question_number": "19(2)",
+      "_source_mother_numbers": [
+        19
+      ],
+      "_source_paragraphs": [
+        48,
+        49,
+        50
+      ],
+      "_raw_excerpt": "19. 2012年“十·一”黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n（1）请判断七天内游客人数最多的是哪天？最少的是哪天？它们相差多少千人？\n（2）若9月30日的游客人数为3千人，求这7天的游客总人数是多少千人？",
+      "_native_positioned_excerpt": "19. 2012年“十·一”黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n（1）请判断七天内游客人数最多的是哪天？最少的是哪天？它们相差多少千人？\n（2）若9月30日的游客人数为3千人，求这7天的游客总人数是多少千人？",
+      "_source_answer_excerpt": "19. 2012年“十·一”黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n（1）请判断七天内游客人数最多的是哪天？最少的是哪天？它们相差多少千人？\n（2）若9月30日的游客人数为3千人，求这7天的游客总人数是多少千人？\n【答案】（1）最多的是7月3日．最少的是7月7日，相差2.2千人；（2）34.2千人\n【解析】\n【分析】（1）分别计算出每天的人数，即可作出判断；（2）根据（1），将7天的游客人数相加即可．\n【详解】解：（1）设9月30日的人数是a，则1日的人数：a+1.6；2日的人数是：a+1.6+0.8=a+2.4；3日的人数是：a+2.4+0.4=a+2.8；4日的人数是a+2.8-0.4=a+2.4；5日的人数是：a+2.4-0.8=a+1.6；6日的人数是：a+1.6+0.2=a+1.8；7日的人数是：a+1.8-1.2=a+0.6．故七天内游客人数最多的是7月3日．最少的是7月7日．它们相差（a+2.8）-（a+0.6）=2.2千人；（2）（a+1.6）+（a+2.4）+（a+2.8）+（a+2.4）+（a+1.6）+（a+1.8）+（a+0.6）=7a+13.2当a=3时，7a+13.2=34.2．所以这7天的游客总人数是34.2千人．\n【点睛】此题考查了正负数的意义，正确理解表中数据的含义，正确计算出每天的人数是解题的关键．",
+      "_common_prefix_raw": "2012年「十·一」黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n| 日期 | 1日 | 2日 | 3日 | 4日 | 5日 | 6日 | 7日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 人数变化单位：千人 | 1.6 | 0.8 | 0.4 | $-0.4$ | $-0.8$ | 0.2 | $-1.2$ |",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 23,
+      "local_id": 23,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/正数与负数",
+      "content": "某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n| 星期 | 一 | 二 | 三 | 四 | 五 | 六 | 日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 增减 | $+5$ | $-2$ | $-4$ | $+13$ | $-6$ | $+6$ | $-3$ |\n1. 根据记录的数据，该厂生产风筝最多的一天是星期____；",
+      "answer": "四",
+      "explanation": "增产13只最多，故星期四生产最多。",
+      "round": 2,
+      "_source_question_number": "20(1)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "_raw_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？",
+      "_native_positioned_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？",
+      "_source_answer_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？\n【答案】（1）四    （2）该厂工人这一周的工资总额是14225元\n【解析】\n【分析】（1）根据正负数的大小比较方法比较出记录中最大数即可判断；\n（2）根据“每周计件工资制”的方法列式计算解答即可．\n【小问1详解】\n解：（1）∵[IMG:image138.wmf]，\n∴该厂生产风筝最多的一天是星期四．\n故答案为：四；\n【小问2详解】\n解：[IMG:image139.wmf]（元），\n答：该厂工人这一周的工资总额是14225元．\n【点睛】此题考查了正数和负数以及有理数的混合运算，正确列出算式并掌握相关运算法则是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q20",
+      "group_order": 1,
+      "_common_prefix_raw": "某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n| 星期 | 一 | 二 | 三 | 四 | 五 | 六 | 日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 增减 | $+5$ | $-2$ | $-4$ | $+13$ | $-6$ | $+6$ | $-3$ |",
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 24,
+      "local_id": 24,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n| 星期 | 一 | 二 | 三 | 四 | 五 | 六 | 日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 增减 | $+5$ | $-2$ | $-4$ | $+13$ | $-6$ | $+6$ | $-3$ |\n2. 该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？",
+      "answer": "14225元",
+      "explanation": "超额$5-2-4+13-6+6-3=9$只，工资$700\\times20+9\\times(20+5)=14225$元。",
+      "round": 2,
+      "_source_question_number": "20(2)",
+      "_source_mother_numbers": [
+        20
+      ],
+      "_source_paragraphs": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "_raw_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？",
+      "_native_positioned_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？",
+      "_source_answer_excerpt": "20. 某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n\n（1）根据记录的数据，该厂生产风筝最多的一天是星期 　   　；\n（2）该厂实行每周计件工资制，每生产一只风筝可得20元，若超额完成任务，则超过部分每只另奖5元；少生产一只扣4元，那么该厂工人这一周的工资总额是多少元？\n【答案】（1）四    （2）该厂工人这一周的工资总额是14225元\n【解析】\n【分析】（1）根据正负数的大小比较方法比较出记录中最大数即可判断；\n（2）根据“每周计件工资制”的方法列式计算解答即可．\n【小问1详解】\n解：（1）∵[IMG:image138.wmf]，\n∴该厂生产风筝最多的一天是星期四．\n故答案为：四；\n【小问2详解】\n解：[IMG:image139.wmf]（元），\n答：该厂工人这一周的工资总额是14225元．\n【点睛】此题考查了正数和负数以及有理数的混合运算，正确列出算式并掌握相关运算法则是解答本题的关键．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q20",
+      "group_order": 2,
+      "_common_prefix_raw": "某风筝加工厂计划一周生产某种型号的风筝700只，平均每天生产100只，但由于种种原因，实际每天生产量与计划量相比有出入．下表是某周的生产情况（增产记为正、减产记为负）；\n| 星期 | 一 | 二 | 三 | 四 | 五 | 六 | 日 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 增减 | $+5$ | $-2$ | $-4$ | $+13$ | $-6$ | $+6$ | $-3$ |",
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 25,
+      "local_id": 25,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "请先阅读下列一组内容，然后解答问题：\n因为：$\\frac1{1\\times2}=1-\\frac12,\\frac1{2\\times3}=\\frac12-\\frac13,\\frac1{3\\times4}=\\frac13-\\frac14\\cdots\\frac1{9\\times10}=\\frac19-\\frac1{10}$\n所以：$\\frac1{1\\times2}+\\frac1{2\\times3}+\\frac1{3\\times4}+\\cdots+\\frac1{9\\times10}$\n$=(1-\\frac12)+(\\frac12-\\frac13)+(\\frac13-\\frac14)+\\cdots+(\\frac19-\\frac1{10})$\n$=1-\\frac12+\\frac12-\\frac13+\\frac13-\\frac14+\\cdots+\\frac19-\\frac1{10}$\n$=1-\\frac1{10}=\\frac9{10}$\n1. 计算：$\\frac1{1\\times2}+\\frac1{2\\times3}+\\frac1{3\\times4}+\\cdots+\\frac1{2019\\times2020}$",
+      "answer": "2019/2020",
+      "explanation": "$1-\\frac1{2020}=\\frac{2019}{2020}$。",
+      "round": 3,
+      "_source_question_number": "21(1)",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "_raw_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：\n所以：\n \n \n\n计算：①                 ②",
+      "_native_positioned_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：[IMG:image65.wmf]\n所以：[IMG:image66.wmf]\n[IMG:image67.wmf] \n[IMG:image68.wmf] \n[IMG:image69.wmf]\n计算：①[IMG:image70.wmf]                 ②[IMG:image71.wmf]",
+      "_source_answer_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：[IMG:image140.wmf]\n所以：[IMG:image141.wmf]\n[IMG:image142.wmf] \n[IMG:image143.wmf] \n[IMG:image144.wmf]\n计算：①[IMG:image145.wmf]                 ②[IMG:image146.wmf]\n【答案】①[IMG:image147.wmf]②[IMG:image148.wmf]\n【解析】\n【分析】①根据给出的例子列出式子进行计算即可；\n②由[IMG:image149.wmf]，[IMG:image150.wmf]…，找到规律进行计算即可.\n【详解】①[IMG:image145.wmf]\n[IMG:image151.wmf]\n=1-[IMG:image152.wmf]\n=[IMG:image147.wmf]\n②∵[IMG:image149.wmf]，[IMG:image150.wmf]…，\n∴[IMG:image146.wmf]\n=[IMG:image153.wmf]+[IMG:image154.wmf]+…+[IMG:image155.wmf]\n=[IMG:image156.wmf]\n=[IMG:image157.wmf]\n=[IMG:image158.wmf]\n=[IMG:image148.wmf]\n【点睛】此题主要考查有理数的计算，解题的关键是根据题意找到规律进行求解.",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q21",
+      "group_order": 1,
+      "_common_prefix_raw": "请先阅读下列一组内容，然后解答问题：\n因为：$\\frac1{1\\times2}=1-\\frac12,\\frac1{2\\times3}=\\frac12-\\frac13,\\frac1{3\\times4}=\\frac13-\\frac14\\cdots\\frac1{9\\times10}=\\frac19-\\frac1{10}$\n所以：$\\frac1{1\\times2}+\\frac1{2\\times3}+\\frac1{3\\times4}+\\cdots+\\frac1{9\\times10}$\n$=(1-\\frac12)+(\\frac12-\\frac13)+(\\frac13-\\frac14)+\\cdots+(\\frac19-\\frac1{10})$\n$=1-\\frac12+\\frac12-\\frac13+\\frac13-\\frac14+\\cdots+\\frac19-\\frac1{10}$\n$=1-\\frac1{10}=\\frac9{10}$",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 26,
+      "local_id": 26,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "请先阅读下列一组内容，然后解答问题：\n因为：$\\frac1{1\\times2}=1-\\frac12,\\frac1{2\\times3}=\\frac12-\\frac13,\\frac1{3\\times4}=\\frac13-\\frac14\\cdots\\frac1{9\\times10}=\\frac19-\\frac1{10}$\n所以：$\\frac1{1\\times2}+\\frac1{2\\times3}+\\frac1{3\\times4}+\\cdots+\\frac1{9\\times10}$\n$=(1-\\frac12)+(\\frac12-\\frac13)+(\\frac13-\\frac14)+\\cdots+(\\frac19-\\frac1{10})$\n$=1-\\frac12+\\frac12-\\frac13+\\frac13-\\frac14+\\cdots+\\frac19-\\frac1{10}$\n$=1-\\frac1{10}=\\frac9{10}$\n2. 计算：$\\frac1{1\\times3}+\\frac1{3\\times5}+\\frac1{5\\times7}+\\cdots+\\frac1{49\\times51}$",
+      "answer": "25/51",
+      "explanation": "每项为$\\frac12(\\frac1{2n-1}-\\frac1{2n+1})$，相加得$\\frac12(1-\\frac1{51})=\\frac{25}{51}$。",
+      "round": 3,
+      "_source_question_number": "21(2)",
+      "_source_mother_numbers": [
+        21
+      ],
+      "_source_paragraphs": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "_raw_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：\n所以：\n \n \n\n计算：①                 ②",
+      "_native_positioned_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：[IMG:image65.wmf]\n所以：[IMG:image66.wmf]\n[IMG:image67.wmf] \n[IMG:image68.wmf] \n[IMG:image69.wmf]\n计算：①[IMG:image70.wmf]                 ②[IMG:image71.wmf]",
+      "_source_answer_excerpt": "21. 请先阅读下列一组内容，然后解答问题：\n因为：[IMG:image140.wmf]\n所以：[IMG:image141.wmf]\n[IMG:image142.wmf] \n[IMG:image143.wmf] \n[IMG:image144.wmf]\n计算：①[IMG:image145.wmf]                 ②[IMG:image146.wmf]\n【答案】①[IMG:image147.wmf]②[IMG:image148.wmf]\n【解析】\n【分析】①根据给出的例子列出式子进行计算即可；\n②由[IMG:image149.wmf]，[IMG:image150.wmf]…，找到规律进行计算即可.\n【详解】①[IMG:image145.wmf]\n[IMG:image151.wmf]\n=1-[IMG:image152.wmf]\n=[IMG:image147.wmf]\n②∵[IMG:image149.wmf]，[IMG:image150.wmf]…，\n∴[IMG:image146.wmf]\n=[IMG:image153.wmf]+[IMG:image154.wmf]+…+[IMG:image155.wmf]\n=[IMG:image156.wmf]\n=[IMG:image157.wmf]\n=[IMG:image158.wmf]\n=[IMG:image148.wmf]\n【点睛】此题主要考查有理数的计算，解题的关键是根据题意找到规律进行求解.",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q21",
+      "group_order": 2,
+      "_common_prefix_raw": "请先阅读下列一组内容，然后解答问题：\n因为：$\\frac1{1\\times2}=1-\\frac12,\\frac1{2\\times3}=\\frac12-\\frac13,\\frac1{3\\times4}=\\frac13-\\frac14\\cdots\\frac1{9\\times10}=\\frac19-\\frac1{10}$\n所以：$\\frac1{1\\times2}+\\frac1{2\\times3}+\\frac1{3\\times4}+\\cdots+\\frac1{9\\times10}$\n$=(1-\\frac12)+(\\frac12-\\frac13)+(\\frac13-\\frac14)+\\cdots+(\\frac19-\\frac1{10})$\n$=1-\\frac12+\\frac12-\\frac13+\\frac13-\\frac14+\\cdots+\\frac19-\\frac1{10}$\n$=1-\\frac1{10}=\\frac9{10}$",
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r1_candidate_01未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 27,
+      "local_id": 27,
+      "type": "fill",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．\n1. 数轴上有理数$-10$与$-5$对应的两点之间的距离等于____；",
+      "answer": "5",
+      "explanation": "$|-10-(-5)|=5$。",
+      "round": 2,
+      "_source_question_number": "22(1)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "_raw_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；……\n如图，在数轴上有理数对应的点为点，有理数对应的点为点，，两点之间的距离表示为或，记为．\n    \n（1）数轴上有理数与对应的两点之间的距离等于 　   　；\n（2）数轴上有理数与对应的两点之间的距离用含的式子表示为 　        　；\n（3）若数轴上有理数与对应的两点，之间的距离，则等于 　       　；\n（4）如图2，点，，是数轴上的三点，点表示的数为，点表示的数为，动点表示的数为．若点在点，之间，则　   　；若，则　       　；",
+      "_native_positioned_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image72.wmf]与[IMG:image73.wmf]对应的两点之间的距离为[IMG:image74.wmf]；\n在数轴上，有理数[IMG:image75.wmf]与[IMG:image76.wmf]对应的两点之间的距离为[IMG:image77.wmf]；\n在数轴上，有理数[IMG:image76.wmf]与[IMG:image72.wmf]对应的两点之间的距离为[IMG:image78.wmf]；\n在数轴上，有理数[IMG:image79.wmf]与[IMG:image80.wmf]对应的两点之间的距离为[IMG:image81.wmf]；……\n如图[IMG:image73.wmf]，在数轴上有理数[IMG:image24.wmf]对应的点为点[IMG:image82.wmf]，有理数[IMG:image25.wmf]对应的点为点[IMG:image83.wmf]，[IMG:image82.wmf]，[IMG:image83.wmf]两点之间的距离表示为[IMG:image84.wmf]或[IMG:image85.wmf]，记为[IMG:image86.wmf]．\n[IMG:image87.png]  [IMG:image88.png]  \n（1）数轴上有理数[IMG:image89.wmf]与[IMG:image80.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image90.wmf]与[IMG:image80.wmf]对应的两点之间的距离用含[IMG:image90.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image90.wmf]与[IMG:image91.wmf]对应的两点[IMG:image82.wmf]，[IMG:image83.wmf]之间的距离[IMG:image92.wmf]，则[IMG:image90.wmf]等于 　       　；\n（4）如图2，点[IMG:image93.wmf]，[IMG:image94.wmf]，[IMG:image95.wmf]是数轴上的三点，点[IMG:image93.wmf]表示的数为[IMG:image96.wmf]，点[IMG:image94.wmf]表示的数为[IMG:image76.wmf]，动点[IMG:image95.wmf]表示的数为[IMG:image90.wmf]．若点[IMG:image95.wmf]在点[IMG:image93.wmf]，[IMG:image94.wmf]之间，则[IMG:image97.wmf]　   　；若[IMG:image98.wmf]，则[IMG:image99.wmf]　       　；",
+      "_source_answer_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image159.wmf]与[IMG:image160.wmf]对应的两点之间的距离为[IMG:image161.wmf]；\n在数轴上，有理数[IMG:image162.wmf]与[IMG:image95.wmf]对应的两点之间的距离为[IMG:image163.wmf]；\n在数轴上，有理数[IMG:image95.wmf]与[IMG:image159.wmf]对应的两点之间的距离为[IMG:image164.wmf]；\n在数轴上，有理数[IMG:image165.wmf]与[IMG:image166.wmf]对应的两点之间的距离为[IMG:image167.wmf]；……\n如图[IMG:image160.wmf]，在数轴上有理数[IMG:image35.wmf]对应的点为点[IMG:image168.wmf]，有理数[IMG:image36.wmf]对应的点为点[IMG:image169.wmf]，[IMG:image168.wmf]，[IMG:image169.wmf]两点之间的距离表示为[IMG:image170.wmf]或[IMG:image171.wmf]，记为[IMG:image172.wmf]．\n[IMG:image173.png]  [IMG:image174.png]  \n（1）数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于 　       　；\n（4）如图2，点[IMG:image178.wmf]，[IMG:image179.wmf]，[IMG:image180.wmf]是数轴上的三点，点[IMG:image178.wmf]表示的数为[IMG:image181.wmf]，点[IMG:image179.wmf]表示的数为[IMG:image95.wmf]，动点[IMG:image180.wmf]表示的数为[IMG:image176.wmf]．若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image182.wmf]　   　；若[IMG:image183.wmf]，则[IMG:image184.wmf]　       　；\n【答案】（1）5    （2）[IMG:image185.wmf]    \n（3）[IMG:image160.wmf]或[IMG:image186.wmf]    \n（4）[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]\n【解析】\n【分析】（1）根据绝对值的定义：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image185.wmf]；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]；\n（4）若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]；\n【小问1详解】\n解：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]，\n故答案为[IMG:image162.wmf]；\n[IMG:image14.wmf]小问2详解】\n解：数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image191.wmf]，\n故答案为：[IMG:image192.wmf]；\n【小问3详解】\n解：[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，\n∴[IMG:image193.wmf]\n解得[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]，\n故答案为[IMG:image160.wmf]或[IMG:image186.wmf]；\n【小问4详解】\n解：若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；\n若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]，\n故答案为：[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]；\n【点睛】本题考查的是绝对值的定义，涉及到数轴、代数式等知识，难度较大．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q22",
+      "group_order": 1,
+      "_common_prefix_raw": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．",
+      "image_data": "data:image/png;base64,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ERERERFZKivg6bn7Pbn7/UVKJzTh8d26H98uOrVjLmnC9r0OdC7JYavc/YAipX+OrZeQp/TRbpJRxcsHV1G4vzx3/3Hufm/hflWe0iWF+3V5Smc23Q9Ck06IiIiIiMw5urItMs2a8PjM/RjgmdEZuz+M2ZXAae2yPAVNTTxlcvf9gFfRqaOWLbE4gCoiLhqu64/MeHDSTzLAh2CDhZ2hE3fTqYEw0HUQRERERETmKiW/RGbGUAEb1J2hd9Vw52T7LnSyPdUSS58BqELFQUVERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERGR2asJjgVWneTPrFSntAeTTvB0RERERERGRaWe9DkBEll3u/n/AGnVVfXQEbp+GTViR0muJOIKIz7fq+qPAg9OwHREREREREZEZoeSXyCySu/+fmR0REQuA+RM0y4B1gTuBWIHNrGtma0TEgwEvG66q01cwXBERERERERERkWWXu/9fkVLkKX0KaIx3a7q/IHcfLty/1oCnTNRuglueu3+uSCkK99PoJNJEREREREREZq3U6wBEZIVUwMg4z6cM9sOsEfBkGo0GIyPjtcvo9ApbsmeYdddNdHqW1VMZtIiIiIiIiMhMU68OkTkkh0cHPCsiRoj475GRkT+M167p/sI8y14LNKdy8w14Wu5+SoJdp3C9IiIiIiIiIitMPb9E5pJG47kWsSURt4TZ7kVKO4/bLuLIMBvKU9quXZZHA+VKbDVL8NTk/oaAQ8ysmbmfT1WtxCpFREREZIw8wU4lXMT4vf9X2hBsFu57t6rq28BD07ENEZFeUfJLZO7YjIjXRkRlcG5EXBrjDGvM4HkBawIjRGwGrMHExfMnU+TuzwJeDeyN2TzTJBoiIiIi02GVlNIJKeI2quoLFTwwxeu3cD8y4KDc/d/aVfUe4I4p3oaISM8o+SUyRzRTOoyIDYHvh9njh8vy7cDtY9vksGWk9F4DiDi9VVVvBO5ewU2uYXAg8P2AGwNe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",
+      "_image_verified": true,
+      "_image_verified_note": "原图1和图2按原左右顺序原像素拼接，逐块重开像素equal",
+      "_image_composition": {
+        "output": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/pinganli_upper_20261205/q22_original_join.png",
+        "source_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "parts": [
+          {
+            "name": "image87.png",
+            "x": 0,
+            "y": 0,
+            "width": 548,
+            "height": 149,
+            "sha1": "6bed156b8eba137e8dd9fd75f6ac197a8e426d7a"
+          },
+          {
+            "name": "image88.png",
+            "x": 548,
+            "y": 0,
+            "width": 667,
+            "height": 154,
+            "sha1": "2a12216a25605bb4ba276819746e43122f7f33c4"
+          }
+        ],
+        "mode": "RGBA",
+        "pixel_exact": true
+      },
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R1；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 28,
+      "local_id": 28,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．\n2. 数轴上有理数$x$与$-5$对应的两点之间的距离用含$x$的式子表示为____；",
+      "answer": "$|x+5|$",
+      "explanation": "$|x-(-5)|=|x+5|$。",
+      "round": 2,
+      "_source_question_number": "22(2)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "_raw_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；……\n如图，在数轴上有理数对应的点为点，有理数对应的点为点，，两点之间的距离表示为或，记为．\n    \n（1）数轴上有理数与对应的两点之间的距离等于 　   　；\n（2）数轴上有理数与对应的两点之间的距离用含的式子表示为 　        　；\n（3）若数轴上有理数与对应的两点，之间的距离，则等于 　       　；\n（4）如图2，点，，是数轴上的三点，点表示的数为，点表示的数为，动点表示的数为．若点在点，之间，则　   　；若，则　       　；",
+      "_native_positioned_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image72.wmf]与[IMG:image73.wmf]对应的两点之间的距离为[IMG:image74.wmf]；\n在数轴上，有理数[IMG:image75.wmf]与[IMG:image76.wmf]对应的两点之间的距离为[IMG:image77.wmf]；\n在数轴上，有理数[IMG:image76.wmf]与[IMG:image72.wmf]对应的两点之间的距离为[IMG:image78.wmf]；\n在数轴上，有理数[IMG:image79.wmf]与[IMG:image80.wmf]对应的两点之间的距离为[IMG:image81.wmf]；……\n如图[IMG:image73.wmf]，在数轴上有理数[IMG:image24.wmf]对应的点为点[IMG:image82.wmf]，有理数[IMG:image25.wmf]对应的点为点[IMG:image83.wmf]，[IMG:image82.wmf]，[IMG:image83.wmf]两点之间的距离表示为[IMG:image84.wmf]或[IMG:image85.wmf]，记为[IMG:image86.wmf]．\n[IMG:image87.png]  [IMG:image88.png]  \n（1）数轴上有理数[IMG:image89.wmf]与[IMG:image80.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image90.wmf]与[IMG:image80.wmf]对应的两点之间的距离用含[IMG:image90.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image90.wmf]与[IMG:image91.wmf]对应的两点[IMG:image82.wmf]，[IMG:image83.wmf]之间的距离[IMG:image92.wmf]，则[IMG:image90.wmf]等于 　       　；\n（4）如图2，点[IMG:image93.wmf]，[IMG:image94.wmf]，[IMG:image95.wmf]是数轴上的三点，点[IMG:image93.wmf]表示的数为[IMG:image96.wmf]，点[IMG:image94.wmf]表示的数为[IMG:image76.wmf]，动点[IMG:image95.wmf]表示的数为[IMG:image90.wmf]．若点[IMG:image95.wmf]在点[IMG:image93.wmf]，[IMG:image94.wmf]之间，则[IMG:image97.wmf]　   　；若[IMG:image98.wmf]，则[IMG:image99.wmf]　       　；",
+      "_source_answer_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image159.wmf]与[IMG:image160.wmf]对应的两点之间的距离为[IMG:image161.wmf]；\n在数轴上，有理数[IMG:image162.wmf]与[IMG:image95.wmf]对应的两点之间的距离为[IMG:image163.wmf]；\n在数轴上，有理数[IMG:image95.wmf]与[IMG:image159.wmf]对应的两点之间的距离为[IMG:image164.wmf]；\n在数轴上，有理数[IMG:image165.wmf]与[IMG:image166.wmf]对应的两点之间的距离为[IMG:image167.wmf]；……\n如图[IMG:image160.wmf]，在数轴上有理数[IMG:image35.wmf]对应的点为点[IMG:image168.wmf]，有理数[IMG:image36.wmf]对应的点为点[IMG:image169.wmf]，[IMG:image168.wmf]，[IMG:image169.wmf]两点之间的距离表示为[IMG:image170.wmf]或[IMG:image171.wmf]，记为[IMG:image172.wmf]．\n[IMG:image173.png]  [IMG:image174.png]  \n（1）数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于 　       　；\n（4）如图2，点[IMG:image178.wmf]，[IMG:image179.wmf]，[IMG:image180.wmf]是数轴上的三点，点[IMG:image178.wmf]表示的数为[IMG:image181.wmf]，点[IMG:image179.wmf]表示的数为[IMG:image95.wmf]，动点[IMG:image180.wmf]表示的数为[IMG:image176.wmf]．若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image182.wmf]　   　；若[IMG:image183.wmf]，则[IMG:image184.wmf]　       　；\n【答案】（1）5    （2）[IMG:image185.wmf]    \n（3）[IMG:image160.wmf]或[IMG:image186.wmf]    \n（4）[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]\n【解析】\n【分析】（1）根据绝对值的定义：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image185.wmf]；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]；\n（4）若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]；\n【小问1详解】\n解：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]，\n故答案为[IMG:image162.wmf]；\n[IMG:image14.wmf]小问2详解】\n解：数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image191.wmf]，\n故答案为：[IMG:image192.wmf]；\n【小问3详解】\n解：[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，\n∴[IMG:image193.wmf]\n解得[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]，\n故答案为[IMG:image160.wmf]或[IMG:image186.wmf]；\n【小问4详解】\n解：若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；\n若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]，\n故答案为：[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]；\n【点睛】本题考查的是绝对值的定义，涉及到数轴、代数式等知识，难度较大．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q22",
+      "group_order": 2,
+      "_common_prefix_raw": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．",
+      "image_data": "data:image/png;base64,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ERERERFZKivg6bn7Pbn7/UVKJzTh8d26H98uOrVjLmnC9r0OdC7JYavc/YAipX+OrZeQp/TRbpJRxcsHV1G4vzx3/3Hufm/hflWe0iWF+3V5Smc23Q9Ck06IiIiIiMw5urItMs2a8PjM/RjgmdEZuz+M2ZXAae2yPAVNTTxlcvf9gFfRqaOWLbE4gCoiLhqu64/MeHDSTzLAh2CDhZ2hE3fTqYEw0HUQRERERETmKiW/RGbGUAEb1J2hd9Vw52T7LnSyPdUSS58BqELFQUVERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERGR2asJjgVWneTPrFSntAeTTvB0RERERERGRaWe9DkBEll3u/n/AGnVVfXQEbp+GTViR0muJOIKIz7fq+qPAg9OwHREREREREZEZoeSXyCySu/+fmR0REQuA+RM0y4B1gTuBWIHNrGtma0TEgwEvG66q01cwXBERERERERERkWWXu/9fkVLkKX0KaIx3a7q/IHcfLty/1oCnTNRuglueu3+uSCkK99PoJNJEREREREREZq3U6wBEZIVUwMg4z6cM9sOsEfBkGo0GIyPjtcvo9ApbsmeYdddNdHqW1VMZtIiIiIiIiMhMU68OkTkkh0cHPCsiRoj475GRkT+M167p/sI8y14LNKdy8w14Wu5+SoJdp3C9IiIiIiIiIitMPb9E5pJG47kWsSURt4TZ7kVKO4/bLuLIMBvKU9quXZZHA+VKbDVL8NTk/oaAQ8ysmbmfT1WtxCpFREREZIw8wU4lXMT4vf9X2hBsFu57t6rq28BD07ENEZFeUfJLZO7YjIjXRkRlcG5EXBrjDGvM4HkBawIjRGwGrMHExfMnU+TuzwJeDeyN2TzTJBoiIiIi02GVlNIJKeI2quoLFTwwxeu3cD8y4KDc/d/aVfUe4I4p3oaISM8o+SUyRzRTOoyIDYHvh9njh8vy7cDtY9vksGWk9F4DiDi9VVVvBO5ewU2uYXAg8P2AGwNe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",
+      "_image_verified": true,
+      "_image_verified_note": "原图1和图2按原左右顺序原像素拼接，逐块重开像素equal",
+      "_image_composition": {
+        "output": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/pinganli_upper_20261205/q22_original_join.png",
+        "source_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "parts": [
+          {
+            "name": "image87.png",
+            "x": 0,
+            "y": 0,
+            "width": 548,
+            "height": 149,
+            "sha1": "6bed156b8eba137e8dd9fd75f6ac197a8e426d7a"
+          },
+          {
+            "name": "image88.png",
+            "x": 548,
+            "y": 0,
+            "width": 667,
+            "height": 154,
+            "sha1": "2a12216a25605bb4ba276819746e43122f7f33c4"
+          }
+        ],
+        "mode": "RGBA",
+        "pixel_exact": true
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 29,
+      "local_id": 29,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．\n3. 若数轴上有理数$x$与$-1$对应的两点$A$，$B$之间的距离$|AB|=2$，则$x$等于____；",
+      "answer": "1或-3",
+      "explanation": "家长审核要点：$|x-(-1)|=2$，两解$x=1$或$x=-3$均须写出。",
+      "round": 2,
+      "_source_question_number": "22(3)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "_raw_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；……\n如图，在数轴上有理数对应的点为点，有理数对应的点为点，，两点之间的距离表示为或，记为．\n    \n（1）数轴上有理数与对应的两点之间的距离等于 　   　；\n（2）数轴上有理数与对应的两点之间的距离用含的式子表示为 　        　；\n（3）若数轴上有理数与对应的两点，之间的距离，则等于 　       　；\n（4）如图2，点，，是数轴上的三点，点表示的数为，点表示的数为，动点表示的数为．若点在点，之间，则　   　；若，则　       　；",
+      "_native_positioned_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image72.wmf]与[IMG:image73.wmf]对应的两点之间的距离为[IMG:image74.wmf]；\n在数轴上，有理数[IMG:image75.wmf]与[IMG:image76.wmf]对应的两点之间的距离为[IMG:image77.wmf]；\n在数轴上，有理数[IMG:image76.wmf]与[IMG:image72.wmf]对应的两点之间的距离为[IMG:image78.wmf]；\n在数轴上，有理数[IMG:image79.wmf]与[IMG:image80.wmf]对应的两点之间的距离为[IMG:image81.wmf]；……\n如图[IMG:image73.wmf]，在数轴上有理数[IMG:image24.wmf]对应的点为点[IMG:image82.wmf]，有理数[IMG:image25.wmf]对应的点为点[IMG:image83.wmf]，[IMG:image82.wmf]，[IMG:image83.wmf]两点之间的距离表示为[IMG:image84.wmf]或[IMG:image85.wmf]，记为[IMG:image86.wmf]．\n[IMG:image87.png]  [IMG:image88.png]  \n（1）数轴上有理数[IMG:image89.wmf]与[IMG:image80.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image90.wmf]与[IMG:image80.wmf]对应的两点之间的距离用含[IMG:image90.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image90.wmf]与[IMG:image91.wmf]对应的两点[IMG:image82.wmf]，[IMG:image83.wmf]之间的距离[IMG:image92.wmf]，则[IMG:image90.wmf]等于 　       　；\n（4）如图2，点[IMG:image93.wmf]，[IMG:image94.wmf]，[IMG:image95.wmf]是数轴上的三点，点[IMG:image93.wmf]表示的数为[IMG:image96.wmf]，点[IMG:image94.wmf]表示的数为[IMG:image76.wmf]，动点[IMG:image95.wmf]表示的数为[IMG:image90.wmf]．若点[IMG:image95.wmf]在点[IMG:image93.wmf]，[IMG:image94.wmf]之间，则[IMG:image97.wmf]　   　；若[IMG:image98.wmf]，则[IMG:image99.wmf]　       　；",
+      "_source_answer_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image159.wmf]与[IMG:image160.wmf]对应的两点之间的距离为[IMG:image161.wmf]；\n在数轴上，有理数[IMG:image162.wmf]与[IMG:image95.wmf]对应的两点之间的距离为[IMG:image163.wmf]；\n在数轴上，有理数[IMG:image95.wmf]与[IMG:image159.wmf]对应的两点之间的距离为[IMG:image164.wmf]；\n在数轴上，有理数[IMG:image165.wmf]与[IMG:image166.wmf]对应的两点之间的距离为[IMG:image167.wmf]；……\n如图[IMG:image160.wmf]，在数轴上有理数[IMG:image35.wmf]对应的点为点[IMG:image168.wmf]，有理数[IMG:image36.wmf]对应的点为点[IMG:image169.wmf]，[IMG:image168.wmf]，[IMG:image169.wmf]两点之间的距离表示为[IMG:image170.wmf]或[IMG:image171.wmf]，记为[IMG:image172.wmf]．\n[IMG:image173.png]  [IMG:image174.png]  \n（1）数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于 　       　；\n（4）如图2，点[IMG:image178.wmf]，[IMG:image179.wmf]，[IMG:image180.wmf]是数轴上的三点，点[IMG:image178.wmf]表示的数为[IMG:image181.wmf]，点[IMG:image179.wmf]表示的数为[IMG:image95.wmf]，动点[IMG:image180.wmf]表示的数为[IMG:image176.wmf]．若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image182.wmf]　   　；若[IMG:image183.wmf]，则[IMG:image184.wmf]　       　；\n【答案】（1）5    （2）[IMG:image185.wmf]    \n（3）[IMG:image160.wmf]或[IMG:image186.wmf]    \n（4）[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]\n【解析】\n【分析】（1）根据绝对值的定义：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image185.wmf]；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]；\n（4）若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]；\n【小问1详解】\n解：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]，\n故答案为[IMG:image162.wmf]；\n[IMG:image14.wmf]小问2详解】\n解：数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image191.wmf]，\n故答案为：[IMG:image192.wmf]；\n【小问3详解】\n解：[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，\n∴[IMG:image193.wmf]\n解得[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]，\n故答案为[IMG:image160.wmf]或[IMG:image186.wmf]；\n【小问4详解】\n解：若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；\n若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]，\n故答案为：[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]；\n【点睛】本题考查的是绝对值的定义，涉及到数轴、代数式等知识，难度较大．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q22",
+      "group_order": 3,
+      "_common_prefix_raw": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．",
+      "_parent_review_criteria": "家长审核要点：$|x-(-1)|=2$，两解$x=1$或$x=-3$均须写出。",
+      "image_data": "data:image/png;base64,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ERERERFZKivg6bn7Pbn7/UVKJzTh8d26H98uOrVjLmnC9r0OdC7JYavc/YAipX+OrZeQp/TRbpJRxcsHV1G4vzx3/3Hufm/hflWe0iWF+3V5Smc23Q9Ck06IiIiIiMw5urItMs2a8PjM/RjgmdEZuz+M2ZXAae2yPAVNTTxlcvf9gFfRqaOWLbE4gCoiLhqu64/MeHDSTzLAh2CDhZ2hE3fTqYEw0HUQRERERETmKiW/RGbGUAEb1J2hd9Vw52T7LnSyPdUSS58BqELFQUVERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERGR2asJjgVWneTPrFSntAeTTvB0RERERERGRaWe9DkBEll3u/n/AGnVVfXQEbp+GTViR0muJOIKIz7fq+qPAg9OwHREREREREZEZoeSXyCySu/+fmR0REQuA+RM0y4B1gTuBWIHNrGtma0TEgwEvG66q01cwXBERERERERERkWWXu/9fkVLkKX0KaIx3a7q/IHcfLty/1oCnTNRuglueu3+uSCkK99PoJNJEREREREREZq3U6wBEZIVUwMg4z6cM9sOsEfBkGo0GIyPjtcvo9ApbsmeYdddNdHqW1VMZtIiIiIiIiMhMU68OkTkkh0cHPCsiRoj475GRkT+M167p/sI8y14LNKdy8w14Wu5+SoJdp3C9IiIiIiIiIitMPb9E5pJG47kWsSURt4TZ7kVKO4/bLuLIMBvKU9quXZZHA+VKbDVL8NTk/oaAQ8ysmbmfT1WtxCpFREREZIw8wU4lXMT4vf9X2hBsFu57t6rq28BD07ENEZFeUfJLZO7YjIjXRkRlcG5EXBrjDGvM4HkBawIjRGwGrMHExfMnU+TuzwJeDeyN2TzTJBoiIiIi02GVlNIJKeI2quoLFTwwxeu3cD8y4KDc/d/aVfUe4I4p3oaISM8o+SUyRzRTOoyIDYHvh9njh8vy7cDtY9vksGWk9F4DiDi9VVVvBO5ewU2uYXAg8P2AGwNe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",
+      "_image_verified": true,
+      "_image_verified_note": "原图1和图2按原左右顺序原像素拼接，逐块重开像素equal",
+      "_image_composition": {
+        "output": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/pinganli_upper_20261205/q22_original_join.png",
+        "source_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "parts": [
+          {
+            "name": "image87.png",
+            "x": 0,
+            "y": 0,
+            "width": 548,
+            "height": 149,
+            "sha1": "6bed156b8eba137e8dd9fd75f6ac197a8e426d7a"
+          },
+          {
+            "name": "image88.png",
+            "x": 548,
+            "y": 0,
+            "width": 667,
+            "height": 154,
+            "sha1": "2a12216a25605bb4ba276819746e43122f7f33c4"
+          }
+        ],
+        "mode": "RGBA",
+        "pixel_exact": true
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R2；最近候选g7_math_r4_candidate_04未校准，按现有用户授权G7临时路由，非G6已校准结论。"
+    },
+    {
+      "index": 30,
+      "local_id": 30,
+      "type": "subjective",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/绝对值",
+      "content": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．\n4. 如图2，点$M$，$N$，$P$是数轴上的三点，点$M$表示的数为$4$，点$N$表示的数为$-2$，动点$P$表示的数为$x$．若点$P$在点$M$，$N$之间，则$|x+2|+|x-4|=$____；若$|x+2|+|x-4|=10$，则$x=$____；",
+      "answer": "6,6或-4",
+      "explanation": "家长审核要点：第一空6；第二空的两个值6与$-4$均需写出。点在区间$[-2,4]$时距离和6；区间外解距离和10得$x=6$或$-4$。",
+      "round": 2,
+      "_source_question_number": "22(4)",
+      "_source_mother_numbers": [
+        22
+      ],
+      "_source_paragraphs": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "_raw_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；\n在数轴上，有理数与对应的两点之间的距离为；……\n如图，在数轴上有理数对应的点为点，有理数对应的点为点，，两点之间的距离表示为或，记为．\n    \n（1）数轴上有理数与对应的两点之间的距离等于 　   　；\n（2）数轴上有理数与对应的两点之间的距离用含的式子表示为 　        　；\n（3）若数轴上有理数与对应的两点，之间的距离，则等于 　       　；\n（4）如图2，点，，是数轴上的三点，点表示的数为，点表示的数为，动点表示的数为．若点在点，之间，则　   　；若，则　       　；",
+      "_native_positioned_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image72.wmf]与[IMG:image73.wmf]对应的两点之间的距离为[IMG:image74.wmf]；\n在数轴上，有理数[IMG:image75.wmf]与[IMG:image76.wmf]对应的两点之间的距离为[IMG:image77.wmf]；\n在数轴上，有理数[IMG:image76.wmf]与[IMG:image72.wmf]对应的两点之间的距离为[IMG:image78.wmf]；\n在数轴上，有理数[IMG:image79.wmf]与[IMG:image80.wmf]对应的两点之间的距离为[IMG:image81.wmf]；……\n如图[IMG:image73.wmf]，在数轴上有理数[IMG:image24.wmf]对应的点为点[IMG:image82.wmf]，有理数[IMG:image25.wmf]对应的点为点[IMG:image83.wmf]，[IMG:image82.wmf]，[IMG:image83.wmf]两点之间的距离表示为[IMG:image84.wmf]或[IMG:image85.wmf]，记为[IMG:image86.wmf]．\n[IMG:image87.png]  [IMG:image88.png]  \n（1）数轴上有理数[IMG:image89.wmf]与[IMG:image80.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image90.wmf]与[IMG:image80.wmf]对应的两点之间的距离用含[IMG:image90.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image90.wmf]与[IMG:image91.wmf]对应的两点[IMG:image82.wmf]，[IMG:image83.wmf]之间的距离[IMG:image92.wmf]，则[IMG:image90.wmf]等于 　       　；\n（4）如图2，点[IMG:image93.wmf]，[IMG:image94.wmf]，[IMG:image95.wmf]是数轴上的三点，点[IMG:image93.wmf]表示的数为[IMG:image96.wmf]，点[IMG:image94.wmf]表示的数为[IMG:image76.wmf]，动点[IMG:image95.wmf]表示的数为[IMG:image90.wmf]．若点[IMG:image95.wmf]在点[IMG:image93.wmf]，[IMG:image94.wmf]之间，则[IMG:image97.wmf]　   　；若[IMG:image98.wmf]，则[IMG:image99.wmf]　       　；",
+      "_source_answer_excerpt": "22. 阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数[IMG:image159.wmf]与[IMG:image160.wmf]对应的两点之间的距离为[IMG:image161.wmf]；\n在数轴上，有理数[IMG:image162.wmf]与[IMG:image95.wmf]对应的两点之间的距离为[IMG:image163.wmf]；\n在数轴上，有理数[IMG:image95.wmf]与[IMG:image159.wmf]对应的两点之间的距离为[IMG:image164.wmf]；\n在数轴上，有理数[IMG:image165.wmf]与[IMG:image166.wmf]对应的两点之间的距离为[IMG:image167.wmf]；……\n如图[IMG:image160.wmf]，在数轴上有理数[IMG:image35.wmf]对应的点为点[IMG:image168.wmf]，有理数[IMG:image36.wmf]对应的点为点[IMG:image169.wmf]，[IMG:image168.wmf]，[IMG:image169.wmf]两点之间的距离表示为[IMG:image170.wmf]或[IMG:image171.wmf]，记为[IMG:image172.wmf]．\n[IMG:image173.png]  [IMG:image174.png]  \n（1）数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于 　   　；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为 　        　；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于 　       　；\n（4）如图2，点[IMG:image178.wmf]，[IMG:image179.wmf]，[IMG:image180.wmf]是数轴上的三点，点[IMG:image178.wmf]表示的数为[IMG:image181.wmf]，点[IMG:image179.wmf]表示的数为[IMG:image95.wmf]，动点[IMG:image180.wmf]表示的数为[IMG:image176.wmf]．若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image182.wmf]　   　；若[IMG:image183.wmf]，则[IMG:image184.wmf]　       　；\n【答案】（1）5    （2）[IMG:image185.wmf]    \n（3）[IMG:image160.wmf]或[IMG:image186.wmf]    \n（4）[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]\n【解析】\n【分析】（1）根据绝对值的定义：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]；\n（2）数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image185.wmf]；\n（3）若数轴上有理数[IMG:image176.wmf]与[IMG:image97.wmf]对应的两点[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，则[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]；\n（4）若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]；\n【小问1详解】\n解：数轴上有理数[IMG:image175.wmf]与[IMG:image166.wmf]对应的两点之间的距离等于[IMG:image162.wmf]，\n故答案为[IMG:image162.wmf]；\n[IMG:image14.wmf]小问2详解】\n解：数轴上有理数[IMG:image176.wmf]与[IMG:image166.wmf]对应的两点之间的距离用含[IMG:image176.wmf]的式子表示为[IMG:image191.wmf]，\n故答案为：[IMG:image192.wmf]；\n【小问3详解】\n解：[IMG:image168.wmf]，[IMG:image169.wmf]之间的距离[IMG:image177.wmf]，\n∴[IMG:image193.wmf]\n解得[IMG:image176.wmf]等于[IMG:image160.wmf]或[IMG:image186.wmf]，\n故答案为[IMG:image160.wmf]或[IMG:image186.wmf]；\n【小问4详解】\n解：若点[IMG:image180.wmf]在点[IMG:image178.wmf]，[IMG:image179.wmf]之间，则[IMG:image189.wmf]；\n若[IMG:image183.wmf]，则[IMG:image190.wmf]或[IMG:image188.wmf]，\n故答案为：[IMG:image187.wmf]，[IMG:image187.wmf]或[IMG:image188.wmf]；\n【点睛】本题考查的是绝对值的定义，涉及到数轴、代数式等知识，难度较大．",
+      "group_id": "realpaper_g7_math_beishida_yk_pinganli_upper_2023_001_q22",
+      "group_order": 4,
+      "_common_prefix_raw": "阅读材料，回答下列问题：\n数轴是学习有理数的一种重要工具，任何有理数都可以用数轴上的点表示，这样能够运用数形结合的方法解决一些问题．例如，两个有理数在数轴上对应的点之间的距离可以用这两个数的差的绝对值表示；\n在数轴上，有理数$3$与$1$对应的两点之间的距离为$|3-1|=2$；\n在数轴上，有理数$5$与$-2$对应的两点之间的距离为$|5-(-2)|=7$；\n在数轴上，有理数$-2$与$3$对应的两点之间的距离为$|-2-3|=5$；\n在数轴上，有理数$-8$与$-5$对应的两点之间的距离为$|-8-(-5)|=3$；……\n如图$1$，在数轴上有理数$a$对应的点为点$A$，有理数$b$对应的点为点$B$，$A$，$B$两点之间的距离表示为$|a-b|$或$|b-a|$，记为$|AB|=|a-b|=|b-a|$．",
+      "_parent_review_criteria": "家长审核要点：第一空6；第二空的两个值6与$-4$均需写出。点在区间$[-2,4]$时距离和6；区间外解距离和10得$x=6$或$-4$。",
+      "image_data": "data:image/png;base64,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ERERERFZKivg6bn7Pbn7/UVKJzTh8d26H98uOrVjLmnC9r0OdC7JYavc/YAipX+OrZeQp/TRbpJRxcsHV1G4vzx3/3Hufm/hflWe0iWF+3V5Smc23Q9Ck06IiIiIiMw5urItMs2a8PjM/RjgmdEZuz+M2ZXAae2yPAVNTTxlcvf9gFfRqaOWLbE4gCoiLhqu64/MeHDSTzLAh2CDhZ2hE3fTqYEw0HUQRERERETmKiW/RGbGUAEb1J2hd9Vw52T7LnSyPdUSS58BqELFQUVERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERGR2asJjgVWneTPrFSntAeTTvB0RERERERGRaWe9DkBEll3u/n/AGnVVfXQEbp+GTViR0muJOIKIz7fq+qPAg9OwHREREREREZEZoeSXyCySu/+fmR0REQuA+RM0y4B1gTuBWIHNrGtma0TEgwEvG66q01cwXBERERERERERkWWXu/9fkVLkKX0KaIx3a7q/IHcfLty/1oCnTNRuglueu3+uSCkK99PoJNJEREREREREZq3U6wBEZIVUwMg4z6cM9sOsEfBkGo0GIyPjtcvo9ApbsmeYdddNdHqW1VMZtIiIiIiIiMhMU68OkTkkh0cHPCsiRoj475GRkT+M167p/sI8y14LNKdy8w14Wu5+SoJdp3C9IiIiIiIiIitMPb9E5pJG47kWsSURt4TZ7kVKO4/bLuLIMBvKU9quXZZHA+VKbDVL8NTk/oaAQ8ysmbmfT1WtxCpFREREZIw8wU4lXMT4vf9X2hBsFu57t6rq28BD07ENEZFeUfJLZO7YjIjXRkRlcG5EXBrjDGvM4HkBawIjRGwGrMHExfMnU+TuzwJeDeyN2TzTJBoiIiIi02GVlNIJKeI2quoLFTwwxeu3cD8y4KDc/d/aVfUe4I4p3oaISM8o+SUyRzRTOoyIDYHvh9njh8vy7cDtY9vksGWk9F4DiDi9VVVvBO5ewU2uYXAg8P2AGwNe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",
+      "_image_verified": true,
+      "_image_verified_note": "原图1和图2按原左右顺序原像素拼接，逐块重开像素equal",
+      "_image_composition": {
+        "output": "/mnt/d/AI_Workspace/Planning/scan_daily_20261011/scan/pinganli_upper_20261205/q22_original_join.png",
+        "source_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+        "parts": [
+          {
+            "name": "image87.png",
+            "x": 0,
+            "y": 0,
+            "width": 548,
+            "height": 149,
+            "sha1": "6bed156b8eba137e8dd9fd75f6ac197a8e426d7a"
+          },
+          {
+            "name": "image88.png",
+            "x": 548,
+            "y": 0,
+            "width": 667,
+            "height": 154,
+            "sha1": "2a12216a25605bb4ba276819746e43122f7f33c4"
+          }
+        ],
+        "mode": "RGBA",
+        "pixel_exact": true
+      },
+      "_round_before_group_unify": 3,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 3,
+      "_round_reasoning": "七年级rubric §§1–3：一步定义R1，显式多步R2，图数转换/规律/距离分类R3。本题暂定R3；最近候选g7_math_r2_candidate_03未校准，按现有用户授权G7临时路由，非G6已校准结论。",
+      "answer_blanks": [
+        "6",
+        "6或-4"
+      ]
+    }
+  ],
+  "knowledge_points_added": [],
+  "_exam_identity": "g7_math_upper_b278ccb02265f470",
+  "_skipped_for_future": [
+    {
+      "mother": 9,
+      "qnum": "9",
+      "atomic_tasks": [
+        "9"
+      ],
+      "reason": "accurate_KP_unavailable_for_full_rational_classification_combined_claims",
+      "raw_excerpt": "9. 下列说法中正确的个数有（    ）．\n①最大的负整数是；②相反数是本身的数是正数；③有理数分为正有理数和负有理数：④数轴上表示的点一定在原点的左边：⑤几个有理数相乘，负因数的个数是奇数个时，积为负数．\nA. 1个\tB. 2个\tC. 3个\tD. 4个",
+      "source_evidence": "Q9/Q17包含整数分数分类，现有有理数KP无分类条目；Q19(1)原题10月黄金周，官方答案与详解明确7月3日和7月7日，日期所求受冲突影响，未擅改。"
+    },
+    {
+      "mother": 17,
+      "qnum": "17",
+      "atomic_tasks": [
+        "17(1)",
+        "17(2)",
+        "17(3)",
+        "17(4)",
+        "17(5)"
+      ],
+      "reason": "accurate_KP_unavailable_rational_integer_fraction_classification",
+      "raw_excerpt": "17. 把下列各数填入相应大括号里：\n．\n负有理数集合：{                    }；\n分数集合：{                        }；\n整数集合：{                        }；\n负分数集合：{                      }；\n非负整数集合：{                    }．",
+      "source_evidence": "Q9/Q17包含整数分数分类，现有有理数KP无分类条目；Q19(1)原题10月黄金周，官方答案与详解明确7月3日和7月7日，日期所求受冲突影响，未擅改。"
+    },
+    {
+      "mother": 19,
+      "qnum": "19(1)",
+      "atomic_tasks": [
+        "19(1)"
+      ],
+      "reason": "official_calendar_conflict_source_October_official_July",
+      "raw_excerpt": "19. 2012年“十·一”黄金周期间，罗浮山风景区在7天假期中每天旅游的人数变化如下表（正数表示比前一天多的人数，负数表示比前一天少的人数）：\n（1）请判断七天内游客人数最多的是哪天？最少的是哪天？它们相差多少千人？\n（2）若9月30日的游客人数为3千人，求这7天的游客总人数是多少千人？",
+      "source_evidence": "Q9/Q17包含整数分数分类，现有有理数KP无分类条目；Q19(1)原题10月黄金周，官方答案与详解明确7月3日和7月7日，日期所求受冲突影响，未擅改。"
+    }
+  ],
+  "_duplicate_atomic_tasks": [],
+  "_quality_meta": {
+    "mother_questions_total": 22,
+    "author": "/root/scan_slot_20261205/pinganli_author",
+    "status": "author_checks_in_progress"
+  },
+  "_source_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+  "_source_docx_sha1": "65d2d5c2ad9849ae",
+  "_source_docx_sha1_full": "65d2d5c2ad9849ae75064f3c9af4dae5ead54b4a",
+  "_original_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（原卷版）.docx",
+  "_original_docx_sha1": "65d2d5c2ad9849ae",
+  "_original_docx_sha1_full": "65d2d5c2ad9849ae75064f3c9af4dae5ead54b4a",
+  "_answer_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024年前/版本2-期中期末含月考/深圳数学7上月考/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题/精品解析：广东省深圳市龙岗区平安里学校2023-2024学年七年级上学期第一次月考数学试题（解析版）.docx",
+  "_answer_docx_sha1": "5123d0d19a0eeacb",
+  "_answer_docx_sha1_full": "5123d0d19a0eeacbfc77041fd0b66c75c65dfa95",
+  "_random_sample_verified": [
+    {
+      "qid": 7,
+      "result": "match"
+    },
+    {
+      "qid": 28,
+      "result": "match"
+    },
+    {
+      "qid": 30,
+      "result": "match"
+    }
+  ],
+  "_round_routing_status": "g7_stage0_provisional_user_authorized"
+}
