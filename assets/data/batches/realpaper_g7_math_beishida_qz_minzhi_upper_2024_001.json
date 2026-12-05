@@ -1,0 +1,324 @@
+{
+  "source": "realpaper_g7_math_beishida_qz_minzhi_upper_2024_001",
+  "subject": "math",
+  "grade": 7,
+  "textbook": "北师大",
+  "semester": "上",
+  "questions": [
+    {
+      "index": 1,
+      "local_id": 1,
+      "type": "choice",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/相反数",
+      "content": "2024的相反数是（    ）",
+      "answer": "A",
+      "explanation": "相反数符号相反，有理数2024的相反数是$-2024$。",
+      "round": 1,
+      "_source_question_number": "3",
+      "_source_mother_numbers": [
+        3
+      ],
+      "_source_paragraphs": [
+        7,
+        8
+      ],
+      "_raw_excerpt": "3. 2024的相反数是（    ）\nA \tB. 2024\tC. \tD. ",
+      "_native_positioned_excerpt": "3. 2024的相反数是（    ）\n\t\t\tA[IMG:image6.wmf] [IMG:image7.wmf]\tB. 2024\tC. [IMG:image8.wmf]\tD. [IMG:image9.wmf]",
+      "_source_answer_excerpt": "3. 2024的相反数是（    ）\n\t\t\tA. [IMG:image6.wmf]\tB. 2024\tC. [IMG:image7.wmf]\tD. [IMG:image8.wmf]\n【答案】A\n【解析】\n【分析】本题考查了相反数的概念，根据符号不同，绝对值相同的两个数互为相反数即可求得答案．\n【详解】解：2024的相反数是[IMG:image6.wmf]．\n故选：A．",
+      "options": [
+        "A. $-2024$",
+        "B. 2024",
+        "C. $-\\frac1{2024}$",
+        "D. $\\frac1{2024}$"
+      ],
+      "_round_before_group_unify": 1,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 1,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R1，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    },
+    {
+      "index": 2,
+      "local_id": 2,
+      "type": "calculation",
+      "chapter": "有理数及其运算",
+      "knowledge_point": "有理数/有理数乘除",
+      "content": "国庆放假时，小明一家三口准备驾驶小轿车去乡下探望爷爷、奶奶和外公、外婆．早上从家里出发，先向东走了6千米到超市买东西，然后再向东走了1.5千米到爷爷家，中午从爷爷家出发向西走了12千米到外公家，晚上返回家里．\n（3）若小轿车每千米耗油0.08升，求小明一家从出发到**返回家**所经历路程小车的耗油量．",
+      "answer": "1.92升",
+      "explanation": "行程$6+1.5+12+4.5=24$千米；耗油$24\\times0.08=1.92$升。原卷及配套解析均给每千米0.08升。",
+      "round": 2,
+      "_source_question_number": "17(3)",
+      "_source_mother_numbers": [
+        17
+      ],
+      "_source_paragraphs": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "_raw_excerpt": "17. 国庆放假时，小明一家三口准备驾驶小轿车去乡下探望爷爷、奶奶和外公、外婆．早上从家里出发，先向东走了6千米到超市买东西，然后再向东走了1.5千米到爷爷家，中午从爷爷家出发向西走了12千米到外公家，晚上返回家里．\n\n（1）若以家为原点，向东为正方向，用1个单位长度表示1千米，请将超市、爷爷家和外公家的位置在下面数轴上分别用点A、B、C表示出来；\n（2）问超市A和外公家C相距多少千米？\n（3）若小轿车每千米耗油0.08升，求小明一家从出发到**返回家**所经历路程小车的耗油量．",
+      "_native_positioned_excerpt": "17. 国庆放假时，小明一家三口准备驾驶小轿车去乡下探望爷爷、奶奶和外公、外婆．早上从家里出发，先向东走了6千米到超市买东西，然后再向东走了1.5千米到爷爷家，中午从爷爷家出发向西走了12千米到外公家，晚上返回家里．\n[IMG:image44.png]\n（1）若以家为原点，向东为正方向，用1个单位长度表示1千米，请将超市、爷爷家和外公家的位置在下面数轴上分别用点A、B、C表示出来；\n（2）问超市A和外公家C相距多少千米？\n（3）若小轿车每千米耗油0.08升，求小明一家从出发到返回家所经历路程小车的耗油量．",
+      "_source_answer_excerpt": "17. 国庆放假时，小明一家三口准备驾驶小轿车去乡下探望爷爷、奶奶和外公、外婆．早上从家里出发，先向东走了6千米到超市买东西，然后再向东走了1.5千米到爷爷家，中午从爷爷家出发向西走了12千米到外公家，晚上返回家里．\n[IMG:image130.png]\n（1）若以家为原点，向东为正方向，用1个单位长度表示1千米，请将超市、爷爷家和外公家的位置在下面数轴上分别用点A、B、C表示出来；\n（2）问超市A和外公家C相距多少千米？\n（3）若小轿车每千米耗油0.08升，求小明一家从出发到返回家所经历路程小车的耗油量．\n【答案】（1）见解析；（2）10.5千米；（3）1.92升\n【解析】\n【分析】（1）根据数轴是表示数的直线，可用数轴上的点表示数；（2）根据有理数的减法和绝对值的性质，可得答案；（3）根据单位耗油量乘以行驶路程，可得耗油量．\n【详解】解：（1）点A、B、C如图所示：[IMG:image131.png]（2）AC=|6-（-4.5）|=10.5（千米）．故超市A和外公家C相距10.5千米．（3）6+1.5+12+4.5=24（千米），24×0.08=1.92（升）．答：小明一家从出发到返回家所经历路程小车的耗油量约为1.92升．\n【点睛】本题考查了有理数的加减，数轴的应用，关键是能根据题意列出算式．其中第（3）小题中小轿车行驶的路程是从家里出发到超市，再到爷爷家，再从爷爷家到外公家，晚上返回家里的路程和．",
+      "image_data": "data:image/png;base64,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",
+      "_image_verified": true,
+      "_image_verified_note": "原卷paragraph map与整页逐图核验image44.png：-5至8数轴",
+      "_image_source": {
+        "path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷（原卷版）.docx",
+        "name": "image44.png"
+      },
+      "_round_before_group_unify": 2,
+      "_round_status": "provisional_user_authorized",
+      "_round_bootstrap_suggestion": 2,
+      "_round_reasoning": "G7 rubric §§1–3: 单步定义R1，显式多步计算R2，图形规律/符号分类R3。本题R2，最近候选g7_math_r1_candidate_01未经校准；当前用户授权临时路由，不冒充G6已校准。"
+    }
+  ],
+  "knowledge_points_added": [],
+  "_exam_identity": "g7_math_upper_3d01e97ccbb43161",
+  "_skipped_for_future": [
+    {
+      "mother": 2,
+      "qnum": "2",
+      "status": "held",
+      "atomic_tasks": [
+        "2"
+      ],
+      "reason": "knowledge_point_mapping_unavailable",
+      "detail": "点动成线不是立体图形；不沿用旧批错误KP。相似卫星题有额外材料，未判完整重复。",
+      "raw_excerpt": "2. 把卫星看成点，则卫星在预定轨道飞行留下的痕迹体现了（   ）\nA. 点动成线\tB. 线动成面\tC. 面动成体\tD. 面面相交成线",
+      "native_positioned_excerpt": "2. 把卫星看成点，则卫星在预定轨道飞行留下的痕迹体现了（   ）\n\t\t\tA. 点动成线\tB. 线动成面\tC. 面动成体\tD. 面面相交成线",
+      "source_answer_excerpt": "2. 把卫星看成点，则卫星在预定轨道飞行留下的痕迹体现了（   ）\n\t\t\tA. 点动成线\tB. 线动成面\tC. 面动成体\tD. 面面相交成线\n【答案】A\n【解析】\n【分析】本题考查点，线，面，体之间的关系，根据题意，卫星看成点，故体现了点动成线，即可．\n【详解】解：由题意，得：把卫星看成点，则卫星在预定轨道飞行留下的痕迹体现了点动成线；\n故选∶A．"
+    },
+    {
+      "mother": 19,
+      "qnum": "19",
+      "reason": "knowledge_point_mapping_unavailable",
+      "raw_excerpt": "19. 我国南宋时期杰出的数学家杨辉是钱塘人，如图所示的图表是他在《详解九章算术》中记载的“杨辉三角”．\n\n此图揭示了（为非负整数）的展开式的项数及各项系数的有关规律，由此规律可解决如下问题：\n（1）请在图中括号内的数为______；\n（2）展开式共有______项，第19项系数为______；\n（3）根据上面的规律，写出的展开式：______；\n（4）利用上面的规律计算：；\n（5）假如今天是星期五，那么再过天是星期几？（写过程）",
+      "native_positioned_excerpt": "19. 我国南宋时期杰出的数学家杨辉是钱塘人，如图所示的图表是他在《详解九章算术》中记载的“杨辉三角”．\n[IMG:image46.png]\n此图揭示了[IMG:image47.wmf]（[IMG:image48.wmf]为非负整数）的展开式的项数及各项系数的有关规律，由此规律可解决如下问题：\n（1）请在图中括号内的数为______；\n（2）[IMG:image49.wmf]展开式共有______项，第19项系数为______；\n（3）根据上面的规律，写出[IMG:image50.wmf]的展开式：______；\n（4）利用上面的规律计算：[IMG:image51.wmf]；\n（5）假如今天是星期五，那么再过[IMG:image52.wmf]天是星期几？（写过程）",
+      "source_answer_excerpt": "19. 我国南宋时期杰出的数学家杨辉是钱塘人，如图所示的图表是他在《详解九章算术》中记载的“杨辉三角”．\n[IMG:image140.png]\n此图揭示了[IMG:image141.wmf]（[IMG:image142.wmf]为非负整数）的展开式的项数及各项系数的有关规律，由此规律可解决如下问题：\n（1）请在图中括号内的数为______；\n（2）[IMG:image143.wmf]展开式共有______项，第19项系数为______；\n（3）根据上面的规律，写出[IMG:image144.wmf]的展开式：______；\n（4）利用上面的规律计算：[IMG:image145.wmf]；\n（5）假如今天是星期五，那么再过[IMG:image146.wmf]天是星期几？（写过程）\n【答案】（1）[IMG:image147.wmf]    \n（2）[IMG:image148.wmf]；[IMG:image149.wmf]    \n（3）[IMG:image150.wmf]    \n（4）[IMG:image151.wmf]    \n（5）四\n【解析】\n【分析】本题考查了完全平方公式的延伸，数字的变化规律，罗列分析出规律是解答本题的关键．\n（1）根据表中数据特点解题即可；\n（2）罗列后按照规律[IMG:image152.wmf]展开式中共有[IMG:image153.wmf]项, 当[IMG:image154.wmf]时，倒数第三项的系数是 [IMG:image155.wmf]，代入数据计算即可；\n（3）根据图示顺推即可得到[IMG:image156.wmf]展开式；\n（4）根据[IMG:image157.wmf]展开式，令[IMG:image158.wmf] [IMG:image159.wmf]时代入展开式即可得到所求代数式的值；\n（5）将[IMG:image160.wmf]变形为[IMG:image161.wmf]展开后前[IMG:image162.wmf]项和是[IMG:image84.wmf]的倍数，所以 [IMG:image160.wmf]除[IMG:image84.wmf]结果的余数为[IMG:image147.wmf]，则有假如今天是星期五，那么再过 [IMG:image160.wmf]天是星期四．\n【小问1详解】\n解：图中括号内[IMG:image122.wmf]数为[IMG:image163.wmf]，\n故答案为：[IMG:image147.wmf]；\n【小问2详解】\n[IMG:image164.wmf]，展开式有[IMG:image165.wmf]项；\n [IMG:image166.wmf]，展开式有 [IMG:image167.wmf]项，倒数第三项系数为[IMG:image168.wmf]；\n [IMG:image169.wmf]，展开式有 [IMG:image170.wmf]项，倒数第三项系数为 [IMG:image171.wmf]；\n[IMG:image172.wmf]，展开式有[IMG:image173.wmf]项，倒数第三项系数为[IMG:image174.wmf]；\n[IMG:image175.wmf]展开式有[IMG:image176.wmf]项，倒数第三项系数为 [IMG:image177.wmf]；\n……；\n以此类推，[IMG:image178.wmf]展开式中共有[IMG:image153.wmf]项, 当[IMG:image154.wmf]时，倒数第三项的系数 [IMG:image155.wmf]；\n [IMG:image179.wmf]展开式共有[IMG:image162.wmf]项，第[IMG:image180.wmf]项系数为 [IMG:image181.wmf]；\n故答案为：[IMG:image148.wmf]；[IMG:image149.wmf]；\n【小问3详解】\n根据图示，[IMG:image182.wmf]\n故答案为：[IMG:image150.wmf]；\n【小问4详解】\n[IMG:image183.wmf] [IMG:image184.wmf]\n∴当[IMG:image185.wmf]时，[IMG:image186.wmf]，\n[IMG:image187.wmf]；\n【小问5详解】\n[IMG:image188.wmf]\n([IMG:image189.wmf]、[IMG:image190.wmf]、[IMG:image191.wmf]、[IMG:image192.wmf]、[IMG:image193.wmf]是一列常数) ,\n[IMG:image194.wmf]，\n刚好是[IMG:image84.wmf]的整数倍，\n∴[IMG:image160.wmf]除[IMG:image84.wmf]结果的余数为[IMG:image147.wmf]，\n∴假如今天是星期五，那么再过[IMG:image160.wmf]天是星期四.\n故答案为：四．",
+      "atomic_tasks": [
+        "19(1)",
+        "19(2)",
+        "19(3)",
+        "19(4)",
+        "19(5)"
+      ],
+      "status": "held",
+      "detail": "杨辉三角二项式展开五问。既有KP无二项式/多项式乘法或乘法公式，不能自创或错误映射到整式加减；整组保留未解决，不只摘容易小问。"
+    }
+  ],
+  "_quality_meta": {
+    "mother_questions_total": 20,
+    "author": "/root/scan_slot_20261206/minzhi_author",
+    "status": "author_checks_in_progress"
+  },
+  "_source_variant_note": "Only Minzhi original/answer; related Guanlan2 and Baxiao variants require complete atomic comparison.",
+  "_source_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷（原卷版）.docx",
+  "_source_docx_sha1": "0ec584344d35acbc",
+  "_source_docx_sha1_full": "0ec584344d35acbc9c2b5ed962abd54ac0252bb3",
+  "_original_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷（原卷版）.docx",
+  "_original_docx_sha1": "0ec584344d35acbc",
+  "_original_docx_sha1_full": "0ec584344d35acbc9c2b5ed962abd54ac0252bb3",
+  "_answer_docx_path": "/mnt/d/AI_Workspace/Planning/深圳真题/(真题)深圳7上数学/2024-2025/深圳7上 数学期中/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷/精品解析：广东省深圳市民治中学2024-2025学年七年级上学期期中考试数学试卷（解析版）.docx",
+  "_answer_docx_sha1": "6192252bd2d953d0",
+  "_answer_docx_sha1_full": "6192252bd2d953d0395c0532a9037d29763981e0",
+  "_duplicate_atomic_tasks": [
+    {
+      "qnum": "1",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 1,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "4",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 2,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "5",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 3,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "6",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 4,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "7",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 5,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "8",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 6,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "9",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 7,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "10",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 8,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "11",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 9,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "12",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 10,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "13",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 11,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "14(1)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 12,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "14(2)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 13,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "14(3)",
+      "match_source": "realpaper_g7_math_beishida_qz_shangwai_longgang_upper_2024_001",
+      "match_local_id": 9,
+      "match_batch_sha1": "5c922aa4b76442291db16fb168439f61d09b451d",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "14(4)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 14,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "15",
+      "match_source": "realpaper_g7_math_beishida_qz_guangmingshiyan_upper_2024_001",
+      "match_local_id": 17,
+      "match_batch_sha1": "b2fa39a9304592fc47bcdcfe7c60a252cce48c12",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "16(1)",
+      "match_source": "realpaper_g7_math_beishida_qz_zhongke_upper_2024_001",
+      "match_local_id": 20,
+      "match_batch_sha1": "dc1658ce5b4a22e8f193ae6a2610414139ac26bd",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "16(2)",
+      "match_source": "realpaper_g7_math_beishida_qz_zhongke_upper_2024_001",
+      "match_local_id": 21,
+      "match_batch_sha1": "dc1658ce5b4a22e8f193ae6a2610414139ac26bd",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "17(1)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 15,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "17(2)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 16,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "18(1)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 18,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "18(2)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 19,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "18(3)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 20,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "18(4)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 21,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "20(1)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 22,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "20(2)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 23,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    },
+    {
+      "qnum": "20(3)",
+      "match_source": "realpaper_g7_math_beishida_qz_guanlan2_upper_2024_001",
+      "match_local_id": 24,
+      "match_batch_sha1": "ad217c0b555f241a79e71269e4523a2b342a5331",
+      "zero_new_credit": true
+    }
+  ],
+  "_random_sample_verified": [
+    {
+      "qid": 2,
+      "result": "match"
+    }
+  ],
+  "_round_routing_status": "g7_stage0_provisional_user_authorized"
+}
