@@ -1,5 +1,5 @@
 {
-  "version": 362,
+  "version": 363,
   "updated_at": "2026-12-07",
   "batches": [
     {
@@ -2497,9 +2497,22 @@
       "grade": 7,
       "count": 18,
       "batch_hash": "c921f0f5f7a465e948af9bdd83b8fe423f6ff173"
+    },
+    {
+      "source": "realpaper_g7_math_beishida_qz_hongling_upper_2023_001",
+      "url": "https://cdn.jsdelivr.net/gh/famin1850618/daughter-learning-app@main/question_bank/realpaper_g7_math_beishida_qz_hongling_upper_2023_001.json",
+      "subject": "math",
+      "grade": 7,
+      "count": 29,
+      "batch_hash": "8e2b95f1d94fc69b4486b1c57854d60b5f9aa065"
     }
   ],
   "_changelog": [
+    {
+      "version": 363,
+      "date": "2026-12-07",
+      "note": "v363 (2026-12-07): 新增hongling_upper_20261207真实DOCX 29行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。"
+    },
     {
       "version": 362,
       "date": "2026-12-07",
@@ -3807,6 +3820,7 @@
     }
   ],
   "changelog": [
+    "v363 (2026-12-07): 新增hongling_upper_20261207真实DOCX 29行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v362 (2026-12-07): 新增longling_lower_20261207真实DOCX 18行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v361 (2026-12-06): 新增huanggang_upper_20261206真实DOCX 31行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
     "v360 (2026-12-06): 新增baoan12_upper_20261206真实DOCX 20行；不同agent对源复核、双份full及专项/sourceSHA/cross/schema验证。",
